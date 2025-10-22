@@ -6,7 +6,7 @@
       "env": {}
     },
     "google-calendar": {
-      "command": "python3",
+      "command": "python3.12",
       "args": [
         "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/calendar-mcp/run_server.py"
       ],
@@ -15,7 +15,7 @@
       }
     },
     "gmail": {
-      "command": "python3",
+      "command": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/gmail-mcp/venv/bin/python",
       "args": [
         "-m",
         "gmail"
