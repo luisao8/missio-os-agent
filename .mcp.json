@@ -1,0 +1,41 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "env": {}
+    },
+    "google-calendar": {
+      "command": "python3",
+      "args": [
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/calendar-mcp/run_server.py"
+      ],
+      "env": {
+        "GOOGLE_CREDENTIALS_PATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json"
+      }
+    },
+    "gmail": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "gmail"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/gmail-mcp/src",
+        "GOOGLE_CREDENTIALS_PATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json"
+      }
+    },
+    "trello": {
+      "command": "node",
+      "args": [
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/trello-mcp-server/dist/index.js"
+      ],
+      "env": {
+        "NODE_PATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/trello-mcp-server/node_modules",
+        "TRELLO_API_KEY": "${TRELLO_API_KEY}",
+        "TRELLO_TOKEN": "${TRELLO_TOKEN}",
+        "TRELLO_BASE_URL": "https://api.trello.com/1"
+      }
+    }
+  }
+}
