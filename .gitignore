@@ -1,10 +1,15 @@
 # Environment variables
 .env
 
-# Google OAuth tokens
+# Google OAuth credentials and tokens
+MCP_servers/google-credentials/credentials.json
 MCP_servers/google-credentials/token*.json
 MCP_servers/calendar-mcp/token.pickle
 MCP_servers/gmail-mcp/token.pickle
+MCP_servers/gmail-mcp/token.json
+MCP_servers/meet-mcp/token.json
+MCP_servers/drive-mcp/token.json
+MCP_servers/docs-mcp/token.json
 
 # Python
 __pycache__/

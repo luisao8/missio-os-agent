@@ -2,28 +2,41 @@
   "mcpServers": {
     "playwright": {
       "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest"],
+      "args": ["-y", "@playwright/mcp@latest", "--extension"],
       "env": {}
     },
     "google-calendar": {
       "command": "python3.12",
       "args": [
-        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/calendar-mcp/run_server.py"
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/calendar-mcp/run_server.py",
+        "--creds-file-path",
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json",
+        "--token-path",
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/calendar-mcp/token.pickle"
       ],
-      "env": {
-        "GOOGLE_CREDENTIALS_PATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json"
-      }
+      "env": {}
     },
     "gmail": {
       "command": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/gmail-mcp/venv/bin/python",
       "args": [
-        "-m",
-        "gmail"
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/gmail-mcp/src/gmail/server.py",
+        "--creds-file-path",
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json",
+        "--token-path",
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/gmail-mcp/token.json"
       ],
-      "env": {
-        "PYTHONPATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/gmail-mcp/src",
-        "GOOGLE_CREDENTIALS_PATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json"
-      }
+      "env": {}
+    },
+    "google-meet": {
+      "command": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/meet-mcp/venv/bin/python",
+      "args": [
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/meet-mcp/src/meet/server.py",
+        "--creds-file-path",
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json",
+        "--token-path",
+        "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/meet-mcp/token.json"
+      ],
+      "env": {}
     },
     "trello": {
       "command": "node",
@@ -35,6 +48,28 @@
         "TRELLO_API_KEY": "${TRELLO_API_KEY}",
         "TRELLO_TOKEN": "${TRELLO_TOKEN}",
         "TRELLO_BASE_URL": "https://api.trello.com/1"
+      }
+    },
+    "drive": {
+      "command": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/drive-mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "drive"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/drive-mcp/src",
+        "GOOGLE_CREDENTIALS_PATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json"
+      }
+    },
+    "docs": {
+      "command": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/docs-mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "docs"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/docs-mcp/src",
+        "GOOGLE_CREDENTIALS_PATH": "/Users/luisalarcon/Documents/Pruebas/Claude Code/general_assistant/MCP_servers/google-credentials/credentials.json"
       }
     }
   }
