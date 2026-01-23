@@ -1,0 +1,282 @@
+
+GRUPO BENIBALDO
+
+
+
+TOMA REQUISITOS
+
+
+
+
+
+
+
+
+INDICE
+0 CONTROL DE VERSIONES	3
+1 OBJETO DEL DOCUMENTO	4
+2 DOCUMENTOS VINCULADOS	4
+3 DEPARTAMENTOS Y RESPONSABLES IMPLICADOS	4
+4 DESCRIPCIÓN DEL PROCESO	4
+5 TÍTULO DE LA SECCIÓN	5
+5.1 SUBTÍTULO	5
+ANEXO A	6
+A.1 PLANIFICACIÓN DEL PROYECTO	6
+A.1.1 PLANIFICACIÓN COMPLETA	6
+A.1.2 FASE I	7
+A 1.3 FASE II	8
+
+
+
+
+
+
+0 CONTROL DE VERSIONES
+
+Versión
+Fecha
+Comentario
+Autor
+1.0
+05 – 05 – 2025
+Creación del documento
+Pablo Martínez
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1 OBJETO DEL DOCUMENTO
+El objetivo de este documento es comenzar la toma de requisitos de un posible proyecto de IA.
+2 DOCUMENTOS VINCULADOS
+Los documentos vinculados a este proceso son los siguientes:
+NOMBRE DEL DOCUMENTO
+UBICACIÓN
+Transcripción primera reunión
+Enlace
+
+
+3 DEPARTAMENTOS Y RESPONSABLES IMPLICADOS
+Los departamentos y responsables implicados en este proceso son los siguientes:
+DEPARTAMENTO / RESPONSABLE
+FUNCIÓN
+Dirección
+Creación y actualización del documento.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4 DESCRIPCIÓN DEL PROCESO
+
+CPD propio
+
+Intención de Cloud NO.
+ 
+IA Pública / Privada: Pública.
+
+Tecnología: Google / Microsoft.
+
+Equipo de informática: 
+
+Sistemas de Gestión:
+
+Disponen de un ERP propio DISTRI 2000 (distribución de alimentación y bebidas) de Alicante.
+Tipo de Acceso local con .Net con base de datos SQL Server.
+
+CRM (ControlAnt)
+Programado en php
+Vía web 
+
+Análisis de datos:
+Power BI por el ERP.
+
+DocuWare
+
+Preguntas de análisis de datos directamente contra PBI
+Preguntas de catálogos
+Analizar los informes 
+Seguimiento de almacén para detectar errores.
+Kilos sospechosos
+Preguntas de compras / revisión de albaranes.
+
+Soluciones
+
+Estas son todas las posibles soluciones que se hablaron en la reunión con Benivaldo. :	
+Agente de consultas de comerciales sustituto de PowerBI.
+Consultas de equipo de ventas sobre el catálogo de productos.
+Detector de caducidad de productos de proveedores.
+Detector de descuadres de lotes.
+Detector de “Kilos sospechosos”.
+RPA para introducir Albaranes en ERP.
+Prefiltrado de propuestas de compra.
+Salvo el RPA (no se valora aquí), el resto de soluciones parecen relativamente sencillas de conseguir. El reto estaría en conseguir traducir correctamente la lógica de negocio a los distintos workflows. 
+Lo ideal sería conseguir que para las tareas periódicas el ERP mismo se programase para enviar los datos necesarios a nuestros endpoints. Evitaríamos tarea manual y automatizaríamos esa parte. Cuando necesiten interfaz para operar, el endpoint se conectará con su chatgpt mediante a una acción. 
+Opcionalmente podríamos pedir ejemplos para cada solución y hacer fine tuning.
+
+5.1 Soluciones a alto nivel
+
+Agente de análisis y filtrado de descuadres de almacén
+Flujo:
+ERP prepara y envía informe diariamente.
+Cloud Run microservicio Google (contenedor Docker) lo recibe.
+Hace capturas de pantallas del pdf. 
+Llama a la API de ChatGPT gpt4o visión y le pasa fotos con instrucciones con los errores esperados a detectar.
+Tras extraer todas las posibles incidencias se prepara informe.
+Se guarda y se envía al equipo por mail.
+
+
+Prefiltrado de propuestas de compra
+Flujo:
+El ERP exporta cada madrugada el CSV de propuestas y lo envía al endpoint de Cloud Run.
+El contenedor Docker recibe el CSV y lo parsea.
+Envía a ChatGPT un prompt con las reglas de stock mínimo, pedido mínimo y estacionalidad.
+Se recibe informe y envía por mail.
+
+Detector de caducidad de productos de proveedores
+Flujo:
+ERP prepara envío diario de productos de proveedores al servidor.Cloud Run carga el JSON.
+Lanza un prompt a ChatGPT indicando “marca los lotes con caducidad inferior a X días”. 						
+Se devuelve un JSON con los lotes críticos.
+Se prepara informe y envía por email al equipo de calidad.
+
+Detector de “kilos sospechosos”
+Flujo:
+Cada noche el ERP envía a cloud run todos los pedidos de proveedores recibidos con sus pesos.
+Envía a ChatGPT un prompt: “filtra variaciones de peso superiores a ±Y% del nominal”.
+Recibe el listado de registros fuera de tolerancia.
+Cloud Run envía el informe diario al responsable de almacén/equipo.
+
+Agente de consultas de comerciales (sustituto de Power BI)
+Flujo:
+El comercial envía su pregunta en lenguaje natural a un gpt conectado a un microservicio cloud run.
+O el servidor, o el gpt mismo prepara y envía la consulta SQLnecesaria (habría que ver).
+Cloud Run ejecuta la consulta contra el ERP a través de su API.
+Devuelve al chat la respuesta formateada (tabla o texto) interpretable por el gpt.
+
+
+
+Agente de consultas sobre catálogo de productos
+Flujo:
+Opción A - 
+El comercial lanza una consulta (p. ej. “caducidad del lote X”) a un gpt conectado a un microservicio cloud run.
+Sabiendo cómo se guardan los datos el GPT transforma la query.
+Se hace búsqueda semántica en el catálogo.
+Se devuelven las fichas más cercanas en el espacio en texto plano y chatgpt responde a la pregunta del comercial.
+** Extra simplificado.
+Opción B - 
+Como tienen microsoft quizás se les podría montar un sharepoint que tenga búsqueda vectorial activada. Con chatgpt se puede. Sino hay muchas opciones no-code muy fáciles.
+*** Para la opción A habría que montar actualizaciones periódicas conectando ERP con base de datos vectorial para que no se dependa de nadie ni se quede obsoleta.
+
+
+
+
+
+
+
+
+
+ANEXO A	
+
+A.1 PLANIFICACIÓN DEL PROYECTO
+Modificar la plantilla de Excel “Plantilla Planificaciones.xslx”, capturar pantallas y pegarlas aquí.
+A.1.1 PLANIFICACIÓN COMPLETA
+
+
+
+
+
+
+
+
+
+
+A.1.2 FASE I
+
+
+
+
+
+
+A 1.3 FASE II
+
+
+
+
+
+
+
+IMPULSO
+CERO
+
+
+
+
+
+
+

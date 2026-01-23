@@ -1,0 +1,270 @@
+---
+title: "Sistema Operativo Invero"
+subtitle: "Operar a máxima velocidad"
+client: "Invero"
+date: "2025-12-04"
+author: "MissioIA"
+
+sections:
+  - id: problema
+    title: "El Problema"
+    emoji: ""
+    meta: "Lo que os cuesta tiempo y dinero"
+    content: |
+      Cada semana, el equipo de Invero pierde **horas** en tareas que no generan dinero:
+
+      - **Buscar emails** antiguos de propietarios o inversores
+      - **Preparar fichas** de locales para presentar
+      - **Escribir propuestas** una y otra vez
+      - **Recordar** qué se habló con quién y cuándo
+      - **Preparar reuniones** buscando contexto en 10 sitios distintos
+
+      ### El coste real
+
+      | Tarea | Tiempo actual | Frecuencia | Horas/semana |
+      |-------|---------------|------------|--------------|
+      | Buscar emails/info | 15 min | 10x/día | 12h |
+      | Preparar fichas | 30 min | 5x/semana | 2.5h |
+      | Escribir propuestas | 45 min | 3x/semana | 2.5h |
+      | Preparar reuniones | 20 min | 5x/semana | 1.5h |
+      | **TOTAL** | | | **18.5h/semana** |
+
+      A **50€/hora** de vuestro tiempo, eso son **48.000€/año** en productividad perdida.
+
+      Y eso sin contar las **oportunidades que se escapan** por no responder a tiempo.
+
+  - id: solucion
+    title: "La Solución"
+    emoji: ""
+    meta: "Un asistente que trabaja para vosotros"
+    content: |
+      ## Un asistente que conoce vuestro negocio
+
+      Imaginad poder decir:
+
+      > "Dame todos los emails de Luis García del último mes"
+
+      Y en **10 segundos** tenerlo.
+
+      > "Prepara una ficha del local de Serrano 32"
+
+      Y en **1 minuto** tener un PDF listo.
+
+      > "Escribe un email a Fondo Meridian presentando esta oportunidad"
+
+      Y en **30 segundos** tener el email personalizado listo para enviar.
+
+      ---
+
+      ### Cómo funciona
+
+      Un asistente conectado a **todas vuestras herramientas**:
+
+      - **Outlook** - Busca, lee, escribe, responde
+      - **Calendario** - Ve reuniones, prepara contexto
+      - **OneDrive** - Accede a documentos, crea nuevos
+      - **Word** - Genera fichas, propuestas, informes
+      - **Teams** - Resume reuniones automáticamente
+
+      No es magia. Es **vuestro negocio conectado e inteligente**.
+
+  - id: incluye
+    title: "Qué Incluye"
+    emoji: ""
+    meta: "Todo lo que instalamos"
+    content: |
+      ## Instalación completa para el equipo
+
+      ### 1. Asistente para cada persona
+      Cada miembro del equipo tiene su propio asistente, accesible desde el ordenador o móvil.
+
+      ### 2. Conexiones a vuestras herramientas
+      - Outlook (buscar, leer, enviar, responder en hilo)
+      - Calendario Microsoft (ver, crear, modificar)
+      - OneDrive (leer, crear, organizar)
+      - Word / Excel (crear, editar)
+      - Teams (crear reuniones, obtener resúmenes)
+
+      ### 3. Procesos personalizados
+
+      **Generación de documentos**
+
+      Automatizamos los documentos que más tiempo os quitan. Ejemplos:
+      - Fichas de local
+      - Propuestas comerciales
+      - Presupuestos
+      - Emails de presentación
+
+      > *En la fase inicial definimos juntos qué documentos exactamente queréis automatizar y cómo los generáis hoy.*
+
+      **Buscador inteligente**
+      > "¿Qué hablamos con Luis García la última vez?"
+
+      Busca en emails, documentos y calendario para darte el contexto completo.
+
+      **Resumen de reuniones**
+      > "Resume la reunión de hoy y dame los action items"
+
+      Procesa la transcripción y extrae lo importante.
+
+      ### 4. Formación
+      - 2 sesiones de formación para el equipo
+      - Documentación de uso
+      - 2 semanas de soporte post-instalación
+
+  - id: tiempos
+    title: "Antes vs Después"
+    emoji: ""
+    meta: "El cambio en números"
+    content: |
+      ## Lo que cambia
+
+      | Tarea | Hoy | Con el sistema | Ahorro |
+      |-------|-----|----------------|--------|
+      | Buscar emails/info | 15 min | 10 seg | **99%** |
+      | Preparar ficha de local | 30 min | 1 min | **97%** |
+      | Escribir propuesta | 45 min | 3 min | **93%** |
+      | Preparar reunión | 20 min | 1 min | **95%** |
+      | Resumir reunión | No se hace | Automático | **∞** |
+
+      ---
+
+      ## Horas recuperadas
+
+      **Por persona**: 10-15 horas/semana
+
+      **Para un equipo de 5**: 50-75 horas/semana
+
+      **Al año**: 2.500-3.750 horas
+
+      Esas son horas que podéis dedicar a **llamar, negociar y cerrar operaciones**.
+
+  - id: inversion
+    title: "Inversión"
+    emoji: ""
+    meta: "Precio claro, sin sorpresas"
+    content: |
+      ## Coste único
+
+      | Concepto | Precio |
+      |----------|--------|
+      | Instalación y configuración | Incluido |
+      | Conexiones a herramientas | Incluido |
+      | Procesos personalizados | Incluido |
+      | Formación (2 sesiones) | Incluido |
+      | 2 semanas soporte post-instalación | Incluido |
+      | **TOTAL** | **10.000€** |
+
+      ---
+
+      ## Mensualidad
+
+      **0€ de nuestra parte.**
+
+      El sistema funciona solo una vez instalado.
+
+      ---
+
+      ## Licencias (las pagáis directamente)
+
+      | Concepto | Coste/mes |
+      |----------|-----------|
+      | Licencias del asistente (5 usuarios x 90€) | 450€/mes |
+
+      ---
+
+      ## Coste total Año 1
+
+      - Setup: 10.000€
+      - Licencias: 5.400€ (450€ x 12)
+      - **Total: 15.400€**
+
+  - id: comparativa
+    title: "Comparativa"
+    emoji: ""
+    meta: "Opciones en el mercado"
+    content: |
+      ## ¿Cuáles son las alternativas?
+
+      | Opción | Coste Año 1 | Coste 3 años | Resultado |
+      |--------|-------------|--------------|-----------|
+      | **No hacer nada** | 0€ | 0€ | Seguís perdiendo 48k€/año en tiempo |
+      | **Contratar administrativa** | 25.000€ | 75.000€ | Hace 1/10 de lo que hace el sistema |
+      | **CRM tipo Salesforce** | 15.000€+ | 45.000€+ | Sin automatización, rígido, odiáis usarlo |
+      | **Nuestro sistema** | **15.400€** | **20.800€** | **5x más rápido, para siempre** |
+
+      ---
+
+      ## La administrativa vs el sistema
+
+      | Concepto | Administrativa | Sistema |
+      |----------|---------------|---------|
+      | Coste año 1 | 25.000€ | 15.400€ |
+      | Coste año 2 | 25.000€ | 5.400€ |
+      | Coste año 3 | 25.000€ | 5.400€ |
+      | **Total 3 años** | **75.000€** | **26.200€** |
+      | Horario | 8h/día, L-V | 24/7 |
+      | Vacaciones | 30 días/año | 0 días |
+      | Bajas | Sí | No |
+      | Velocidad | Humana | Instantánea |
+      | Escala | Contratar otra | Mismo sistema |
+
+      **Ahorro en 3 años: 48.800€**
+
+  - id: garantia
+    title: "Garantía"
+    emoji: ""
+    meta: "Sin riesgo"
+    content: |
+      ## Nuestra garantía
+
+      > **Si en 30 días no veis valor real en vuestra operativa diaria, devolvemos el 50%.**
+
+      No os pedimos que confiéis ciegamente. Os pedimos que lo probéis.
+
+      Si después de un mes el equipo no lo usa, si no ahorra tiempo, si no aporta valor... os devolvemos la mitad.
+
+      Sin preguntas. Sin letra pequeña.
+
+      ---
+
+      ## Por qué ofrecemos esto
+
+      Porque **sabemos que funciona**.
+
+      Nosotros mismos operamos con este sistema. Cada email, cada propuesta, cada reunión... todo pasa por él.
+
+      No os vendemos algo que no usamos.
+
+  - id: pasos
+    title: "Próximos Pasos"
+    emoji: ""
+    meta: "Cómo empezamos"
+    content: |
+      ## El proceso
+
+      ### 1. Demo (Diciembre)
+      Os mostramos el sistema funcionando con ejemplos reales. Veis con vuestros propios ojos qué puede hacer.
+
+      ### 2. Decisión (Diciembre)
+      Si os convence, firmamos y empezamos en enero. Si no, aquí no ha pasado nada.
+
+      ### 3. Setup (Enero)
+      Configuramos todo: asistentes, conexiones, procesos personalizados. Formación al equipo.
+
+      ### 4. Operando (Febrero)
+      Empezáis el mes funcionando a máxima velocidad.
+
+      ---
+
+      ## Contacto
+
+      **Luis Alarcón de la Lastra**
+      luis.alarcon@missioia.com
+
+      **Ignacio Satrústegui**
+      ignacio.satrustegui@missioia.com
+
+      ---
+
+      *¿Cuándo os viene bien la demo?*

@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dismace × Missio IA | Inteligencia Artificial para Distribución</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dismace-blue: #1e3a5f;
+            --dismace-blue-light: #2d5a8a;
+            --missio-black: #000000;
+            --white: #ffffff;
+            --gray-100: #f8f9fa;
+            --gray-200: #e9ecef;
+            --gray-600: #6c757d;
+            --accent: #4a90d9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--dismace-blue);
+            color: var(--white);
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        /* Slide Container */
+        .slides-container {
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 80px;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .slide.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Backgrounds */
+        .bg-dark {
+            background: linear-gradient(135deg, var(--dismace-blue) 0%, #0f1f33 100%);
+        }
+
+        .bg-light {
+            background: var(--white);
+            color: var(--dismace-blue);
+        }
+
+        .bg-gradient {
+            background: linear-gradient(135deg, var(--dismace-blue) 0%, var(--dismace-blue-light) 50%, var(--accent) 100%);
+        }
+
+        .bg-black {
+            background: var(--missio-black);
+        }
+
+        /* Full image background */
+        .bg-image {
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.5rem;
+            font-weight: 300;
+            line-height: 1.6;
+            max-width: 900px;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+
+        .highlight {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .bg-light .highlight {
+            color: var(--dismace-blue-light);
+        }
+
+        /* Logos */
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .logo {
+            height: 60px;
+            object-fit: contain;
+        }
+
+        .logo-large {
+            height: 100px;
+        }
+
+        .logo-divider {
+            font-size: 2.5rem;
+            font-weight: 200;
+            opacity: 0.5;
+        }
+
+        /* Lists */
+        .feature-list {
+            list-style: none;
+            text-align: left;
+            font-size: 1.4rem;
+            line-height: 2.2;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .feature-list li::before {
+            content: "→";
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .bg-light .feature-list li::before {
+            color: var(--dismace-blue);
+        }
+
+        /* Cards */
+        .cards-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 40px;
+            flex: 1;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .bg-light .card {
+            background: var(--gray-100);
+            border: 1px solid var(--gray-200);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 1.1rem;
+            text-align: left;
+        }
+
+        /* Quote */
+        .quote {
+            font-size: 2.5rem;
+            font-style: italic;
+            font-weight: 300;
+            max-width: 1000px;
+            line-height: 1.4;
+            position: relative;
+            padding: 0 60px;
+        }
+
+        .quote::before,
+        .quote::after {
+            content: '"';
+            font-size: 6rem;
+            position: absolute;
+            opacity: 0.3;
+            font-family: Georgia, serif;
+        }
+
+        .quote::before {
+            top: -30px;
+            left: 0;
+        }
+
+        .quote::after {
+            bottom: -60px;
+            right: 0;
+        }
+
+        /* Timeline */
+        .timeline {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .timeline-item {
+            text-align: center;
+            flex: 1;
+        }
+
+        .timeline-year {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .timeline-text {
+            font-size: 1.1rem;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        .timeline-arrow {
+            font-size: 2rem;
+            opacity: 0.5;
+        }
+
+        /* Question Slide */
+        .question-mark {
+            font-size: 8rem;
+            font-weight: 800;
+            opacity: 0.2;
+            position: absolute;
+            right: 100px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .questions-list {
+            list-style: none;
+            font-size: 1.6rem;
+            line-height: 2.5;
+            text-align: left;
+        }
+
+        .questions-list li {
+            opacity: 0.9;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            z-index: 1000;
+            background: rgba(0,0,0,0.3);
+            padding: 15px 30px;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-btn {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-btn:hover {
+            background: rgba(255,255,255,0.4);
+            transform: scale(1.1);
+        }
+
+        .slide-counter {
+            font-size: 1rem;
+            opacity: 0.8;
+            min-width: 60px;
+            text-align: center;
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+            z-index: 1000;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .slide.active h1,
+        .slide.active h2,
+        .slide.active p,
+        .slide.active .feature-list,
+        .slide.active .cards-container,
+        .slide.active .quote {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .slide.active h1 { animation-delay: 0.1s; }
+        .slide.active h2 { animation-delay: 0.1s; }
+        .slide.active p { animation-delay: 0.2s; }
+        .slide.active .feature-list { animation-delay: 0.3s; }
+        .slide.active .cards-container { animation-delay: 0.3s; }
+
+        /* Two Column Layout */
+        .two-columns {
+            display: flex;
+            gap: 60px;
+            align-items: center;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        .column-text {
+            text-align: left;
+        }
+
+        .column-text h2 {
+            text-align: left;
+        }
+
+        .column-text p {
+            text-align: left;
+        }
+
+        /* Big Number */
+        .big-number {
+            font-size: 10rem;
+            font-weight: 800;
+            line-height: 1;
+            opacity: 0.15;
+            position: absolute;
+            right: 80px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Icon circles */
+        .icon-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+
+        .bg-light .icon-circle {
+            background: var(--gray-100);
+        }
+
+        /* Emphasis box */
+        .emphasis-box {
+            background: rgba(255,255,255,0.1);
+            border-left: 4px solid var(--accent);
+            padding: 30px 40px;
+            margin-top: 30px;
+            border-radius: 0 15px 15px 0;
+            text-align: left;
+        }
+
+        .emphasis-box p {
+            text-align: left;
+            font-size: 1.3rem;
+        }
+
+        /* Footer logos */
+        .footer-logos {
+            position: absolute;
+            bottom: 100px;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            opacity: 0.7;
+        }
+
+        .footer-logos img {
+            height: 30px;
+            filter: brightness(0) invert(1);
+        }
+
+        .bg-light .footer-logos img {
+            filter: none;
+        }
+
+        /* CTA Button */
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 20px 50px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(74, 144, 217, 0.4);
+        }
+
+        /* Small text */
+        .small-text {
+            font-size: 1rem;
+            opacity: 0.6;
+            margin-top: 20px;
+        }
+
+        /* Full image slide */
+        .full-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: #000;
+        }
+
+        /* Name cards simpler */
+        .name-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 30px 50px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: center;
+        }
+
+        .name-card h3 {
+            margin-bottom: 0;
+            font-size: 1.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <div class="slides-container">
+
+        <!-- SLIDE 1: Portada -->
+        <div class="slide active bg-dark" data-slide="1">
+            <div class="logo-container">
+                <img src="assets/dismace.png" alt="Dismace" class="logo logo-large">
+                <span class="logo-divider">×</span>
+                <img src="assets/logo-missio.png" alt="Missio IA" class="logo logo-large" style="filter: brightness(0) invert(1);">
+            </div>
+            <h1>Inteligencia Artificial<br>para Distribución</h1>
+            <p class="subtitle">11 de diciembre de 2025</p>
+        </div>
+
+        <!-- SLIDE 2: Quiénes somos (solo nombres) -->
+        <div class="slide bg-gradient" data-slide="2">
+            <img src="assets/logo-missio.png" alt="Missio IA" class="logo" style="filter: brightness(0) invert(1); margin-bottom: 40px;">
+            <h2>¿Quiénes somos?</h2>
+            <div class="cards-container">
+                <div class="name-card">
+                    <h3>Luis Alarcón</h3>
+                </div>
+                <div class="name-card">
+                    <h3>Ignacio Satrústegui</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 3: Por qué estamos aquí -->
+        <div class="slide bg-light" data-slide="3">
+            <h2>¿Por qué estamos aquí?</h2>
+        </div>
+
+        <!-- SLIDE 4: Lo que hace especial a Dismace -->
+        <div class="slide bg-dark" data-slide="4">
+            <h2>Lo que hace <span class="highlight">especial</span> a Dismace</h2>
+            <ul class="feature-list">
+                <li>30 años de experiencia en cerrajería</li>
+                <li>Relación directa con profesionales del sector</li>
+                <li>Conocimiento profundo del producto</li>
+                <li>Servicio personalizado que los grandes no dan</li>
+            </ul>
+            <div class="emphasis-box">
+                <p><strong>Esto es vuestra ventaja competitiva.</strong> Y la IA puede amplificarla.</p>
+            </div>
+        </div>
+
+        <!-- SLIDE 5: La oportunidad -->
+        <div class="slide bg-gradient" data-slide="5">
+            <h2>La oportunidad</h2>
+            <div class="two-columns">
+                <div class="column">
+                    <div class="card">
+                        <h3>Sin IA</h3>
+                        <p>Tareas repetitivas que no aportan valor. Tiempo perdido en consultas de stock, precios, pedidos...</p>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="card" style="border: 2px solid var(--accent);">
+                        <h3>Con IA</h3>
+                        <p>Más tiempo para lo que os hace únicos: el trato especial con el cerrajero, el asesoramiento experto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 6: Preguntas interactivas -->
+        <div class="slide bg-dark" data-slide="6">
+            <span class="question-mark">?</span>
+            <h2>Vamos a conocernos</h2>
+        </div>
+
+        <!-- SLIDE 7: 2017 El cambio -->
+        <div class="slide bg-dark" data-slide="7">
+            <span class="big-number">2017</span>
+            <div class="column-text" style="max-width: 700px;">
+                <h2 style="text-align: left;">"Attention is All You Need"</h2>
+                <p style="font-size: 1.4rem;">Google publicó un paper que lo cambió todo.</p>
+                <div class="emphasis-box">
+                    <p>Por primera vez, las máquinas empezaron a <strong>comprender</strong> el lenguaje. Las diferencias sutiles. El significado real.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 8: Quitarse el miedo -->
+        <div class="slide bg-gradient" data-slide="8">
+            <div class="icon-circle">🎯</div>
+            <h2>Entonces... ¿qué significa esto?</h2>
+            <h1 style="font-size: 3rem; margin-top: 20px;">Quitarse el miedo</h1>
+            <p style="margin-top: 30px;">
+                Es una tecnología que <strong>democratiza</strong> el poder.<br>
+                Es para todos. Es vuestra responsabilidad aprender a usarla.
+            </p>
+        </div>
+
+        <!-- SLIDE 9: Los Luditas -->
+        <div class="slide bg-dark" data-slide="9">
+            <h2>¿Conocéis a los Luditas?</h2>
+            <p style="font-size: 1.4rem; max-width: 800px; margin-bottom: 30px;">
+                Revolución Industrial. Rompían las máquinas<br>
+                porque pensaban que les quitarían el trabajo.
+            </p>
+            <div class="emphasis-box">
+                <p><strong>¿Qué pasó con ellos?</strong></p>
+            </div>
+        </div>
+
+        <!-- SLIDE 10: Vista de pájaro - Todo el conocimiento -->
+        <div class="slide" data-slide="10" style="padding: 0; background: #000;">
+            <img src="assets/vista-pajaro.png" alt="Vista de pájaro" class="full-image">
+        </div>
+
+        <!-- SLIDE 11: Centauro -->
+        <div class="slide" data-slide="11" style="padding: 0; background: #000;">
+            <img src="assets/centauro.jpeg" alt="Centauro" class="full-image">
+        </div>
+
+        <!-- SLIDE 12: Empezar poco a poco -->
+        <div class="slide bg-gradient" data-slide="12">
+            <h2>La buena noticia</h2>
+            <h1 style="font-size: 3.5rem; margin-top: 20px;">Solo hay que empezar</h1>
+            <p style="margin-top: 30px;">
+                Poco a poco. Sin miedo.<br>
+                Y cuando veáis el potencial...<br>
+                <strong>os saldrá solo seguir.</strong>
+            </p>
+        </div>
+
+        <!-- SLIDE 13: Demos -->
+        <div class="slide bg-dark" data-slide="13">
+            <h2>Vamos a verlo en acción</h2>
+            <h1 style="font-size: 4rem; margin-top: 20px;">🎬 Demos</h1>
+            <p style="margin-top: 30px; opacity: 0.8;">
+                Productividad personal + Productividad organizativa
+            </p>
+        </div>
+
+        <!-- SLIDE 14: Cierre -->
+        <div class="slide bg-dark" data-slide="14">
+            <div class="logo-container">
+                <img src="assets/dismace.png" alt="Dismace" class="logo">
+                <span class="logo-divider">×</span>
+                <img src="assets/logo-missio.png" alt="Missio IA" class="logo" style="filter: brightness(0) invert(1);">
+            </div>
+            <h1 style="font-size: 3rem;">Empieza mañana</h1>
+            <p style="font-size: 1.5rem; margin-bottom: 30px;">
+                ChatGPT es gratis. Sin instalación.<br>
+                <strong>Solo hay que empezar.</strong>
+            </p>
+            <a href="https://chat.openai.com" target="_blank" class="cta-btn">Ir a ChatGPT →</a>
+            <p class="small-text">¿Queréis ir más allá? Hablemos.</p>
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <button class="nav-btn" id="prevBtn">←</button>
+        <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">14</span></span>
+        <button class="nav-btn" id="nextBtn">→</button>
+    </nav>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        let currentSlide = 1;
+
+        document.getElementById('totalSlides').textContent = totalSlides;
+
+        function showSlide(n) {
+            if (n < 1) n = 1;
+            if (n > totalSlides) n = totalSlides;
+
+            currentSlide = n;
+
+            slides.forEach((slide, index) => {
+                slide.classList.remove('active');
+                if (index === n - 1) {
+                    slide.classList.add('active');
+                }
+            });
+
+            document.getElementById('currentSlide').textContent = currentSlide;
+            document.getElementById('progressBar').style.width = ((currentSlide / totalSlides) * 100) + '%';
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+
+        // Button navigation
+        document.getElementById('nextBtn').addEventListener('click', nextSlide);
+        document.getElementById('prevBtn').addEventListener('click', prevSlide);
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') {
+                e.preventDefault();
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                prevSlide();
+            }
+        });
+
+        // Touch/swipe navigation
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        document.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        document.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            if (touchStartX - touchEndX > 50) {
+                nextSlide();
+            } else if (touchEndX - touchStartX > 50) {
+                prevSlide();
+            }
+        });
+
+        // Click to advance (except on buttons)
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.nav') && !e.target.closest('a')) {
+                nextSlide();
+            }
+        });
+
+        // Initialize
+        showSlide(1);
+    </script>
+</body>
+</html>

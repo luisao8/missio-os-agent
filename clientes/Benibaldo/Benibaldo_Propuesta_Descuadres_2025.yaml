@@ -1,0 +1,429 @@
+---
+title: "Sistema de Deteccion de Descuadres de Almacen"
+subtitle: "Propuesta para Grupo Benibaldo"
+client: "neutral"
+date: "2025-12-03"
+author: "Missio IA"
+
+sections:
+  - id: el-problema
+    title: "El Problema"
+    emoji: ""
+    meta: "Lo que esta pasando ahora en Benibaldo"
+    content: |
+      Benibaldo enfrenta descuadres de inventario acumulados en la gestion de lotes que generan:
+
+      - **Perdida de dinero**: Productos caducados no detectados a tiempo
+      - **Informes inutiles**: Datos de caducidad erroneos por descuadres
+      - **Tiempo manual insostenible**: Revision caso por caso sin sistema
+      - **Decisiones ciegas**: Inventario con errores = estrategia equivocada
+
+      El problema no es nuevo, pero **la escala hace imposible la revision manual**:
+
+      - ~930 productos distintos movidos diariamente
+      - ~4,000 lotes activos simultaneamente
+      - ~5,000 lineas de albaran por dia
+
+      Revisar manualmente cada movimiento requeriria **horas diarias** que el equipo no tiene.
+
+  - id: la-solucion
+    title: "La Solucion"
+    emoji: ""
+    meta: "5 Detectores Inteligentes que trabajan juntos"
+    content: |
+      Un sistema automatizado que analiza **todas las lineas de movimiento diariamente** y detecta los 5 tipos principales de descuadres de almacen.
+
+      **Como funciona:**
+
+      1. **Procesamiento nocturno** (02:00 AM): El sistema se conecta via VPN a la base de datos SQL Server
+      2. **Analisis completo**: Los 5 detectores procesan todos los movimientos del dia
+      3. **Deteccion inteligente**: Cada caso recibe una puntuacion de severidad
+      4. **Informe diario** (08:00 AM): Email con casos ordenados por criticidad
+
+      **Compromiso doble:**
+
+      - **Minimo**: Avisos diarios de descuadres detectados
+      - **Objetivo**: Sistema autonomo que sugiere origen del problema y posibles soluciones para cada caso
+
+  - id: los-5-casos
+    title: "Los 5 Casos de Descuadres"
+    emoji: ""
+    meta: "Cada detector es especialista en un tipo de error"
+    subsections:
+      - title: "Caso 1: Mismo Producto, Lotes Similares"
+        content: |
+          **Que detecta:**
+
+          Errores tipograficos en el etiquetado manual de lotes. Ejemplo: lote 15111224 vs 16111224 (1 caracter diferente).
+
+          **Sintoma tipico:**
+
+          - Mismo producto (ej: 1086 - CORAZON DE CADERA)
+          - Lote A: -4.22 kg, -1 ud (negativo)
+          - Lote B: +4.23 kg, +1 ud (positivo)
+          - Balance: 0.01 kg (casi perfecto)
+
+          **Como funciona:**
+
+          - Algoritmo de similitud entre codigos de lote
+          - Validacion de balance de kg (tolerancia 0.05kg)
+          - Priorizacion por confianza
+
+      - title: "Caso 2: Productos Distintos, Mismo Lote"
+        content: |
+          **Que detecta:**
+
+          Un lote NO puede estar en dos productos distintos. Si ocurre, es error de entrada o preparacion.
+
+          **RED FLAG critica:**
+
+          - Producto A: 787D (Salmon ahumado)
+          - Producto B: 787BD (Salmon ahumado CON pimienta)
+          - Ambos con lote 34050623 - Imposible fisicamente
+
+          **Como funciona:**
+
+          - Deteccion de lote compartido entre productos
+          - Analisis de similitud de codigos (787D vs 787BD)
+          - Analisis de descripciones similares
+          - Validacion de balance de kg
+
+      - title: "Caso 3: Sin Motivo Aparente"
+        content: |
+          **Que detecta:**
+
+          Stock negativo sin lote similar evidente. Causa tipica: inventarios fisicos mal contados.
+
+          **Analisis requerido:**
+
+          1. Reconstruir balance esperado: Compras - Ventas - Regularizaciones
+          2. Si balance esperado > 0 pero stock real < 0: Error de inventario
+          3. Identificar regularizacion mas cercana en fecha
+          4. Comparar conteo fisico vs teorico
+
+          **Ejemplo:**
+
+          - Producto: 5365 - JAMON 50% IBERICO
+          - Stock esperado: +40.6 kg
+          - Stock real: -0.50 kg
+          - Regularizacion sospechosa: 23/09/2025 (conteo 8 ud menos)
+
+      - title: "Caso 4: Lotes Zombie"
+        content: |
+          **Que detecta:**
+
+          Lotes con 0 unidades pero kg residuales positivos (0.02kg, 0.76kg...).
+
+          **Para que sirve:**
+
+          - Identificar kg "bloqueados" que no se pueden vender
+          - Generar lista de regularizacion masiva
+          - Limpiar inventario de residuos acumulados
+
+          **Como funciona:**
+
+          - Deteccion directa: unidades = 0 y kg > 0
+          - Ordenar por kg descendente (priorizar mas grandes)
+          - Generar CSV importable para regularizacion
+
+      - title: "Caso 5: Desviacion de Peso en Ventas"
+        content: |
+          **Que detecta:**
+
+          Ventas con peso anomalo (>20% desviacion del peso medio por lote).
+
+          **Insight critico:**
+
+          La variabilidad debe calcularse POR LOTE, no por producto global.
+
+          - Lote A del producto X: 10kg +/-10%
+          - Lote B del producto X: 8kg +/-10%
+          - No usar 20% fijo para producto X
+
+          **Ejemplo:**
+
+          - Producto: 2631 - VINO TINTO CRIANZA
+          - Lote: L-1/21
+          - Peso medio historico: 0.75 kg/ud
+          - Venta anomala: 5.00 kg en 1 ud = +566% desviacion
+          - Posible causa: Error de tecleo (50 a 5.00)
+
+  - id: arquitectura
+    title: "Como Funciona el Sistema"
+    emoji: ""
+    meta: "Arquitectura tecnica"
+    content: |
+      ### Proceso diario
+
+      **02:00 AM - Captura completa**
+
+      - Conexion via VPN a SQL Server (solo lectura)
+      - Extraccion de todos los movimientos del dia (~5,000 lineas)
+      - Analisis completo de senales de sospecha
+
+      **02:05 AM - Analisis multidimensional**
+
+      - Los 5 detectores procesan todas las lineas en paralelo
+      - Cada detector anade su analisis especifico
+      - Puntuacion combinada final
+
+      **02:10 AM - Generacion de informe**
+
+      - Casos ordenados por severidad
+      - Categorizacion: CRITICO, ALTO, MEDIO, BAJO
+      - Sugerencias de origen y posibles soluciones
+
+      **08:00 AM - Entrega**
+
+      - Email automatico con informe adjunto
+      - Formato a validar con Benibaldo (PDF, HTML, Excel)
+      - Almacenamiento en carpetas Microsoft o sistema preferido
+
+      ### Stack tecnico
+
+      - **Cloud Run + Docker**: Infraestructura escalable
+      - **SQL Server**: Acceso via VPN (solo lectura)
+      - **Python**: Procesamiento y analisis
+      - **Deteccion inteligente**: Sistema de scoring multidimensional
+
+  - id: implementacion
+    title: "Plan de Implementacion"
+    emoji: ""
+    meta: "Enero - Abril 2025"
+    content: |
+      ### Antes de comenzar (Diciembre 2024)
+
+      Coordinacion y preparacion:
+
+      - Acceso VPN a base de datos
+      - Coordinacion con Distri 2000 para entender su sistema
+      - Analisis preliminar de estructura de datos
+      - Preparacion de credenciales
+
+      ### 15 Enero - 30 Abril 2025 (4 meses desarrollo)
+
+      Iremos trabajando en los 5 detectores de forma progresiva, poniendo en produccion cada uno conforme este listo.
+
+      **Hitos principales:**
+
+      - **Mes 1 (Enero)**: Exploracion completa de BD + primeros detectores simples (Casos 4 y 1)
+      - **Mes 2 (Febrero)**: Detectores complejos (Casos 5 y 2)
+      - **Mes 3 (Marzo)**: Detector mas complejo (Caso 3) + calibracion
+      - **Mes 4 (Abril)**: Sistema completo en produccion + formacion equipo
+
+      **Entrega final: 30 Abril 2025**
+
+      **Ventaja clave**: Cada detector se pone en produccion inmediatamente al terminar. No hay que esperar al final para empezar a ver valor.
+
+  - id: inversion
+    title: "Inversion"
+    emoji: ""
+    meta: "Sistema llave en mano + Mantenimiento"
+    content: |
+      ### Sistema Completo: 25.000 EUR (sin IVA)
+
+      El precio incluye el desarrollo e implementacion de los 5 detectores trabajando de forma conjunta para resolver el problema completo de descuadres.
+
+      **Los 5 detectores incluidos:**
+
+      - Caso 1: Mismo producto, lotes similares
+      - Caso 2: Productos distintos, mismo lote
+      - Caso 3: Sin motivo aparente
+      - Caso 4: Lotes zombie
+      - Caso 5: Desviacion peso ventas
+
+      **TOTAL: 25.000 EUR**
+
+      ### Mantenimiento: Desde 500 EUR/mes (despues de Abril 2025)
+
+      **Incluye:**
+
+      - Infraestructura cloud (servidor + procesamiento diario)
+      - Soporte tecnico (email, respuesta <48h)
+      - Ajustes de thresholds segun evolucion del negocio
+      - Actualizaciones y mejoras menores
+      - Monitorizacion y alertas
+      - Backups y seguridad
+
+      **Importante**: El coste de mantenimiento dependera del consumo real de computo y tokens de procesamiento. Validaremos el consumo durante los primeros meses y ajustaremos si es necesario.
+
+      **Por que 500 EUR/mes minimo:**
+
+      El sistema procesa diariamente ~5.000 lineas de albaran, ~4.000 lotes activos y ~930 productos. Cada analisis requiere que los modelos de IA procesen y crucen toda esta informacion para detectar patrones de error. Esto implica un consumo significativo de tokens de procesamiento, especialmente en los casos mas complejos como el Caso 3 (sin motivo aparente) donde hay que reconstruir balances historicos.
+
+      A esto se suma la infraestructura cloud (servidor, almacenamiento, envio de emails) que debe estar operativa 24/7.
+
+      **Minimo garantizado: 500 EUR/mes**
+
+  - id: roi
+    title: "Retorno de la Inversion"
+    emoji: ""
+    meta: "Por que esta inversion se paga sola"
+    content: |
+      ### El coste real de NO actuar
+
+      Cada dia sin sistema de deteccion, Benibaldo esta perdiendo dinero de tres formas:
+
+      | Concepto | Impacto Estimado |
+      |----------|------------------|
+      | **Horas de revision manual** | 8-10h/semana del equipo |
+      | **Mermas no detectadas** | 1-2% del volumen mensual |
+      | **Decisiones sobre datos erroneos** | Incuantificable pero real |
+
+      ### Ahorro directo con el sistema
+
+      **1. Tiempo del equipo liberado**
+
+      - Situacion actual: 8-10 horas/semana revisando descuadres manualmente
+      - Con el sistema: <1 hora/semana (solo revisar informe)
+      - **Ahorro: ~400 horas/ano** = Tiempo que el equipo puede dedicar a tareas de valor
+
+      **2. Reduccion de mermas**
+
+      - Los descuadres no detectados se convierten en mermas reales
+      - Deteccion temprana = correccion antes de que el problema escale
+      - **Estimacion conservadora**: Reduccion del 70-80% de mermas evitables
+
+      **3. Mejor toma de decisiones**
+
+      - Inventario fiable = pedidos mas precisos
+      - Menos stock-outs por datos erroneos
+      - Menos sobrestock por conteos incorrectos
+
+      ### Los numeros
+
+      | Metrica | Sin Sistema | Con Sistema |
+      |---------|-------------|-------------|
+      | Descuadres detectados a tiempo | ~40% | >95% |
+      | Tiempo de deteccion | 2-5 dias | <24 horas |
+      | Horas semanales dedicadas | 8-10h | <1h |
+      | Mermas por errores no detectados | 100% | <25% |
+
+      ### Payback estimado
+
+      Basandonos en empresas similares del sector alimentacion:
+
+      - **Inversion**: 25.000 EUR
+      - **Ahorro anual estimado**: 25.000-40.000 EUR (horas + mermas + eficiencia)
+      - **Payback**: 8-12 meses
+
+      **A partir del segundo ano, el sistema genera ahorro neto.**
+
+      ### Lo que no se puede medir (pero importa)
+
+      - Tranquilidad de saber que el inventario es fiable
+      - Capacidad de respuesta ante auditorias
+      - Confianza en los datos para tomar decisiones estrategicas
+      - Equipo enfocado en tareas de valor, no en apagar fuegos
+
+  - id: formato-informe
+    title: "Formato del Informe"
+    emoji: ""
+    meta: "Flexible segun preferencia de Benibaldo"
+    content: |
+      ### Opciones de formato
+
+      **PDF (recomendado para archivo)**
+
+      - Facil de almacenar y compartir
+      - Visualmente estructurado
+      - Ideal para revision rapida
+
+      **HTML (recomendado para interaccion)**
+
+      - Links directos a registros del ERP
+      - Navegacion entre secciones
+      - Mejor experiencia en pantalla
+
+      **Excel (recomendado para accion)**
+
+      - Filtrable y ordenable
+      - Importable a otros sistemas
+      - Ideal para trabajo operativo
+
+      ### Contenido del informe
+
+      Cada informe diario incluira:
+
+      **Resumen ejecutivo:**
+
+      - Total de casos detectados
+      - Distribucion por severidad (CRITICO, ALTO, MEDIO, BAJO)
+      - Tendencia vs dias anteriores
+
+      **Detalle por caso:**
+
+      - Tipo de descuadre
+      - Productos y lotes afectados
+      - Kg/unidades implicados
+      - Documentos relacionados (albaranes, regularizaciones)
+      - Origen probable del error
+      - Accion sugerida
+
+      **CSV adjunto:**
+
+      - Lista de regularizaciones sugeridas
+      - Formato importable a DISTRI 2000
+
+  - id: que-incluye
+    title: "Que Incluye"
+    emoji: ""
+    content: |
+      ### En los 25.000 EUR
+
+      - 5 detectores funcionando en produccion
+      - Informe diario automatizado (formato a elegir)
+      - Calibracion con equipo Benibaldo (incluida en timeline)
+      - Documentacion tecnica completa
+      - Soporte durante implementacion (4 meses)
+      - Formacion al equipo
+      - Deploy en produccion con monitorizacion
+      - **Puestas en produccion progresivas** (no esperar al final)
+
+      ### En el mantenimiento mensual (desde 500 EUR)
+
+      - Infraestructura cloud operativa 24/7
+      - Procesamiento diario automatico
+      - Soporte tecnico continuo
+      - Ajustes y mejoras menores
+      - Monitorizacion y alertas
+      - Backups regulares
+
+      ### Fuera de scope (a discutir si se requiere)
+
+      - Modificaciones mayores en algoritmos (nuevos casos)
+      - Integracion con otros sistemas externos
+      - Formacion adicional mas alla de la inicial
+
+  - id: proximos-pasos
+    title: "Proximos Pasos"
+    emoji: ""
+    content: |
+      ### 1. Confirmacion por parte de Benibaldo
+
+      - Revisar propuesta y confirmar scope
+      - Validar pricing (25.000 EUR inicial + mantenimiento desde 500 EUR/mes)
+      - Definir formato preferido de informe (PDF/HTML/Excel)
+
+      ### 2. Kickoff y configuracion
+
+      - Reunion para organizar acceso VPN
+      - Coordinacion con Distri 2000 para conocer base de datos
+      - Preparacion de credenciales de acceso
+      - Inicio trabajo preliminar: Diciembre 2024
+
+      ### 3. Inicio desarrollo (15 Enero 2025)
+
+      - Reunion tecnica con David Garcia Nadal
+      - Acceso completo a base de datos para analisis
+      - Comienzo del desarrollo de los 5 detectores
+
+      ---
+
+      **Contacto:**
+
+      Luis Alarcon de la Lastra
+      luis.alarcon@missioia.com
+
+      Ignacio Satrustegui
+      ignacio.satrustegui@missioia.com

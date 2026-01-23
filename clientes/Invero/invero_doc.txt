@@ -1,0 +1,1867 @@
+INVESTIGACIÓN CEREBRO INVERO
+Stack Tecnológico y Análisis de Mercado
+
+Documento de trabajo interno - Missio IA para Invero Capital
+Fecha: 30 octubre 2025
+
+RESUMEN EJECUTIVO
+
+EL CEREBRO INVERO: VENTAJA COMPETITIVA
+
+Este documento recoge la investigación realizada por Missio IA para el desarrollo del "Cerebro Invero": un motor inteligente que convierte mercado inmobiliario fragmentado, opaco y reactivo en una fuente de ventaja competitiva permanente.
+
+No es un sistema de automatización.
+
+Es la inteligencia que permite a Invero:
+
+✅ VER OPORTUNIDADES antes que la competencia (alertas <10 min vs espera manual)
+✅ ENTENDER MERCADOS con señales que otros no capturan 
+✅ TOMAR DECISIONES mejores 
+✅ ACTUAR PROACTIVAMENTE sobre deals off-market antes de salir a mercado
+✅ CONSTRUIR VENTAJA DEFENSIVA que la competencia tardará 18-24 meses en copiar
+
+El Cerebro Invero es la diferencia entre ser REACTIVO (esperar a que salga al mercado) y ser PROACTIVO (predecir qué va a salir y llegar primero).
+
+Cada día de delay en construcción es un día que la competencia se acerca.
+
+---
+
+La investigación cubre:
+
+📊 INTELIGENCIA DE MERCADO
+• 40+ fuentes de datos públicas, privadas y proprietarias
+• Indicadores económicos, demográficos, de movilidad, de competencia
+• Sistemas sobre los que montar alertas en tiempo real <10 minutos
+• Análisis predictivo para anticipar movimientos
+
+🧠 VALORACIÓN Y ANÁLISIS INTELIGENTE
+• Enriquecimiento automático de oportunidades con contexto
+• Scoring predictivo (probabilidad de éxito, rentabilidad, riesgo)
+• Comparables automáticos vs mercado
+• Risk assessment de inquilinos y zonas
+
+🎯 MATCHING Y DECISIÓN
+• Algoritmos que conectan oportunidades con inversores adecuados
+• Recomendaciones en segundos vs horas de análisis
+• Validación cruzada de datos para evitar sorpresas
+• Narrative intelligence para entender "por qué" ocurren cambios
+
+⚡ VENTAJA TEMPORAL
+• Invero se entera, contacta, y cierra primero
+• Outcome: Deals mejores, yields superiores, reputación de "tech-first" y valoración más alta de la compañía.
+
+
+---
+
+1. STACK TECNOLÓGICO - APIS Y PROVEEDORES DE DATOS
+
+Tras analizar el mercado de datos inmobiliarios y APIs disponibles, hemos identificado varias posibilidades por categoría que pueden aportar para construir el Cerebro Invero.:
+
+1.1 PUNTOS DE INTERÉS (POI) Y BÚSQUEDA LOCAL
+
+
+• Foursquare Places API - Elegida por ahora
+
+  DESCRIPCIÓN:
+  Base de datos global de 100M+ establecimientos con 16.000M check-ins verificados
+  y 1.000M+ fotos/tips/reseñas. API especializada en analizar POIs con señales de
+  popularidad y engagement en tiempo real.
+
+  DATOS DISPONIBLES (por establecimiento):
+  • Identificación: FSQ ID, nombre, categoría (1,500+ categorías)
+  • Ubicación: Lat/lon, dirección completa, código postal
+  • Contacto: Teléfono, email, web, redes sociales
+  • Marca: Cadena u operador (identifica ocupante)
+  • Popularidad: Rating (0-10), check-ins históricos, tips
+  • Horarios: Apertura/cierre, horarios especiales
+  • Fotos: URLs de fotos del lugar, fachada
+  • Valoración de usuario: Likes/dislikes, reviews
+  • Confianza: Confidence score de precisión datos
+
+  SEÑALES ÚNICAS DE FOURSQUARE:
+  ✅ Check-in density: Proxy de tráfico real (no synthetic)
+  ✅ Venue ranking: Score normalizado por categoría y zona
+  ✅ Tips & reviews: Sentimiento de usuarios
+  ✅ Trending: Cuáles venues están subiendo/bajando popularidad
+  ✅ Temporal patterns: Cuándo viene gente (pico horarios)
+  ✅ Competencia visible: Todos los competidores de categoría en zona
+
+  CASOS DE USO PARA INVERO:
+
+  1) IDENTIFICACIÓN DE OCUPANTE + SALUD
+     → Buscar "Retail + Moda" en Barrio Salamanca
+     → Ver todas las tiendas, ratings, check-ins
+     → Identifica: Zara, H&M, Pull & Bear
+     → Analiza: Rating Zara 8.5/10 vs competencia 7.2/10 → Zara es fuerte
+
+  2) DENSIDAD COMPETENCIA POR ZONA
+     → Query: Restaurantes en radio 500m de Serrano 32
+     → Resultado: 47 competidores identificados
+     → Agregación: 8,540 check-ins promedio por restaurante
+     → Tu local: Trend creciente (+23% YoY) vs competencia (+8%)
+     → Insight: Zona hot, competencia pero con momentum
+
+  3) ROTATION DETECTION (Proxy)
+     → Comparar snapshot Foursquare mes actual vs mes anterior
+     → Si local "Pasta Fresca" desaparece → Rotación
+     → Si nuevo local "Thai Kitchen" aparece → Nueva marca entra
+     → Permite detectar cambios de inquilino semanas antes que censadas
+
+  4) TREND ANALYSIS (Forecasting)
+     → Track: Check-in trends de competidores
+     → Si Starbucks check-ins -30% YoY en Serrano
+     → + Ad spend down 25% (via SimilarWeb)
+     → + Rating down (5.1 → 4.6)
+     → Predicción: Probable no renovación 6-12 meses
+
+  5) PICKUP ALERTS (Oportunidades)
+     → Monitor: Nuevos locales emergentes en zona
+     → Si "Uniqlo" abre en barrio Salamanca (nuevo POI en Foursquare)
+     → + Rating alto inmediato (8.0+)
+     → + Check-ins explosion en primeras semanas
+     → Alert: Zona upgrading, oportunidad entrada premium
+
+  NIVEL GEOGRÁFICO: Barrio/código postal
+  ✅ Buscar por radius, bounding box, o polygon
+
+  docs.foursquare.com/developer/
+
+• HERE Geocoding & Search
+  Geocodificación profesional, alternativa enterprise a Google
+  here.com
+
+• Yelp Fusion API
+  Detalles de negocio y reseñas (comercios y hostelería)
+  Yelp Fusion API
+
+1.2 MOVILIDAD Y FOOTFALL (VISITAS A TIENDAS/ZONAS)
+
+• Placer.ai - VISTO PARA FUTURO
+  Estándar de facto para foot traffic y "trade areas"
+  Ideal para scoring de ejes comerciales
+  placer.ai
+
+• Cuebiq
+  "Privacy-first" con estándares NAI (útil para GDPR)
+  Cuebiq Group
+
+
+1.3 GASTO/VENTAS CON TARJETA (MACRO & MICRO)
+
+• Mastercard SpendingPulse
+  Índice macro de venta retail 
+  Cortes por sector y geografía
+  mastercardservices.com
+
+• Affinity Solutions
+  Consumer purchase insights (panel tarjetas)
+  Affinity Solutions
+
+• Earnest Analytics
+  Datasets transaccionales para cuota/crecimiento por marca
+  Útil para "health" de cadenas inquilinas
+  Earnest Analytics
+
+1.4 INTELIGENCIA DIGITAL (TRÁFICO WEB/APP, ADS)
+
+• Similarweb API
+  Share de tráfico, audiencia, engagement e-commerce
+  Útil para vigor de inquilinos/competidores
+  developers.similarweb.com
+
+• data.ai (App Annie)
+  Uso/ingresos de apps móviles
+  Para retailers con canal app (moda, delivery, etc.)
+  helpcenter.data.ai
+
+• Sensor Tower / Pathmatics
+  Ad spend y creatividades por canal
+  Señal de "agresividad comercial" de marcas
+  Sensor Tower
+
+• BuiltWith API
+  Tech stack de sitios web (carrito, checkout, CDP)
+  Señales de madurez digital de inquilinos
+  api.builtwith.com
+
+1.5 DATOS CORPORATIVOS (FIRMOGRÁFICA & CORPORATE GRAPH)
+
+• Dun & Bradstreet (D&B Direct+)
+  D-U-N-S, familia corporativa, riesgo/impagos
+  Clave para evaluar covenant de inquilinos
+  directplus.documentation.dnb.com
+
+• Moody's / BvD Orbis
+  Cobertura de empresas privadas global
+  Participaciones, directivos, cuentas
+  API enterprise
+
+• Data Axle
+  Base de negocios con atributos B2B/POI
+
+• OpenCorporates (open/comercial)
+  Registros mercantiles con provenance
+  Excelente para trazabilidad
+  api.opencorporates.com
+
+1.6 NOTICIAS & SEÑAL NARRATIVA (ALERTAS DE MARCA/UBICACIÓN)
+
+• GDELT (open source)
+  APIs para noticias globales con geolocalización
+  Perfecto para watchlists de inquilinos/calles
+  gdeltproject.org
+
+• newsapi.org 
+  Agregadores comerciales para titulares/contenido
+  News API
+
+• Escrapeo:
+  - EjePrime (especializado retail/comercial)
+  - El Economista (Inmobiliario)
+  - Cinco Días (Real Estate)
+  - Expansión (Vivienda)
+  - EjePrime (especializado retail/comercial)
+  - Idealista News
+  - Financial Food (retail news)
+
+---
+
+1.7 IMÁGENES DE CALLE (FACHADA, VISIBILIDAD, OBRAS)
+
+• Mapillary (Meta) - VISTO PARA FUTURO
+  Gran cobertura y API abierta
+  Para extraer señales visuales (esquinas, toldos, rótulos)
+  help.mapillary.com
+
+• KartaView (open)
+  Alternativa open a Street View
+  Útil donde Mapillary no cubre
+  kartaview.org
+
+• Google Street View Static/Publish
+  Cobertura top pero ojo cuotas 
+
+1.8 DEMOGRAFÍA Y SOCIOECONÓMICO 
+
+- Población (edad, género, composición familiar)
+- Renta per cápita y poder adquisitivo
+- Nivel educativo, origen/nacionalidad
+- Proyecciones de crecimiento poblacional
+- Tasa de desempleo, salarios medios
+- Gasto medio por hogar
+
+A) FUENTES OPEN DATA (ESPAÑA) - COSTE CERO
+
+• INE (Instituto Nacional de Estadística) - FUNDAMENTAL
+  - Censo Anual de Población (datos hasta nivel sección censal)
+  - Atlas de Distribución de Renta de los Hogares
+  - Indicadores Urbanos (526 barrios en 16 ciudades)
+  - Encuesta Continua de Hogares
+  - Datos de nivel educativo, ocupación, nacionalidad
+
+  GRANULARIDAD: Municipio, Distrito, Barrio, Sección Censal
+
+ OPCIÓN 1: ADRH (ATLAS DISTRIBUCIÓN RENTA HOGARES) — MEJOR OPCIÓN A NIVEL BARRIO
+
+  DESCRIPCIÓN:
+  Sistema de datos del INE que construye indicadores estadísticos de renta media y su distribución
+  a partir de enlace entre datos de población (INE) + datos tributarios (Agencia Tributaria)
+
+  NIVEL GEOGRÁFICO: Sección censal (36.500 en España, ~1.300 hab. cada una) = BARRIO REAL
+  Es la unidad administrativa más pequeña posible
+
+  VARIABLES DISPONIBLES:
+  • Renta bruta media del hogar (€/año)
+  • Distribución de ingresos por fuente:
+    - Salarios
+    - Pensiones
+    - Prestaciones por desempleo
+    - Otras prestaciones (dependencia, renta mínima)
+    - Otros ingresos
+  • Indicadores de desigualdad (Gini, P80/P20)
+  • Renta disponible media
+
+  ACTUALIZACIÓN: Anual (últimos datos: 2023, publicados Oct 2024)
+  ACCESO:
+  • datos.gob.es - API + descarga CSV/Excel directo
+  • www.ine.es - Interfaz visual + descarga
+  • elDiario.es - Herramienta interactiva con mapa (publicado anualmente)
+
+  CÓMO OBTENER DATOS:
+  1. Acceder a: www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177088
+  2. Seleccionar año (2023 es última disponible)
+  3. Descargar por: municipios, distritos, secciones censales
+  4. Formatos: CSV, Excel, JSON via API
+  5. API Identifier: 30896 (renta media/mediana), 30999 (distribución por fuente)
+
+  COSTE: Gratis
+
+  VENTAJAS:
+  ✅ Datos OFICIALES del INE (máxima confiabilidad)
+  ✅ Llega a nivel SECCIÓN CENSAL (verdadero barrio)
+  ✅ Incluye DESEMPLEO (via "prestaciones por desempleo")
+  ✅ Público, sin restricciones comerciales
+  ✅ Histórico desde 2013 disponible
+  ✅ Excelente para enriquecer propiedades por ubicación
+
+  DESVENTAJAS:
+  ⚠️ Lag temporal 1 año (2023 publicado en Oct 2024)
+  ⚠️ Datos agregados, no individuales
+  ⚠️ No incluye gasto específico por hogar
+  ⚠️ Cobertura parcial: Navarra y Euskadi no incluidas (utilizan haciendas forales)
+
+🔥 OPCIÓN 3: PANEL DE INDICADORES MADRID — ⭐ MEJOR PARA MADRID, NIVEL BARRIO
+
+  DESCRIPCIÓN:
+  Dataset oficial del Ayuntamiento de Madrid con 45 indicadores socioeconómicos, demográficos,
+  educativos, de vivienda y calidad de vida a nivel barrio y distrito.
+
+  NIVEL GEOGRÁFICO: Barrio y Distrito de Madrid
+  ✅ Verdadero nivel barrio (12 distritos, múltiples barrios cada uno)
+
+  VARIABLES ECONÓMICAS DISPONIBLES:
+  • DESEMPLEO (tasa de desocupación por barrio)
+  • Calidad de vida
+  • Educación (equipamientos escolares)
+  • Vivienda
+  • Medio ambiente
+  • Participación ciudadana
+
+  DETALLES:
+  • Cubre: Toda la ciudad de Madrid por barrios
+  • Histórico: 2016-2025 disponible
+  • Actualización: Anual
+  • Formato: CSV (2020-2025 compilado), XLS (por año), PDF (informes)
+
+  ACCESO:
+  • datos.madrid.es - Portal oficial Ayuntamiento Madrid
+  • datos.gob.es - Espejo del dataset
+  • visualizadatos.madrid.es - Herramienta interactiva con mapas
+
+  CÓMO OBTENER:
+  1. Ir a: datos.madrid.es/catalogo/...
+  2. Descargar: "Estudio de indicadores de distritos y barrios 2020-2025 (versión CSV)"
+     (30,117 KB, con 15,346 descargas históricos)
+  3. O acceder a versiones XLS anuales (2025, 2024, 2023, etc.)
+  4. Incluye fichero "Estructura y variables disponibles" (XLSX) detallando todas
+
+  COSTE: Gratis
+
+  VENTAJAS:
+  ✅ Datos OFICIALES del Ayuntamiento (máxima confiabilidad local)
+  ✅ Incluye DESEMPLEO real por barrio
+  ✅ Nivel barrio verdadero (no sección censal)
+  ✅ Múltiples años para análisis de tendencias
+  ✅ CSV descargable directo
+  ✅ Herramienta visual integrada para exploración
+
+  COMPLEMENTARIEDAD ADRH vs PANEL MADRID:
+  • ADRH: Sección censal, renta detallada, todo España (pero sin desempleo explícito)
+  • PANEL MADRID: Barrio, desempleo explícito, SOLO Madrid (más útil para proyectos Madrid)
+
+• datos.gob.es - Portal Open Data España
+  - Secciones censales con geometrías
+  - Indicadores demográficos por distrito/barrio
+  - Datos electorales (proxy de participación cívica)
+
+  EJEMPLO: Madrid Geoportal
+  15 indicadores demográficos para cada distrito, barrio y sección censal
+  geoportal.madrid.es
+
+  FORMATO: CSV, JSON, GeoJSON, WMS/WFS
+  LICENCIA: Abierta para uso comercial
+
+• Eurostat - Datos europeos comparables
+  - Población a nivel NUTS2/NUTS3
+  - Datos socioeconómicos armonizados UE
+  - Population grids (celdas 1km)
+
+  ec.europa.eu/eurostat
+  ÚTIL PARA: Benchmarking internacional, contexto macro
+
+B) FUENTES COMERCIALES (ESPAÑA) - ALTO VALOR AÑADIDO
+
+• Esri Demographics (ArcGIS) ⭐ RECOMENDADO TOP
+  Líder mundial en demografía geoespacial
+
+  COBERTURA ESPAÑA (actualizada 2025):
+  • Población por edad, género, nacionalidad
+  • Renta disponible y poder adquisitivo
+  • Distribución de renta per cápita
+  • Tipo de hogar y presencia de hijos
+  • Tipo de propiedad y vivienda
+  • Empleo por sector
+  • 87 atributos de gasto itemizado (ropa, alimentación, transporte, ocio...)
+  • Nivel educativo
+  • Lugar de nacimiento
+  • Riesgo de pobreza
+
+  GRANULARIDAD: Municipal, postal code, custom polygons, grid 100m
+  ACTUALIZACIÓN: Anual (última: febrero 2025, vintage 2024)
+  ACCESO: API REST via ArcGIS Platform
+  VENTAJAS:
+  ✅ Integración nativa con mapas
+  ✅ Proyecciones a 5 años incluidas
+  ✅ Datos de gasto ultra-detallados (clave para retail)
+  ✅ API robusta y bien documentada
+  ✅ Compatible con Snowflake Marketplace
+
+  COSTE: Subscription-based, consumo por query
+  doc.arcgis.com/en/esri-demographics
+
+• MBI Geodata ⭐ ESPECIALISTA EUROPA
+  Proveedor alemán con cobertura premium España
+
+  COBERTURA ESPAÑA:
+  • Poder adquisitivo (purchasing power) por hogar
+  • Sociodemografía completa
+  • Retail centrality (atractivo comercial de cada zona)
+  • Turnover retail estimado por zona
+
+  GRANULARIDAD:
+  • Código Postal (5 dígitos)
+  • Municipios
+  • Secciones censales
+  • Grid 100m
+
+  ACCESO:
+  • Datalink Desktop
+  • Datalink REST API
+  • Formatos: GIS estándar + Excel
+
+  VENTAJAS:
+  ✅ Retail Centrality Score (único en mercado)
+  ✅ Datos optimizados para site selection retail
+  ✅ Excelente para identificar zonas high-potential
+  ✅ Actualización anual con backcasting histórico
+
+  COSTE: Licencia anual por territorio
+  www.mbi-geodata.com
+
+• WIGeoGIS - Geomarketing Europeo
+  30 años de experiencia en geomarketing
+
+  COBERTURA ESPAÑA:
+  • Sociodemografía completa
+  • Poder adquisitivo por producto/grupo poblacional
+  • Datos B2B (empresas, empleados)
+  • Street-level data
+
+  GRANULARIDAD: Código postal y niveles inferiores
+  FORMATO: WebGIS propio + exports estándar
+
+  VENTAJAS:
+  ✅ Poder adquisitivo segmentado por categoría de producto
+  ✅ Incluye datos B2B para análisis de oficinas
+  ✅ WebGIS integrado para análisis visual
+  ✅ Plugin QGIS disponible
+
+  COSTE: Subscription + data packs
+  www.wigeogis.com
+
+• Experian Mosaic (Geodemografía)
+  Sistema de segmentación geodemográfica líder mundial
+
+  COBERTURA: 29 países incluyendo España
+
+  SEGMENTOS: Clasificación de hogares en clusters
+  (ej: "Urban Prosperity", "Suburban Comfort", "Modest Means")
+
+  VARIABLES:
+  • Demografía agregada por segmento
+  • Comportamiento de consumo modelado
+  • Propensión a comprar por categoría
+  • Media consumption habits
+
+  VENTAJAS:
+  ✅ Segmentación lista para usar (no raw data)
+  ✅ Perfiles de consumo predictivos
+  ✅ Ideal para targeting y personalization
+  ✅ Ampliamente usado en retail UK/US
+
+  DESVENTAJAS:
+  ⚠️ España menos maduro que UK/US
+  ⚠️ Menos transparencia en metodología
+
+  ACCESO: Contacto directo Experian
+  www.experian.com/mosaic
+
+• CACI Acorn (UK, cobertura limitada Europa)
+  Competidor de Mosaic, fuerte en UK
+
+  STATUS ESPAÑA: Cobertura limitada vs UK
+  Solo mencionar para completeness
+  www.caci.co.uk
+
+• Precisely Demographics (ex PitneyBowes)
+  Suite completa de datos demográficos globales
+
+  COBERTURA ESPAÑA:
+  • Datos demográficos estándar
+  • Consumer segmentation
+  • Spending data
+
+  INTEGRACIÓN: Snowflake, AWS, API REST
+  VENTAJAS:
+  ✅ Integración enterprise-ready
+  ✅ APIs modernas
+  ✅ Enfoque B2B además de consumer
+
+  www.precisely.com/demographics
+
+• Geolocet - Agregador multi-fuente
+  Marketplace de geodata
+
+  ESPAÑA: Demographics, POI, Wealth data
+  Fuente: Múltiples providers agregados
+
+  VENTAJA: One-stop shop, comparar providers
+  www.geolocet.com
+
+C) FUENTES ESPECIALIZADAS (RETAIL & CONSUMER)
+
+• Euromonitor Passport ⭐ GOLD STANDARD RETAIL
+  Database de investigación de mercado #1 mundial
+
+  COBERTURA ESPAÑA:
+  • Trends de consumo por categoría retail
+  • Demographics con foco en comportamiento
+  • Forecasts de mercado retail
+  • Preferencias de consumidor por segmento
+  • Tamaño de mercado por categoría
+
+  ACCESO: Passport APIs para integración
+  USO: Enriquecer scoring con trends macro
+
+  COSTE: Enterprise subscription (caro pero gold)
+  VENTAJA ÚNICA: Context sobre CÓMO consume cada demo
+
+  www.euromonitor.com/passport
+
+• Nielsen / Kantar (Panel Data)
+  Datos de panel de consumidores
+
+  COBERTURA: Purchase behavior real de hogares
+  ÚTIL PARA: Entender qué marcas compra cada perfil
+
+  ACCESO: Enterprise, contacto directo
+  COSTE: Alto, típicamente para CPG brands
+
+D) DATOS DERIVADOS & PROXIES
+
+• Open Data de Educación
+  - Ubicación y matrícula de universidades/colegios
+  - Proxy de población joven/estudiantes
+  - Afecta footfall y tipo de retail
+
+• Datos de Empleo (SEPE)
+  - Paro registrado por municipio
+  - Contratos por sector
+  - Proxy de salud económica local
+
+• Impuestos (Catastro, Agencia Tributaria)
+  - Valor catastral → proxy de wealth
+  - IBI por zona → nivel socioeconómico
+
+---
+
+RESUMEN STACK RECOMENDADO DEMOGRAFÍA:
+
+🎯 PARA INVERO - STACK FINAL (COSTE CERO):
+
+OPCIÓN A - TODO ESPAÑA (Máxima granularidad):
+✅ ADRH (Atlas Renta) - Sección censal, todo España, renta + desempleo
+✅ datos.gob.es (geometrías, indicadores locales)
+→ Mejor para: Portfolios multigeografía, análisis a nivel barrio real
+
+OPCIÓN B - MADRID (Máxima claridad):
+✅ Panel Indicadores Madrid - Barrio nivel, desempleo explícito
+✅ ADRH (validación sección censal)
+→ Mejor para: Proyectos Madrid, datos frescos y claros
+
+OPCIÓN RECOMENDADA INVERO:
+✅ ADRH como base (renta, sección censal) +
+✅ Panel Madrid como overlay (desempleo, barrio)
+✅ Eurostat contexto macro EU
+
+FASE 2 (ALTO VALOR AÑADIDO):
+✅ Esri Demographics - API core (gasto detallado, proyecciones)
+✅ MBI Geodata - Retail centrality (scoring comercial único)
+
+FASE 3 (ENRIQUECIMIENTO):
+✅ Euromonitor - Consumer trends (opcional, alto coste)
+✅ WIGeoGIS - B2B data si expandimos a oficinas
+
+GRANULARIDAD DISPONIBLE:
+• Sección Censal (~1,300 habitantes) ✅ ÓPTIMO RETAIL (ADRH)
+• Barrio/Distrito ✅ ÓPTIMO MADRID (Panel Madrid)
+• Código Postal (variable, ~5k-20k hab)
+• Grid 100m (para mapas de calor)
+• Municipal (agregación más general)
+
+---
+
+1.9 DATOS CATASTRALES Y REGISTRO DE LA PROPIEDAD ⭐ CORE INMOBILIARIO
+
+Datos oficiales sobre propiedades: referencia catastral, superficie, uso, titularidad, cargas.
+
+A) SOLUCIONES INTEGRADAS (COMERCIAL)
+
+• Goolzoom ⭐ RECOMENDADO - ALL-IN-ONE
+  Plataforma GIS especializada inmobiliario español
+
+  COBERTURA:
+  • +11 millones de propiedades España
+  • Catastro completo (2+ TB datos)
+  • Registro Propiedad (notas simples diarias)
+  • INE (demografía)
+  • Precios mercado / Portales inmobiliarios
+
+  API REST:
+  • Búsqueda por ref. catastral
+  • Búsqueda por coordenadas/dirección
+  • Datos alfanuméricos + geometrías
+  • Actualización diaria Registro
+  • Integración Google Maps
+
+  VENTAJAS:
+  ✅ Único punto de acceso (Catastro + Registro + Mercado)
+  ✅ API bien documentada
+  ✅ Nota simple sin gestiones
+  ✅ Propietarios identificados
+  ✅ Histórico de transacciones
+
+  COSTES: Subscription-based + consumo
+  www.goolzoom.com/api
+
+  USO TÍPICO: "Dame ref. catastral Serrano 32 con titular y cargas"
+
+B) FUENTES OFICIALES (ESPAÑA) - COSTE CERO
+
+• Catastro (Dirección General del Catastro)
+  Datos alfanuméricos y cartográficos oficiales
+
+  SERVICIOS WEB GRATUITOS:
+  • API REST para consultas
+  • WMS/WFS (servicios geoespaciales)
+  • INSPIRE compliant (estándar europeo)
+  • Descarga bulk por provincias
+
+  DATOS DISPONIBLES:
+  • Referencia catastral
+  • Superficie construida/parcela
+  • Uso del suelo
+  • Año construcción
+  • Coordenadas geográficas
+  • Valor catastral
+  • Cartografía (parcelas, edificios, direcciones)
+
+  GRANULARIDAD: Parcela individual
+  FORMATO: JSON, XML, GML (INSPIRE), WMS/WFS
+  ACTUALIZACIÓN: Continua
+
+  LIMITACIONES:
+  ⚠️ NO incluye titularidad (privacidad)
+  ⚠️ NO incluye cargas/hipotecas
+  ⚠️ Rate limits en consultas masivas
+
+  ACCESO:
+  • Web Services: www.catastro.hacienda.gob.es/ws
+  • INSPIRE: www.catastro.hacienda.gob.es/webinspire
+  • Librerías: pycatastro (Python), CatastRo (R)
+
+  sede.catastro.gob.es
+
+• Registro de la Propiedad (Colegio de Registradores)
+  Datos de titularidad, cargas, hipotecas
+
+  SISTEMA FLOTI:
+  • Petición notas simples online
+  • 24h entrega
+  • Búsqueda por titular
+  • Certificado digital/cargas
+
+  DATOS DISPONIBLES:
+  • Titularidad actual
+  • Hipotecas vigentes
+  • Embargos/cargas
+  • Histórico transmisiones (limitado)
+
+  COSTE: ~3-9€ por nota simple
+  ACCESO: sede.registradores.org
+
+  LIMITACIONES:
+  ⚠️ NO hay API pública REST
+  ⚠️ Acceso manual/formularios web
+  ⚠️ Coste por consulta
+
+  ALTERNATIVA: Goolzoom integra esto via API
+
+C) SERVICIOS GEOESPACIALES (INSPIRE)
+
+• WMS/WFS Catastro INSPIRE
+  Servicios estándar europeos interoperables
+
+  DATASETS:
+  • Parcelas Catastrales (CP)
+  • Edificios (BU)
+  • Direcciones (AD)
+
+  FORMATO: GML (Geography Markup Language)
+  SISTEMA: ETRS89
+  DESCARGA: Por municipio/provincia (ATOM feeds)
+
+  USO: Integración con GIS (QGIS, ArcGIS)
+  GRATIS: Sí, sin límites
+
+  inspire-geoportal.ec.europa.eu
+
+D) HERRAMIENTAS OPEN SOURCE
+
+• QGIS + Spanish INSPIRE Catastral Downloader
+  Plugin descarga bulk catastro INSPIRE
+
+• pycatastro (Python)
+  Librería acceso API Catastro
+  github.com/sperea/catastro-lib-python
+
+• CatastRo (R)
+  Package para análisis catastral en R
+  ropenspain.github.io/CatastRo
+
+---
+
+RESUMEN STACK CATASTRO & REGISTRO:
+
+OPCIÓN 1 - RÁPIDO Y COMPLETO:
+✅ Goolzoom API (Catastro + Registro + Mercado en uno)
+→ Mejor para producción, todo integrado
+
+OPCIÓN 2 - COSTE CERO:
+✅ Catastro oficial API (ref, superficie, uso)
+✅ INSPIRE WFS/WMS (cartografía bulk)
+✅ Registro manual (notas puntuales)
+→ Más trabajo de integración
+
+RECOMENDACIÓN INVERO:
+Fase 1: Catastro API gratuita (suficiente para enriquecimiento básico)
+Fase 2: Goolzoom (cuando necesitemos titularidad automática y notas registro)
+
+---
+
+1.10 URBANISMO Y DESARROLLO FUTURO ⭐ PREDICCIÓN DE VALOR
+
+Datos sobre planes urbanísticos, licencias obra, recalificaciones y proyectos futuros que afectarán valor retail.
+
+A) LICENCIAS DE OBRA Y EXPEDIENTES URBANÍSTICOS
+
+• Portal Datos Abiertos Madrid ⭐ EJEMPLO MEJOR PRÁCTICA
+  Dataset completo de licencias otorgadas y expedientes en trámite
+
+  DATOS DISPONIBLES:
+  • Licencias urbanísticas otorgadas (desde 2015)
+  • Declaraciones responsables
+  • Tipo de obra (nueva construcción, reforma, demolición)
+  • Tipo de procedimiento
+  • Ubicación geolocalizada
+  • Régimen de uso (residencial, comercial, oficinas)
+  • Condiciones de obra
+  • Nivel de protección
+  • Fecha de concesión
+
+  ACCESO:
+  • datos.madrid.es - API REST + descarga CSV/JSON
+  • CONEX (Consulta Expedientes) - Búsqueda online
+  • Geoportal Madrid - Visualización WMS
+
+  COSTE: Gratis
+  ACTUALIZACIÓN: Continua (desde 1997 para expedientes PGOUM)
+
+  VENTAJAS:
+  ✅ Identificar zonas de desarrollo futuro
+  ✅ Anticipar nuevos competidores retail
+  ✅ Evaluar dinamismo de área
+  ✅ Geolocalización exacta
+  ✅ Histórico 10+ años
+
+  USO TÍPICO:
+  "Cuántas licencias comerciales se concedieron en Salamanca último año?"
+  "Qué edificios nuevos están en construcción cerca de mi activo?"
+
+  datos.madrid.es/licencias-urbanisticas
+
+• Barcelona Open Data (similar estructura)
+  ajuntament.barcelona.cat/opendata
+  Tramitación telemática de licencias disponible
+
+• datos.gob.es - Agregador nacional
+  Múltiples municipios publican datos urbanísticos
+
+B) PLANEAMIENTO URBANÍSTICO (PGOU)
+
+• Ministerio de Vivienda y Agenda Urbana
+  Sistema de Información Urbana (SIU)
+
+  COBERTURA:
+  • Todos los municipios España
+  • Tipo de figura de planeamiento
+  • Fecha del planeamiento vigente (actualizado mayo 2024)
+
+  VISUALIZACIÓN:
+  • Visor cartográfico interactivo
+  • Consulta por municipio
+  • Descarga información básica
+
+  DATOS:
+  • PGOU aprobado (sí/no)
+  • Fecha última revisión
+  • Clasificación de suelo (urbano, urbanizable, no urbanizable)
+  • Zonificación (residencial, comercial, industrial, dotacional)
+
+  LIMITACIONES:
+  ⚠️ Datos básicos (no detalle parcela)
+  ⚠️ Cada ayuntamiento tiene visor propio con más detalle
+  ⚠️ NO hay API REST estándar nacional
+  ⚠️ Acceso principalmente visual/manual
+
+  ACCESO:
+  mivau.gob.es/urbanismo-y-suelo/planeamiento-urbanistico
+
+  COMPLEMENTO LOCAL:
+  • Madrid: Visor Urbanismo Madrid (clasificación, calificación, protección)
+  • Barcelona: Pla Urbanístic Municipal
+  • Cada gran ciudad tiene visor GIS propio
+
+C) GRANDES PROYECTOS DE DESARROLLO (EJEMPLOS REALES)
+
+• Madrid Nuevo Norte (Operación Chamartín)
+  Mayor proyecto regeneración urbana de Europa
+
+  DIMENSIÓN:
+  • 230 hectáreas
+  • 3.3M m² edificables
+  • 5+ km extensión
+  • €25.000M inversión total (público + privado)
+
+  IMPACTO RETAIL:
+  • 10,500 viviendas nuevas (+30k habitantes)
+  • Nuevas estaciones metro (ampliación líneas)
+  • 1.8M m² espacio terciario (oficinas + comercial)
+  • 87 hectáreas zonas verdes
+
+  FASE: En ejecución (2024-2035)
+
+  FUENTE DATOS:
+  madridproyecta.es/madrid-nuevo-norte
+  (Info oficial con mapas, fases, cronograma)
+
+• Otros proyectos estratégicos Madrid:
+  - Los Berrocales (digitalización BIM licencias)
+  - Campamento (recalificación uso militar)
+  - Valdecarros
+
+  IMPLICACIÓN INVERO:
+  → Identificar áreas pre-desarrollo
+  → Anticipar demanda retail futura
+  → Timing de entrada antes de saturación
+
+D) INVERSIÓN PÚBLICA EN INFRAESTRUCTURAS
+
+• Proyectos Metro Madrid (2025-2026)
+  Datos oficiales de expansión transporte
+
+  INVERSIÓN CONFIRMADA:
+  • €282M ampliación Línea 11 (Plaza Elíptica - Conde Casal)
+  • Línea 5 hasta Aeropuerto Barajas
+  • Nuevas estaciones Líneas 9 y 10 (2026)
+
+  FUENTE:
+  • Comunidad de Madrid - Infraestructuras Transporte
+  • Next Generation EU / PRTR (Plan Recuperación)
+
+  IMPACTO RETAIL:
+  ✅ Nueva conectividad = nuevas oportunidades
+  ✅ Estaciones metro = anchor points comerciales
+  ✅ Timing: 18-24 meses pre-apertura = óptimo
+
+• Estrategia Indicativa Ferroviaria (2021-2026)
+  Ministerio de Transportes
+
+  INVERSIÓN:
+  • €24.200M infraestructura ferroviaria nacional
+  • €150.833M infraestructuras transporte prioritarias (SEOPAN)
+
+  INCLUYE:
+  • AVE extensiones
+  • Cercanías mejoras
+  • Intercambiadores multimodales
+
+  FUENTE:
+  transportes.gob.es/estrategia-indicativa-ferroviaria
+
+E) HERRAMIENTAS Y FUENTES ADICIONALES
+
+• Gobierto Contratación
+  Licitaciones públicas de construcción por ciudad
+  contratos.gobierto.es
+
+• BOCM / BOJA / DOG (Boletines Oficiales)
+  Publicación legal de aprobaciones urbanísticas
+  → Identificar recalificaciones antes de ser notorias
+
+• Asociaciones Sector:
+  - SEOPAN (constructoras) - informes inversión
+  - Colegio Arquitectos - proyectos visados
+  - ASPRIMA (promotores) - pipeline promociones
+
+---
+
+RESUMEN STACK URBANISMO:
+
+FASE 1 (COSTE CERO - DATOS PÚBLICOS):
+✅ datos.madrid.es - Licencias obra + expedientes
+✅ Ministerio Vivienda - PGOU básico
+✅ Proyectos estratégicos oficiales (web municipales)
+→ Suficiente para identificar desarrollo futuro en áreas objetivo
+
+FASE 2 (ENRIQUECIMIENTO):
+✅ Gobierto - Licitaciones públicas
+✅ BOCM/Boletines - Alertas recalificación
+✅ Asociaciones sector - Pipeline privado
+
+VALOR PARA INVERO:
+• Predicción: "Esta zona será prime en 3 años"
+• Timing: Entrar 12-18 meses antes de finalización desarrollo
+• Competencia: Anticipar nuevos retailers en área
+• Risk: Evitar zonas en declive urbanístico
+
+LIMITACIÓN PRINCIPAL:
+⚠️ NO existe API unificada nacional de planeamiento
+⚠️ Cada ayuntamiento tiene sistema propio
+⚠️ Datos más completos en grandes ciudades (Madrid, Barcelona)
+
+RECOMENDACIÓN:
+→ Empezar con Madrid (mejor open data)
+→ Expandir a Barcelona, Valencia cuando escalemos
+
+---
+
+1.11 CLIMA DE NEGOCIOS LOCAL - COSTES OPERATIVOS
+
+Datos sobre impuestos, tiempos de tramitación y regulaciones que afectan viabilidad comercial.
+
+A) IMPUESTOS LOCALES (IBI & IAE)
+
+• Ministerio de Hacienda - Consulta Información Impositiva Municipal
+  Sistema oficial de consulta tipos impositivos por municipio
+
+  DATOS DISPONIBLES:
+  • IBI (Impuesto Bienes Inmuebles): Tipos por uso (urbana, rústica)
+  • IAE (Impuesto Actividades Económicas): Cuotas por epígrafe
+  • Por municipio, provincia, comunidad autónoma
+  • Histórico varios años
+
+  ACCESO:
+  serviciostelematicosext.hacienda.gob.es/SGFAL/ConsultaTipos
+  PDF descargable por año
+
+  LIMITACIONES:
+  ⚠️ NO hay API REST
+  ⚠️ Formato PDF, no estructurado
+  ⚠️ Requiere web scraping o entrada manual
+
+• INE - Estadísticas Tributos Locales (Operación 31089)
+  Variables principales IBI por municipio
+
+  DATOS:
+  • Valoración catastral por tipo IBI
+  • Población, comunidad, provincia
+  • Agregación estadística
+
+  COSTE: Gratis
+  www.ine.es/dyngs/IOE/es/operacion.htm?numinv=31089
+
+• Agencia Tributaria Municipal (cada ciudad)
+  Información detallada impuestos locales
+
+  EJEMPLO MADRID:
+  • IBI tipos: 0.373% (uso residencial), 1.09% (oficinas), 1.21% (comercial)
+  • IAE cuotas por epígrafe
+  • Bonificaciones disponibles
+
+  agenciatributaria.madrid.es
+
+  PROBLEMA:
+  ⚠️ Cada municipio tiene web propia
+  ⚠️ NO estandarizado
+  ⚠️ Requiere consulta individual por ciudad
+
+B) BONIFICACIONES E INCENTIVOS FISCALES
+
+• Bonificaciones IBI (ejemplos reales)
+  Reguladas en Ordenanzas Fiscales municipales
+
+  TIPOS COMUNES:
+  • 50-90% empresas urbanización/construcción
+  • Energías renovables (instalaciones solares)
+  • Puntos recarga vehículos eléctricos
+  • Actividades especial interés municipal
+  • Rehabilitación edificios históricos
+
+• Bonificaciones IAE (ejemplos)
+  • Inicio actividad: 50% primeros 5 años (común)
+  • Energías renovables
+  • Planes transporte empleados
+  • Locales alejados núcleos urbanos
+  • Rendimiento negativo actividad
+
+  CARACTERÍSTICA CRÍTICA:
+  ⚠️ NO son uniformes en España
+  ⚠️ Cada municipio decide qué bonificaciones ofrece
+  ⚠️ Varían significativamente entre ciudades
+  ⚠️ Requiere revisar Ordenanza Fiscal municipal específica
+
+  FUENTE:
+  • PDF KPMG "Incentivos fiscales Ayuntamiento Madrid 2024"
+  • Ordenanzas fiscales web municipal
+  • FI Group: euro-funding.com/bonificaciones-fiscales
+
+C) TIEMPOS DE TRAMITACIÓN LICENCIAS
+
+• Licencias Apertura/Actividad (datos comparativos)
+
+  MADRID:
+  • Obra mayor: 90-120 días
+  • Obra menor: 30-60 días
+  • Declaración Responsable: Inmediata (mismo día)
+
+  BARCELONA:
+  • Obra mayor: ~90 días
+  • Obra menor: 30-40 días
+  • Tramitación telemática disponible
+
+  FUENTE:
+  • Transparencia municipal
+  • Estudios comparativos ayuntamientos
+
+• Datasets Transparencia Madrid
+  Licencias y declaraciones responsables tramitadas
+
+  ACCESO:
+  transparencia.madrid.es → Licencias Censo Locales
+  • Histórico expedientes
+  • Tipos de actividad
+  • Estados tramitación
+  • Plazos reales (estadística)
+
+  LIMITACIÓN:
+  ⚠️ Datos agregados, no tiempos individuales
+  ⚠️ NO predicción de tu caso específico
+  ⚠️ Varía por complejidad actividad
+
+D) REGULACIONES LOCALES (EJEMPLOS)
+
+• Horarios Comerciales
+  Regulación autonómica + municipal
+
+  VARIABLES:
+  • Horarios apertura máximos
+  • Domingos/festivos permitidos
+  • Zonas especiales (turísticas)
+  • Restricciones nocturnas
+
+  FUENTE:
+  • Ordenanzas municipales específicas
+  • Leyes comercio autonómicas
+
+• Terrazas y Ocupación Vía Pública
+  Tasas y regulación por ayuntamiento
+
+  MADRID EJEMPLO:
+  • Tasa ocupación vía pública
+  • m² máximo por local
+  • Temporalidad (verano/invierno)
+  • Zonificación (prime vs periférica)
+
+  COSTE:
+  Variable por zona (€5-50/m²/mes típico)
+
+• Otras Regulaciones Relevantes:
+  - Ruido (decibelios máximos)
+  - Accesibilidad (normativa PMR)
+  - Seguridad (aforo, salidas emergencia)
+  - Protección edificios históricos
+
+---
+
+RESUMEN STACK CLIMA NEGOCIOS:
+
+DATOS DISPONIBLES (LIMITADO):
+✅ IBI/IAE tipos impositivos (Ministerio Hacienda)
+✅ Tiempos licencias orientativos (transparencia municipal)
+✅ Bonificaciones generales (Ordenanzas Fiscales)
+
+DATOS NO DISPONIBLES VIA API:
+⚠️ Bonificaciones específicas por ubicación
+⚠️ Predicción tiempo licencia individual
+⚠️ Comparativas automáticas entre municipios
+⚠️ Regulaciones horarios/terrazas estructuradas
+
+ENFOQUE REALISTA INVERO:
+
+FASE 1 (Manual, caso por caso):
+• Consultar Ordenanza Fiscal municipio objetivo
+• Descargar PDF tipos IBI/IAE Ministerio
+• Preguntar gestoría local tiempos licencias
+→ Esfuerzo: 2-3 horas por ciudad nueva
+
+FASE 2 (Semi-automatizado):
+• Web scraping PDFs Hacienda → DB propia
+• Crear catálogo bonificaciones top 10 ciudades
+• Integrar en scoring con peso moderado
+→ Esfuerzo: Desarrollo inicial, luego mantenimiento anual
+
+VALOR PARA INVERO:
+• Scoring: IBI alto = menor atractivo (costes operativos)
+• Timing: Conocer plazos licencias para cronograma
+• Oportunidad: Bonificaciones pueden mejorar yield neto
+• Risk: Regulaciones restrictivas = menor flexibilidad
+
+LIMITACIÓN PRINCIPAL:
+⚠️ NO existe fuente de datos centralizada y estructurada
+⚠️ Cada municipio tiene autonomía total
+⚠️ Imposible automatizar 100% sin scraping masivo
+
+IMPORTANCIA RELATIVA:
+• IBI diferencia típica: 0.4-1.2% sobre valor catastral
+• Impacto yield: Moderado (vs renta, footfall)
+• Prioridad: Fase 3 (después demografía, footfall, catastro)
+
+---
+
+1.12 INFRAESTRUCTURAS - APARCAMIENTO Y ACCESIBILIDAD
+
+Datos sobre facilidades que afectan tráfico peatonal y atractivo comercial.
+
+A) APARCAMIENTOS - PLAZAS Y TARIFAS
+
+• Portal Datos Abiertos Madrid ⭐ EJEMPLO GOLD STANDARD
+  Múltiples datasets aparcamientos con API REST
+
+  DATASETS DISPONIBLES:
+
+  1) Aparcamientos Públicos Rotacionales
+     • Plazas totales por parking
+     • Ocupación en TIEMPO REAL
+     • Accesos, horarios, tarifas
+     • Servicios disponibles
+     • Coordenadas geográficas
+
+     OPERACIONES API:
+     • Listado todos aparcamientos
+     • Detalle ocupación actual
+     • Búsqueda por vía/calle
+     • Filtro por disponibilidad
+
+     TIEMPO REAL: Actualización continua
+     datos.madrid.es/aparcamientos-publicos
+
+  2) Aparcamientos Residentes (PAR)
+     • Red municipal 40 años adjudicación
+     • Listas de espera por zona
+     • Valor económico plazas
+     • Disponibilidad por distrito
+
+     USO INVERO: Proxy de presión parking residencial
+     → Escasez parking = mayor valor comercial (tráfico cautivo)
+
+  3) Histórico Ocupación
+     • Series temporales ocupación
+     • Patrones día/hora/estación
+     • Análisis tendencias
+
+     USO: Identificar zonas con déficit parking crónico
+
+  ACCESO:
+  • API REST JSON/XML
+  • Descarga CSV/Excel
+  • Visualización web (mapa interactivo)
+
+  COSTE: Gratis
+
+  VENTAJAS:
+  ✅ Tiempo real (ocupación)
+  ✅ Histórico para análisis tendencias
+  ✅ Geolocalización exacta
+  ✅ API bien documentada
+  ✅ Proxy de accesibilidad en coche
+
+  APP EMT MADRID:
+  Portal gestión para parkings privados integrar info
+  → Cobertura municipal + privada
+
+• Barcelona Open Data (estructura similar)
+  opendata-ajuntament.barcelona.cat
+  Parkapp API integración múltiples proveedores
+  → Buscar, consultar precios, reservar
+
+• Otros Municipios
+  Cobertura variable, datasets.gob.es agregador
+
+B) PEATONALIZACIÓN Y ZONAS PEATONALES
+
+• Madrid Geoportal - Peatonalizaciones Madrid 360
+  Dataset oficial calles transformadas en peatonales
+
+  DATOS:
+  • Listado vías peatonalizadas
+  • Geometrías (WMS/WFS)
+  • Fase implementación Plan Madrid 360
+  • 21+ peatonalizaciones documentadas
+
+  ACCESO:
+  geoportal.madrid.es → Layer "Peatonalizaciones"
+  FORMATO: SHP, GeoJSON, WMS
+
+  USO INVERO:
+  → Calles peatonales = Mayor atractivo retail
+  → Menor contaminación, más espacio terrazas
+  → Típicamente incrementa valor comercial +15-25%
+
+  www.madrid.es/peatonalizaciones-madrid-360
+
+• Barcelona Open Data - Calles Plataforma Única
+  "Carrers plataforma única amb prioritat del vianant"
+
+  DATOS:
+  • Calles prioridad peatón
+  • Plataforma única (sin bordillo)
+  • Geometrías vectoriales
+  • Actualizado: Enero 2024
+
+  COBERTURA: 18% calles Barcelona peatonales
+  VS: Madrid 4% (fuente: OCU/Datadista)
+
+  opendata-ajuntament.barcelona.cat
+
+• Aforos Peatones Madrid
+  Conteo tráfico peatonal en puntos clave
+
+  DATOS:
+  • Sensores fijos en calles principales
+  • Conteo peatones/hora
+  • Series temporales
+  • Patrones días/horarios
+
+  USO INVERO: ⭐ CRÍTICO
+  → Footfall real medido (no estimado)
+  → Comparar zonas por tráfico peatonal verificado
+  → Validar hipótesis "zona comercial hot"
+
+  datos.madrid.es/aforos-peatones-bicicletas
+
+  EJEMPLO REAL:
+  Serrano 32:
+  • 2,500 peatones/hora pico (14-16h sábado)
+  • VS Calle lateral: 450 peatones/hora
+  → Justifica premium rent +35%
+
+• OSM (OpenStreetMap) - Fuente Alternativa
+  Proyecto colaborativo global
+
+  DATOS:
+  • highway=pedestrian (calles peatonales)
+  • highway=footway (aceras, pasos)
+  • Cobertura global
+
+  ACCESO: Overpass API (queries custom)
+  VENTAJA: Global, gratis
+  DESVENTAJA: Calidad variable por zona
+
+C) ACCESIBILIDAD TRANSPORTE PÚBLICO
+
+• CRTM (Consorcio Regional Transportes Madrid)
+  Información accesibilidad PMR
+
+  RECURSOS:
+  • Plano metro accesible (70% estaciones)
+  • 559 ascensores Metro Madrid
+  • Cercanías, autobuses accesibles
+  • Plan 2028: 84% accesibilidad
+
+  DATOS WEB: crtm.es/transporte-accesible
+  • Listado estaciones con ascensor
+  • Servicios asistencia PMR
+  • Vagones accesibles
+
+  LIMITACIÓN:
+  ⚠️ Info web principalmente (no API estructurada)
+  ⚠️ Hay que scraping o consulta manual
+  ⚠️ Apps terceros (ej: "Madrid Metro Bus") usan open data
+
+• GTFS (General Transit Feed Specification)
+  Formato estándar datos transporte público
+
+  MADRID EJEMPLO:
+  • CRTM publica GTFS feeds
+  • Paradas, horarios, rutas
+  • Coordenadas todas las paradas
+
+  ACCESO:
+  data-crtm.opendata.arcgis.com
+  FORMATO: GTFS (ZIP con CSVs estructurados)
+
+  USO INVERO:
+  → Calcular distancia a parada metro/bus
+  → "Local a 100m metro" = premium
+  → "Local sin transporte <500m" = penalización
+
+  ANÁLISIS EJEMPLO:
+  • Radio 200m parada metro: +18% footfall promedio
+  • Radio 200m intercambiador: +35% footfall
+  • Sin transporte <500m: -25% atractivo
+
+D) CONECTIVIDAD DIGITAL (BONUS)
+
+• Cobertura 5G / Fibra Óptica
+  Datos operadores + Ministerio
+
+  RELEVANCIA RETAIL:
+  • Pop-up stores digitales
+  • Experiencias AR/VR
+  • Pagos contactless
+  • IoT sensores
+
+  FUENTE:
+  • Cobertura.maps (operadores agregados)
+  • Ministerio Asuntos Económicos
+  • Típicamente 100% en zonas prime urbanas
+
+  IMPORTANCIA: Baja para retail tradicional
+  Alta para: Tech stores, experiential retail
+
+---
+
+RESUMEN STACK INFRAESTRUCTURAS:
+
+DATOS EXCELENTES (API + Open Data):
+✅ Aparcamientos Madrid (tiempo real, histórico, tarifas)
+✅ Peatonalizaciones Madrid/Barcelona (geometrías)
+✅ Aforos peatones Madrid (footfall real) ⭐ GOLD
+✅ GTFS transporte (paradas, distancias)
+
+DATOS PARCIALES (Web scraping):
+⚠️ Accesibilidad PMR (info web, no API clara)
+⚠️ Barcelona aparcamientos (menos detalle que Madrid)
+
+VALOR PARA INVERO:
+
+1. SCORING PARKING:
+   • Déficit parking = tráfico cautivo peatonal
+   • Ocupación >90% = zona alta demanda
+   • Histórico identifica trends
+
+2. SCORING PEATONALIZACIÓN:
+   • Calle peatonal = +15-25% valor comercial
+   • Menor contaminación, más terrazas
+   • Mejor para moda/lujo vs supermercados
+
+3. FOOTFALL REAL:
+   • Aforos peatones = dato crítico para yield
+   • 2,500 peat/h vs 450 peat/h → diferencia rental +35%
+   • Validar "prime" con datos objetivos
+
+4. ACCESIBILIDAD TRANSPORTE:
+   • <200m metro = premium
+   • Intercambiador = anchor point
+   • Sin transporte <500m = penalización -25%
+
+PRIORIDAD IMPLEMENTACIÓN:
+
+FASE 1 (Alto impacto):
+✅ Aforos peatones Madrid (footfall real)
+✅ Distancia a metro (GTFS)
+✅ Peatonalización (geometrías)
+
+FASE 2 (Enriquecimiento):
+✅ Aparcamientos (presión parking)
+✅ Accesibilidad PMR (nice-to-have)
+
+EJEMPLO SCORING REAL:
+Serrano 32 vs Calle Lateral:
+
+| Factor | Serrano 32 | Lateral |
+|--------|-----------|---------|
+| Footfall peatones/h | 2,500 | 450 |
+| Distancia metro | 80m | 350m |
+| Peatonalización | Parcial | No |
+| Parking 500m | 3 públicos | 1 privado |
+| Ocupación parking | 95% | 78% |
+| **SCORE** | **95/100** | **62/100** |
+| **Yield esperado** | **4.8%** | **5.8%** |
+
+(Menor yield Serrano = mayor precio entrada, zona premium)
+
+---
+
+1.13 OPEN DATA DE MOVILIDAD (ESPAÑA)
+
+Para enriquecer risk_score y footfall proxies a coste CERO:
+
+• EMT Madrid (API)
+  Datos de transporte público en tiempo real
+  datos.emtmadrid.es
+
+• CRTM (GTFS/GeoServicios)
+  Consorcio Regional de Transportes de Madrid
+  data-crtm.opendata.arcgis.com
+
+• DGT NAP (Punto de Acceso Nacional)
+  Datos de tráfico y movilidad
+  nap.dgt.es
+
+• AENA (pasajeros)
+  Datos de tráfico aeroportuario
+  Indicador de conectividad y flujo turístico
+
+---
+
+2. PROVEEDORES INMOBILIARIOS - ANÁLISIS DETALLADO
+
+Durante la reunión del 29 de octubre evaluamos proveedores principales. Tras investigación amplia, identificamos dos campeones reales en el mercado español:
+
+2.1 LYSTOS - SELECCIONADO
+
+• Mejor opción para el Sonar de oportunidades
+• Acceso a información en tiempo real del mercado
+• Listings actualizados constantemente
+• Configuración de alertas personalizadas
+• API profesional con buena documentación
+
+COSTES (aprox):
+• Setup inicial: ~7.000€
+• Consumo mensual mínimo: 700-800€
+
+VENTAJAS:
+• Cobertura completa de portales españoles
+• Latencia <10 minutos desde publicación
+• Datos estructurados listos para IA
+
+DESVENTAJAS:
+⚠️ Setup inicial significativo
+⚠️ Consumo mensual fijo alto
+⚠️ Sin análisis avanzado integrado
+⚠️ No incluye portfolio management
+
+---
+
+2.2 URBAN DATA ANALYTICS (uDA / ACCUMIN) ⭐ ALTERNATIVA PREMIUM
+
+DESCRIPCIÓN:
+Plataforma líder en Big Data inmobiliario español. Fundada 2013, adquirida por Accumin 2023.
+Especializada en inteligencia de mercado con 190+ indicadores financieros y urbanos.
+Opera en España, Italia, Portugal + expansión Latinoamérica.
+
+FUENTES DE DATOS:
+• Catastro (oficial)
+• Colegio de Registradores (titularidad, cargas)
+• INE (demografía, estadísticas)
+• Notarías
+• Colegios de Arquitectos
+• Portales inmobiliarios agregados (40+)
+→ 190 indicadores derivados de estas fuentes
+
+MÓDULOS PRINCIPALES:
+
+1) PULSE PLATFORM (SaaS multimódulo):
+   • Asset: Análisis entorno + mercado local (estadística)
+   • Capture: Sistema de alertas + export
+   • Market: Indicadores tiempo real (190+)
+   • Portfolio: Análisis, prescripción, valoración automática
+   • Desktop: Multi-usuario
+
+2) ALERTAS (MÓDULO CAPTURE):
+   • Frecuencia: Cada 12 horas (vs Lystos <10 min)
+   • Formato: Export a Excel/XLS
+   • Personalización: Por zona, tipo, criterios
+   • Cobertura: Todo España
+
+3) VALUACIÓN AUTOMÁTICA:
+   • Análisis estadístico mercado
+   • Scoring de propiedades
+   • Comparables automáticos
+
+4) PORTFOLIO MANAGEMENT:
+   • Análisis integral cartera
+   • Segmentación inteligente
+   • NPL workouts
+   • Reporting automático
+
+NIVEL GEOGRÁFICO:
+• Regional, municipal, postal, sección censal
+• Análisis micro de zonas
+
+PRICING:
+• Subscription-based enterprise
+• Pay-per-use disponible
+• PRICING OCULTO (requiere contacto directo)
+• Contacto: support.uda@accumin.com | +34 91 745 84 86
+• Dirigirse a: Fondos, SOCIMIs, Servicers, Bancos, Appraisers
+
+ACTUALIZACIÓN:
+• Continua (datos en tiempo real)
+• Indicadores refresh automático
+
+VENTAJAS:
+✅ 190 indicadores integrados (vs Lystos: 0)
+✅ Valoración automática profesional
+✅ Portfolio management completo
+✅ Fuentes oficiales (máxima confiabilidad)
+✅ API REST para integración
+✅ Enfocado fondos/inversores (nuestro target)
+✅ 10+ años experiencia mercado español
+✅ Más inteligencia que Lystos (análisis vs data pura)
+
+DESVENTAJAS:
+⚠️ Alertas cada 12h (vs Lystos <10 min)
+⚠️ Pricing no transparente (requiere negoción)
+⚠️ Menos "reactivo" (no real-time alerts)
+⚠️ Setup requiere demo + evaluación
+
+COMPARACIÓN LYSTOS vs UDA:
+
+| Aspecto | Lystos | UDA |
+|---------|--------|-----|
+| Alertas | <10 min ⭐ | 12h |
+| Análisis | Mínimo | 190 indicadores ⭐ |
+| Valuación | Sí | Sí ⭐ (profesional) |
+| Portfolio mgmt | No | Sí ⭐ |
+| Catastrales | Sí | Sí ⭐ (directo Registradores) |
+| Previsibilidad coste | Alta | Baja (empresa) |
+| Enfoque | Agencias/Inversores | Fondos/Servicers |
+| Setup | Técnico simple | Enterprise (complejo) |
+| Integración | API fácil | API robusta |
+
+CASOS DE USO UDA:
+
+1) PORTFOLIO ANALYSIS:
+   "Analiza mis 45 activos, scoring por riesgo, valuación, rentabilidad"
+   → Respuesta: Valuación + ranking riesgo + NPL forecast
+
+2) MARKET INTELLIGENCE:
+   "Cuál es el yield medio de retail en Madrid Salamanca? Tendencias?"
+   → Respuesta: Indicadores mercado, comparables, forecast 12m
+
+3) DEAL SOURCING (con limitación):
+   → Alertas cada 12h (vs <10 min Lystos)
+   → Pero con análisis automático incluido
+
+4) RISK ASSESSMENT:
+   "Riesgo de este inquilino? Rating sector? Tendencias?"
+   → Respuesta: Análisis financiero + sector
+
+INTEGRACIÓN INVERO PROPUESTA:
+
+OPCIÓN A (LYSTOS PURO):
+- Sonar: Lystos <10 min
+- Enriquecimiento: Catastro + Foursquare
+- Análisis: Nuestro modelo IA propio
+
+OPCIÓN B (UDA PURO):
+- Sonar: UDA cada 12h + mejor enriquecimiento
+- Enriquecimiento: Incluido en UDA
+- Análisis: UDA 190 indicadores
+
+OPCIÓN C (HYBRID - RECOMENDADO):
+→ LYSTOS: Sonar <10 min (captura)
+→ + UDA: Portfolio management (análisis post-deal)
+→ Coste total: Lystos ~8.5k/año + UDA negotiation
+→ Resultado: Best of both (velocidad + análisis)
+
+RECOMENDACIÓN INVERO:
+
+FASE 1: Mantenemos LYSTOS (ya en proceso)
+FASE 2: Evaluamos UDA para enriquecimiento análisis portfolio
+FASE 3: Decisión integración cuando escalemos
+
+www.urbandataanalytics.com
+www.accumin.com
+
+---
+
+2.3 CASAFARI ⭐ ALTERNATIVA GLOBAL (futuro)
+
+DESCRIPCIÓN:
+Plataforma data intelligence inmobiliario global.
+200M+ listings de 30,000+ fuentes.
+Cobertura: 23 países (incluyendo España).
+
+ALERTAS API:
+• Actualización cada 5 minutos (más rápido que todos)
+• Notificación nuevas propiedades en criterios
+• Contact seller info (cuando disponible)
+• 30+ filtros búsqueda
+
+DATOS ESPAÑA:
+✅ Integración catastrales
+✅ Multi-portal agregado
+✅ Cobertura global si escalas
+
+VENTAJAS:
+✅ Alertas cada 5 min (fastest)
+✅ Datos catastrales integrados
+✅ 200M+ listings (escala mundial)
+✅ APIs modernas
+
+DESVENTAJAS:
+⚠️ Pricing variable (por consumo)
+⚠️ Menos enfoque análisis que UDA
+⚠️ No valuación automática
+⚠️ No portfolio management
+
+STATUS: Evaluar para FASE 3 (escalado global)
+
+www.casafari.com
+
+---
+
+2.4 GEOBLINK
+
+• Plataforma de inteligencia de ubicación
+• Análisis de áreas comerciales
+• Datos demográficos y footfall
+
+PENDIENTE:
+• Confirmar si dan acceso a APIs (no solo plataforma visual)
+• Evaluar para fase 2 (análisis predictivo)
+
+2.5 ATLAS
+
+• Enfocado en grandes volúmenes de datos
+• No se alinea con necesidades actuales de Invero
+• Más adecuado para fondos muy grandes
+
+DECISIÓN: Descartado para fase inicial
+
+---
+
+3. CUMPLIMIENTO Y COMPLIANCE
+
+3.1 DATOS CATASTRALES
+
+• Acceso libre desde Catastro (sede.catastro.gob.es)
+• Permitido uso comercial con atribución
+• Rate limits a considerar
+• Alternativa: cache local actualizado semanalmente
+
+---
+
+4. BENCHMARKING - INTERNACIONAL
+
+4.1 MERCADO ESTADOUNIDENSE (MÁS AVANZADO EN IA)
+
+Durante la investigación identificamos que el mercado US está 2-3 años por delante en adopción de IA para real estate:
+
+ZILLOW / REDFIN:
+• Zestimate: valoración automática con ML
+• Aprenden de millones de transacciones
+• Actualizan modelos continuamente
+• Precisión ~5% en mercados maduros
+
+COMPASS:
+• CRM con IA integrada
+• Predicción de mejores momentos para contactar
+• Scoring automático de leads
+
+REONOMY (adquirida por Altus Group):
+• Property intelligence platform
+• Identificación de propietarios
+• Histórico de transacciones
+• Predicción de disponibilidad
+
+4.2 MERCADO ESPAÑOL (OPORTUNIDAD)
+
+SITUACIÓN ACTUAL:
+• Fragmentación de datos (no hay MLS único)
+• Portales tradicionales sin IA avanzada
+• Agencias siguen operando manualmente
+• CERO competidores con tecnología avanzada tipo "Cerebro"
+
+VENTANA DE OPORTUNIDAD:
+• Primera gestora en tener sistema predictivo end-to-end
+• Ventaja competitiva de 18-24 meses antes de que otros copien
+• Momento ideal: post-COVID, transformación retail, fondos internacionales entrando
+
+4.3 DIFERENCIADORES CLAVE DEL CEREBRO INVERO
+
+VS Portales tradicionales:
+✅ Alertas <10 min vs días de búsqueda manual
+✅ Enriquecimiento automático (catastro, marca, contacto)
+✅ Matching con inversores integrado
+
+VS Otros fondos españoles:
+✅ Capacidad predictiva (no solo reactiva)
+✅ Datos propios + externos en un único sistema
+✅ Escalabilidad sin ampliar equipo
+
+---
+
+5. CASOS DE USO Y EJEMPLOS DE FUNCIONAMIENTO
+
+5.1 CASO: DETECCIÓN DE OPORTUNIDAD EN GOYA
+
+ESCENARIO ACTUAL (SIN CEREBRO):
+• Local se publica en portal a las 09:00
+• Invero lo descubre 2-3 días después en revisión semanal
+• 15 fondos ya han contactado al propietario
+• Precio ha subido 8% vs inicial
+
+ESCENARIO CON CEREBRO:
+09:07 - Local publicado en Lystos
+09:12 - Cerebro detecta: Serrano 32, 276m², retail, zona prime
+09:13 - Enriquece: Catastro, Intel barrio, Marca ocupante (Zara)
+09:14 - Valora: Yield estimado 4.2%, precio competitivo
+09:15 - Match: 3 inversores de cartera (Fondo A, Fondo B, Family Office C)
+09:16 - Email llega a Invero con toda la info
+09:20 - Invero llama al propietario (primeros en contactar)
+09:45 - Visita agendada para el día siguiente
+
+RESULTADO: Negociación sin competencia, mejor precio, deal cerrado.
+
+5.2 CASO: PREDICCIÓN DE DISPONIBILIDAD
+
+ESCENARIO: El Cerebro detecta patrones
+
+DATOS QUE PROCESA:
+• Contrato de Starbucks en Gran Vía termina en 6 meses
+• Starbucks ha cerrado 3 locales en Madrid en último año
+• Tráfico web de Starbucks España -15% YoY
+• Ad spend -30% vs competencia
+• Rating financiero bajó de A a BBB
+
+PREDICCIÓN DEL CEREBRO:
+"Local Gran Vía 24 - Probabilidad 73% de no renovación - Disponibilidad estimada Mayo 2026"
+
+ACCIÓN DE INVERO:
+• Contacto proactivo con propietario 4 meses antes
+• Propuesta preparada antes de que salga al mercado
+• Off-market deal cerrado sin competencia
+
+5.3 CASO: GESTIÓN DE CONTRATOS
+
+CONSULTA DE INVERO:
+"Muéstrame todos los locales con contratos que terminen en 2026 y tengan marcas con rating <BBB"
+
+RESPUESTA DEL CEREBRO (en segundos):
+• 17 locales identificados
+• Ordenados por probabilidad de no renovación
+• Con contactos de propietarios actualizados
+• Yield estimado si quedan vacantes
+• Sugerencias de inquilinos alternativos de la cartera
+
+RESULTADO: Pipeline proactivo de oportunidades vs esperar a que se publiquen.
+
+---
+
+6. ROADMAP TÉCNICO - FASES DE IMPLEMENTACIÓN
+
+FASE 1: SONAR (Semanas 1-4)
+✅ Integración con Lystos
+✅ Enriquecimiento automático (Catastro + Foursquare)
+✅ Modelo IA para filtrado según tesis Invero
+✅ Sistema de alertas por email
+✅ Panel de control básico
+
+ENTREGABLE: Alertas en <10 min con datos completos
+
+FASE 2: MATCHING (Semanas 5-8)
+✅ Base de datos de inversores Invero
+✅ Algoritmo de matching
+✅ Inclusión de matches en alertas
+
+ENTREGABLE: Sistema completo Sonar + Matching operativo
+
+FASE 3: INTELIGENCIA AVANZADA (Meses 3-4)
+✅ Integración Placer.ai (footfall)
+✅ Similarweb + data.ai (salud digital inquilinos)
+✅ D&B (riesgo financiero)
+✅ Scoring predictivo de oportunidades
+
+ENTREGABLE: Valoración automática mejorada + predicciones
+
+FASE 4: GESTIÓN INTEGRAL (Meses 5-6)
+✅ Módulo de gestión de contratos
+✅ Alertas de vencimientos
+✅ Computer vision sobre Street View
+✅ GDELT para alertas narrativas
+✅ API para integraciones con otros sistemas
+
+ENTREGABLE: Cerebro completo end-to-end
+
+---
+
+7. VALOR INTANGIBLE
+
+• Reputación: "La gestora tecnológica"
+• Network effect: Inversores buscan a Invero por su tech
+• Activo vendible: El Cerebro tiene valor propio
+• Escalabilidad: Expandir a otras ciudades sin coste marginal alto
+• Barrera de entrada: Competencia tardaría 18-24 meses en copiar
+
+---
+
+8. PRÓXIMOS PASOS TÉCNICOS
+
+8.1 VALIDACIONES PENDIENTES
+
+Confirmar con Lystos:
+☐ Cobertura para locales comerciales (vs residencial)
+☐ Latencia real de alertas
+☐ Formato de datos de la API
+☐ Costes finales (pueden ser menores que estimación)
+
+Validar Geoblink:
+☐ Acceso a APIs (vs solo plataforma web)
+☐ Datos disponibles para Madrid
+☐ Pricing
+
+
+8.2 DEMOS Y PROTOTIPOS
+
+Semana 1-2:
+• Demo de integración con Catastro
+• Prototipo de email de alerta
+• Prueba de enriquecimiento con Foursquare
+
+Semana 3-4:
+• Primera alerta real desde Lystos (con datos test)
+• Validación del formato y contenido
+• Ajustes según feedback de Invero
+
+---
+
+9. CONCLUSIONES
+
+9.1 DECISIONES CLAVE TOMADAS
+
+• Lystos como proveedor principal (mejor opción actual)
+• Placer.ai para footfall (cuando escalemos)
+• Mapillary para imágenes (compliance-friendly)
+• Open data español para enriquecimiento gratuito
+• Modelo modular para ir añadiendo capacidades
+
+
+
+---
+
+Documento preparado por:
+Missio IA
+Luis Alarcón de la Lastra - luis.alarcon@missioia.com
+Ignacio Satrústegui - ignacio.satrustegui@missioia.com
+
+Para:
+Invero Capital
+Iñigo Imedio - i.imedio@inverocapital.es
+Borja Suárez - borjasuarez@inverocapital.es
+
+Confidencial - No distribuir sin autorización

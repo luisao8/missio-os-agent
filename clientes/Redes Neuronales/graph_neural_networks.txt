@@ -1,0 +1,81 @@
+Libros recomendados para aprender Redes Neuronales de Grafos (Graph Neural Networks)
+
+Las Redes Neuronales de Grafos (GNN, por sus siglas en inglés) se han convertido en una de las áreas de investigación de deep learning de más rápido crecimiento en los últimos años
+graph-neural-networks.github.io
+. Estas técnicas combinan la teoría de grafos con redes neuronales para aprender de datos estructurados en forma de grafos, logrando resultados destacables en campos diversos (desde sistemas de recomendación hasta biología)
+scholars.duke.edu
+. A continuación te presento una selección de libros, ordenados desde el nivel más introductorio hasta recursos prácticos e incluso avanzados, para que puedas aprender desde cero y avanzar progresivamente. Incluyo tanto enfoques teóricos como aplicaciones prácticas, tal como solicitas.
+
+Libros introductorios (nivel básico)
+
+1. Introduction to Graph Neural Networks – Zhiyuan Liu & Jie Zhou (2020).
+Este libro corto (unos 109 páginas) es una introducción básica y accesible a las GNN. Forma parte de la serie Synthesis Lectures on AI and Machine Learning y comienza repasando los fundamentos matemáticos de los grafos y las bases de las redes neuronales clásicas, para situar en contexto al lector novato
+link.springer.com
+. A continuación, explica las arquitecturas fundamentales de las GNN, incluyendo variantes “vanilla” (básicas) así como redes convolucionales de grafos (GCN), redes recurrentes de grafos, y redes de atención en grafos, entre otras
+link.springer.com
+. También abarca algunas aplicaciones de las GNN en distintos dominios. Por su enfoque pedagógico, es ideal si “no tienes ni idea” del tema actualmente, ya que te llevará de la mano desde los conceptos más simples.
+
+2. Graph Representation Learning – William L. Hamilton (2017/2020). Este libro, escrito por un investigador pionero en el campo, ofrece una visión general del aprendizaje en grafos y sirve como puente hacia las GNN modernas. Comienza discutiendo los objetivos del graph representation learning y los fundamentos clave de teoría de grafos y análisis de redes, para luego introducir métodos clásicos de obtención de embeddings de nodos (por ejemplo, algoritmos tipo DeepWalk, node2vec, etc.)
+link.springer.com
+. Tras sentar estas bases, el libro presenta la formulación general de las Graph Neural Networks, que se ha convertido en el paradigma dominante para deep learning con datos en forma de grafo
+link.springer.com
+. Incluso explora avances como modelos generativos de grafos. Es una lectura muy útil para entender la evolución de la disciplina: desde técnicas tradicionales hasta las GNN, con un equilibrio entre teoría y ejemplos. (Nota: Aunque está en inglés, es un recurso recomendado en cursos académicos sobre aprendizaje con grafos, por ejemplo en Stanford
+link.springer.com
+.)
+
+Libros prácticos y de nivel intermedio
+
+3. Hands-On Graph Neural Networks Using Python – Maxime Labonne (2023). Este es un libro de enfoque práctico que te enseña a implementar GNN paso a paso con ejemplos en Python (usando frameworks como PyTorch Geometric). Empieza desde lo esencial de la teoría de grafos y cómo preparar datos de grafos a partir de datos tabulares, y luego avanza hacia arquitecturas más sofisticadas como GCN (Graph Convolutional Networks) y GAT (Graph Attention Networks), explicando con claridad cada concepto
+oreilly.com
+. Incluye casos de uso concretos donde se aplican GNN a problemas reales: por ejemplo clasificación de nodos, predicción de enlaces en redes (link prediction) y clasificación de grafos, con ejemplos de sistemas de recomendación, predicción de tráfico o detección de anomalías
+oreilly.com
+. En resumen, proporciona tanto las bases conceptuales como la práctica de codificación, lo que te ayudará a “aprender haciendo” proyectos con GNN en el mundo real.
+
+4. Graph Neural Networks in Action – Namid Stillman & Keita Broadwater (Manning, 2025). Dirigido a ingenieros y científicos de datos, este libro busca un equilibrio entre teoría y práctica. Está pensado para que el lector “salte rápidamente” al nuevo campo de las GNN y pueda construir aplicaciones con estas redes, incluso si nunca antes las ha utilizado
+livebook.manning.com
+. Cada capítulo introduce la porción mínima necesaria de teoría “crítica” para ser autocontenido, pero con un estilo muy accesible, priorizando la comprensión intuitiva sobre la formalidad rigurosa. Los autores también rellenan detalles de implementación que suelen estar dispersos en tutoriales en línea, abordando temas emergentes cuyo material puede estar fragmentado
+livebook.manning.com
+. Esto reduce la fricción al aprender cosas nuevas y responde a dudas clave que un principiante podría tener. En definitiva, es un recurso amigable que te permitirá poner en acción las GNN rápidamente. (Recomendado si ya conoces lo básico de redes neuronales clásicas y programación, pues aprovecha ese conocimiento previo para introducir el “lenguaje de los grafos”
+livebook.manning.com
+.)
+
+Libros avanzados y de referencia
+
+5. Deep Learning on Graphs – Yao Ma & Jiliang Tang (Cambridge Univ. Press, 2021). Este es un texto académico completo que cubre las GNN de principio a fin, ideal para profundizar cuando ya tengas nociones básicas. El libro está organizado en cuatro partes: la Parte I introduce los conceptos básicos de grafos y de aprendizaje profundo, la Parte II repasa los métodos fundamentales de GNN (desde los más sencillos hasta técnicas avanzadas), la Parte III presenta aplicaciones típicas de las GNN en diversos dominios (procesamiento de lenguaje natural, visión por computadora, minería de datos, bioinformática, etc.), y la Parte IV describe avances más recientes y temas abiertos de investigación de frontera
+cambridge.org
+. Es un libro autocontenido y estructurado de forma que pueda servir tanto a estudiantes de posgrado como a profesionales que deseen adoptar GNN en sus proyectos, e incluso a investigadores de otras disciplinas interesados en aplicar estas técnicas en su campo
+cambridge.org
+. Por su amplitud (es un volumen extenso) funciona muy bien como referencia para consultar temas específicos de GNN a medida que vayas necesitando profundizar.
+
+6. Graph Neural Networks: Foundations, Frontiers, and Applications – Lingfei Wu, Peng Cui, Jian Pei, Liang Zhao (eds., 2022).
+Esta obra, de unos 689 páginas, es uno de los compendios más completos y recientes sobre GNN. Sirve tanto de introducción a fondo como de estado del arte en la materia. En la primera parte, el libro expone los objetivos y la historia del aprendizaje con grafos, repasando cómo surgieron las GNN y hacia dónde se dirigen en el futuro
+scholars.duke.edu
+. La segunda parte cubre en detalle los métodos y teorías fundamentales de las GNN, mientras que la tercera parte explora diversos temas avanzados o “de frontera” (nuevas variantes y desafíos actuales que amplían el paradigma de las GNN)
+scholars.duke.edu
+. Finalmente, incluye capítulos dedicados a múltiples aplicaciones recientes de las GNN en distintos campos (desde redes sociales hasta química y transporte). Es un libro dirigido a un público amplio, útil tanto si eres estudiante iniciándote en el tema como si ya tienes conocimientos básicos y quieres profundizar en técnicas avanzadas y aplicaciones prometedoras
+scholars.duke.edu
+. En resumen, un recurso de referencia para tener a mano conforme avances hacia un dominio más experto en redes neuronales de grafos.
+
+En conclusión, con estos libros podrás construir un camino de aprendizaje gradual: comenzar desde nociones elementales de grafos y GNN, luego practicar con ejemplos concretos, y finalmente entender los desarrollos más sofisticados y recientes. Dado que el campo de las GNN evoluciona muy rápido, combinar la teoría de textos fundamentales con la experiencia práctica de casos de uso te preparará sólidamente para aplicar estas técnicas “un poco del futuro” en tus propios proyectos. ¡Éxito en tu aprendizaje!
+
+Fuentes: Las descripciones y recomendaciones se basan en información de los propios libros y reseñas de sus contenidos: [1] Introduction to Graph Neural Networks
+link.springer.com
+link.springer.com
+; [2] Graph Representation Learning
+link.springer.com
+; [3] Hands-On Graph Neural Networks Using Python
+oreilly.com
+oreilly.com
+; [4] Graph Neural Networks in Action
+livebook.manning.com
+livebook.manning.com
+; [5] Deep Learning on Graphs
+cambridge.org
+cambridge.org
+; [6] Graph Neural Networks: Foundations, Frontiers, and Applications
+scholars.duke.edu
+scholars.duke.edu
+; [7] Comentarios generales sobre la relevancia de GNN
+graph-neural-networks.github.io
+scholars.duke.edu
+.

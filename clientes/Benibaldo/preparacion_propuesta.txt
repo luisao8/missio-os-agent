@@ -1,0 +1,1015 @@
+BENIBALDO - PREPARACIÓN DE PROPUESTA
+=====================================
+Fecha: 19 noviembre 2025
+Responsable: Luis Alarcón (Missio IA)
+Contacto cliente: David García Nadal (Director Operaciones)
+
+
+CONTEXTO DEL PROYECTO
+======================
+
+Cronología:
+-----------
+- Mayo 2025: Primera propuesta (7 módulos, 32.602,50€)
+- Junio 2025: Proyecto "dormido" por ocupación mutua
+- 22 Oct 2025: Reunión de reactivación (transcripción disponible)
+- 13 Nov 2025: David envía "IA Descuadres almacén.pdf" (detalle técnico)
+- 19 Nov 2025: Preparación nueva propuesta
+
+Estado Actual:
+--------------
+✅ Cliente comprometido y con urgencia (descuadres acumulados)
+✅ Problema bien definido con casos reales documentados
+✅ Acceso SQL confirmado (usuario lectura)
+✅ Sponsor interno fuerte: David (Ingeniero) + Miguel Ángel
+⚠️ Expectativas altas de "IA mágica" que aprende sola
+⚠️ Presupuesto sensible (mencionaron precio inicial ~4.500€)
+
+
+==================================================
+SECCIÓN 1: ANÁLISIS PROFUNDO DEL PROBLEMA
+==================================================
+
+El Problema Real (más allá de lo técnico):
+-------------------------------------------
+
+1. DOLOR PRINCIPAL: Mermas y pérdida de dinero
+   - No pueden sacar informes de caducidad → productos caducados = pérdida
+   - Descuadres acumulados → inventario inútil → decisiones erróneas
+   - Tiempo manual enorme → no da tiempo a revisar diariamente
+
+2. IMPACTO EMOCIONAL:
+   - David (Director Operaciones): Frustrado, necesita solución urgente
+   - Miguel Ángel: Pragmático, quiere eficiencia
+   - Juan Carlos: Entusiasta con IA, busca automatización
+
+3. RESTRICCIONES:
+   - ERP español DISTRI 2000 (distribuido en ~100 empresas alimentarias)
+   - Almacén complejo: congelados, múltiples formatos, lotes pequeños
+   - Equipo sin tiempo para formación compleja
+   - Presupuesto limitado (empresa mediana sector alimentación)
+
+
+El Sistema Actual (según reunión):
+-----------------------------------
+
+BASE DE DATOS:
+• SQL Server (local, no cloud)
+• 3 tablas clave:
+  - albaranes (cabeceras)
+  - lineas_albaran (detalle: producto, precio, 200+ campos)
+  - lineas_albaran_lote (relación producto-lote-albarán)
+
+VOLUMEN DIARIO:
+• ~930 productos distintos
+• ~4.000 lotes activos
+• ~5.000 líneas de albarán de salida/día
+
+PROCESO ACTUAL (manual):
+• Solo revisan cuando hay sospecha de error
+• Sacan informe de producto específico
+• Buscan patrones manualmente
+• Arreglan caso por caso
+• NO HAY revisión diaria sistemática
+
+
+==================================================
+SECCIÓN 2: LOS 5 CASOS DE DESCUADRES (DEEP DIVE)
+==================================================
+
+CASO 1: Descuadre en Mismo Producto, Distinto Lote
+---------------------------------------------------
+COMPLEJIDAD: BAJA ⭐
+
+Descripción:
+• Mismo código producto
+• 2 lotes "parecidos" (ej: 15111224 vs 16111224)
+• Uno en negativo, otro en positivo
+• Balance casi perfecto: |kg_neg + kg_pos| < 0.05kg
+
+Causa raíz:
+• Error humano al etiquetar manualmente
+• Lectura incorrecta de números (234 → 235)
+• Diferencias por falta caracteres (L-, /21)
+
+Algoritmo propuesto:
+1. Filtrar lotes negativos del día
+2. Por cada negativo: buscar positivos del mismo producto
+3. Calcular similitud Levenshtein (distancia ≤ 2-3 caracteres)
+4. Validar balance: |kg_neg + kg_pos| < threshold (0.05kg inicial)
+5. Priorizar por severidad (balance más cercano a 0 = más probable)
+
+Output esperado:
+```
+DESCUADRE TIPO 1 - Mismo producto, lotes similares
+---------------------------------------------------
+Producto: 1086 - CORAZÓN DE CADERA VACA SUPERIOR NAVARRO
+Lote negativo: 15111224 (-4.22 kg, -1 ud) [Albarán: SAL-2023-15432]
+Lote positivo: 16111224 (+4.23 kg, +1 ud) [Albarán: ENT-2023-08721]
+Balance: +0.01 kg (+0.24%)
+Similitud lote: 92% (1 carácter diferente)
+CONFIANZA: ALTA ✓✓✓
+
+ACCIÓN SUGERIDA:
+Regularizar lote 15111224 a 0 y ajustar 16111224 en +1 ud
+
+COMANDOS SQL (revisar antes de ejecutar):
+-- Ver movimientos lote 15111224
+SELECT * FROM lineas_albaran_lote WHERE codigo_lote = '15111224'
+```
+
+Tiempo estimado desarrollo: 15-20 horas
+Riesgo: BAJO
+
+
+CASO 2: Descuadre en Dos Productos Distintos
+---------------------------------------------
+COMPLEJIDAD: MEDIA ⭐⭐
+
+Descripción:
+• Productos con códigos similares (787D vs 787BD)
+• Mismo lote en ambos (RED FLAG crítica)
+• Kilos similares en positivo/negativo
+• Descripciones parecidas (salmón ahumado vs salmón ahumado con pimienta)
+
+Causa raíz:
+• Error en etiquetado de entrada (producto equivocado)
+• Confusión en almacén al preparar pedido
+• Proveedor envía producto incorrecto pero albarán dice otro
+
+Algoritmo propuesto:
+1. Filtrar lotes negativos del día
+2. Por cada negativo:
+   a. Buscar mismo lote en OTROS productos
+   b. Calcular similitud de códigos productos (Levenshtein)
+   c. Calcular similitud de descripciones (TF-IDF cosine similarity)
+3. Validar balance de kg
+4. Priorizar por: mismo lote + similitud código + similitud descripción
+
+Complejidad añadida:
+• Requiere análisis NLP de descripciones
+• Puede haber falsos positivos (productos legítimamente similares)
+• Necesita taxonomía de productos (si existe)
+
+Pregunta crítica para cliente:
+¿Existe alguna relación/taxonomía de productos similares en el ERP?
+(Ej: tabla "productos_relacionados" o campo "familia")
+
+Output esperado:
+```
+DESCUADRE TIPO 2 - Productos distintos, mismo lote
+---------------------------------------------------
+Producto A: 787D - Salmón ahumado (-10.85 kg, -1 ud)
+Producto B: 787BD - Salmón ahumado pimienta (+10.85 kg, +1 ud)
+Lote común: 34050623 ⚠️
+Balance: 0.00 kg (100% perfecto)
+Similitud código: 75% (1 carácter añadido)
+Similitud descripción: 88%
+CONFIANZA: MUY ALTA ✓✓✓✓
+
+ACCIÓN SUGERIDA:
+PROBABLE: Entrada registrada como 787BD, venta hecha de 787D
+Verificar albarán de entrada del lote 34050623
+```
+
+Tiempo estimado desarrollo: 25-35 horas
+Riesgo: MEDIO (depende de calidad de descripciones en BD)
+
+
+CASO 3: Descuadre Sin Motivo Aparente
+--------------------------------------
+COMPLEJIDAD: ALTA ⭐⭐⭐⭐ ⚠️⚠️⚠️
+
+Descripción:
+• Stock negativo sin lote similar evidente
+• Balance compras - ventas debería ser positivo
+• Causa: Regularización (inventario físico) con conteo erróneo
+
+Algoritmo requerido:
+1. Detectar stock negativo
+2. Reconstruir balance esperado:
+   Stock_esperado = Σ(compras) - Σ(ventas) - Σ(regularizaciones)
+3. Si Stock_esperado > 0 pero Stock_real < 0:
+   a. Identificar regularización más cercana en fecha
+   b. Comparar conteo físico vs teórico
+   c. Calcular discrepancia
+4. Si no hay regularización: marcar como "sin causa conocida"
+
+COMPLEJIDAD REAL:
+• Requiere análisis temporal (ventana de búsqueda: ¿1 mes? ¿3 meses?)
+• Distinguir entre: error inventario vs merma real vs robo
+• Necesita lógica de negocio no documentada:
+  - ¿Qué merma es "aceptable"? (productos perecederos)
+  - ¿Qué desviación es "sospechosa"?
+  - ¿Cómo se registran robos/roturas conocidas?
+
+PREGUNTA CRÍTICA PARA CLIENTE:
+¿Cómo registran actualmente mermas conocidas? (rotura, caducidad, robo)
+¿Existe campo en BD que distinga regularización por "inventario" vs "merma"?
+
+RED FLAGS detectadas en reunión:
+• Línea 85-92: David mismo no sabe explicar bien el caso
+• Línea 166-178: Descripción confusa con varios "pero claro..."
+• Línea 12:19-12:33: "Causística da igual y no da igual"
+
+MI OPINIÓN HONESTA:
+Este caso requiere 50-60% del tiempo total del proyecto.
+Es el más valioso pero el más arriesgado.
+
+PROPUESTA:
+- Sacarlo a FASE 2 OPCIONAL
+- O cobrar aparte
+- Definir MVP sin este caso, añadir después si fase 1 funciona
+
+Output esperado:
+```
+DESCUADRE TIPO 3 - Sin motivo aparente
+---------------------------------------
+Producto: 5365 - JAMÓN 50%IBÉRICO CEBO PP(0,5K) PONEFACIL
+Lote: 87502
+Stock actual: -0.50 kg, -1 ud
+Stock esperado: +40.6 kg, +74 ud
+
+ANÁLISIS TEMPORAL:
+Compras (últimos 3 meses): 163.8 kg, 74 cajas
+Ventas (últimos 3 meses): 123.2 kg, 65.67 cajas
+Balance esperado: +40.6 kg, +8.33 cajas
+
+REGULARIZACIÓN SOSPECHOSA:
+Fecha: 23/09/2025
+Ref: REG-201
+Empleado: Antonio Javier Fajardo
+Conteo físico: 33 ud (debería ~41 ud)
+Discrepancia: -8 ud (-19.5%)
+
+CONFIANZA: MEDIA ✓✓
+
+ACCIÓN SUGERIDA:
+Revisar inventario REG-201. Posible error de conteo físico.
+Si inventario correcto → investigar merma entre 05/09 - 23/09
+```
+
+Tiempo estimado desarrollo: 50-70 horas ⚠️
+Riesgo: ALTO (requiere mucha calibración con cliente)
+
+
+CASO 4: Descuadre de Kilos al Acabarse Lotes (Lotes Zombie)
+------------------------------------------------------------
+COMPLEJIDAD: BAJA ⭐
+
+Descripción:
+• Unidades = 0
+• Kg > 0 (residuos: 0.02kg, 0.76kg, etc)
+• Se acumulan sin regularizar
+
+Algoritmo:
+```sql
+SELECT producto, lote, kg, fecha_ultima_venta
+FROM stock_actual
+WHERE unidades = 0 AND kg > 0
+ORDER BY kg DESC, fecha_ultima_venta ASC
+```
+
+Super simple. Solo requiere:
+- Query directa
+- Ordenar por kg descendente (priorizar más grandes)
+- Formatear informe
+
+Output esperado:
+```
+LOTES ZOMBIE - Unidades 0, kg residuales
+-----------------------------------------
+Total lotes afectados: 47
+Kg totales "bloqueados": 12.34 kg
+
+TOP 10 lotes por kg residual:
+1. Producto 1086 - Lote 06281025 → 0.76 kg (0 ud) - Última venta: 10/09/2025
+2. Producto 2631 - Lote L-1/21 → 0.42 kg (0 ud) - Última venta: 15/08/2025
+[...]
+
+ACCIÓN SUGERIDA:
+Regularizar todos los lotes a 0 kg
+
+COMANDO SQL (revisar):
+-- Generar CSV para importar regularización masiva
+```
+
+Tiempo estimado: 8-12 horas
+Riesgo: NULO
+
+
+CASO 5: Descuadres de Kg en Ventas (>20% desviación)
+-----------------------------------------------------
+COMPLEJIDAD: MEDIA-ALTA ⭐⭐⭐
+
+Descripción:
+• Calcular kg medio histórico por producto-lote
+• Detectar ventas donde kg/unidad se desvía >20%
+• Casos: errores pesaje, fraude, mermas no registradas
+
+Algoritmo:
+1. Por cada producto-lote, calcular:
+   kg_medio = Σ(kg_ventas) / Σ(unidades_ventas)
+2. Por cada venta individual:
+   desviacion = |kg_venta - (unidades * kg_medio)| / (unidades * kg_medio)
+3. Alertar si desviacion > threshold (20% inicial)
+
+Complejidades:
+• Productos por peso variable (jamón, queso) vs peso fijo (conservas)
+• ¿Calcular media de últimos 3 meses? ¿6 meses? ¿Todo histórico?
+• Excluir outliers antes de calcular media (percentil 5-95)
+
+PREGUNTA PARA CLIENTE:
+¿Qué productos tienen peso variable vs fijo?
+¿Existe campo en BD que identifique tipo de producto?
+
+Output esperado:
+```
+DESCUADRES KG EN VENTAS - Desviación >20%
+------------------------------------------
+Periodo analizado: Últimos 3 meses
+
+ALERTA: 23 ventas anómalas detectadas
+
+1. Producto: 2631 - VINO TINTO CRIANZA 14M MONTABELLÓN
+   Lote: L-1/21
+   Kg medio histórico: 0.75 kg/ud (±0.05 kg)
+   Venta anómala:
+     - Albarán: SAL-2025-34521 (12/11/2025)
+     - Unidades: 1 ud
+     - Kg registrado: 5.00 kg ⚠️
+     - Desviación: +566%
+   CONFIANZA: MUY ALTA ✓✓✓✓
+   POSIBLE CAUSA: Error de tecleo (50 → 5.00)
+
+[...]
+
+ACCIÓN SUGERIDA:
+Revisar albaranes listados. Corregir errores de pesaje.
+```
+
+Tiempo estimado: 30-40 horas
+Riesgo: MEDIO (requiere calibración de thresholds por tipo producto)
+
+
+==================================================
+SECCIÓN 3: INCÓGNITAS CRÍTICAS (PARA RESOLVER EN REUNIÓN)
+==================================================
+
+🔴 TÉCNICAS (CRÍTICAS):
+
+1. Estructura de Base de Datos:
+   ❓ ¿Existe documentación completa del esquema SQL?
+   ❓ ¿Hay campo que distinga tipo de producto (peso variable vs fijo)?
+   ❓ ¿Cómo se registran las regularizaciones? ¿Campo "tipo_regularizacion"?
+   ❓ ¿Existe tabla de productos relacionados/similares?
+   ❓ ¿Hay histórico de mermas conocidas (rotura, caducidad)?
+
+2. Infraestructura:
+   ❓ ¿Límites de conexiones concurrentes en SQL Server?
+   ❓ ¿Horario de backups/mantenimiento nocturno?
+   ❓ ¿Acceso desde Cloud OK o requiere VPN/IP fija?
+   ❓ ¿Versión de SQL Server? (por compatibilidad drivers)
+
+3. Procesamiento:
+   ❓ ¿930 productos, 4000 lotes: estos números son pico o promedio?
+   ❓ ¿Variación estacional significativa? (Navidad, verano)
+   ❓ ¿Cuánto histórico quieren analizar? (3 meses, 6 meses, 1 año)
+
+🟡 OPERATIVAS (IMPORTANTES):
+
+4. Flujo de Trabajo:
+   ❓ ¿Quién revisará el informe diario? (David, equipo almacén, ambos)
+   ❓ ¿Horario preferido de envío? (08:00 actual está bien?)
+   ❓ ¿Formato preferido CSV para correcciones? (¿importable directo a ERP?)
+
+5. Validación:
+   ❓ ¿Período de prueba aceptable? (2 semanas revisión manual diaria)
+   ❓ ¿Tolerancia de falsos positivos? (mejor alertar de más o de menos)
+   ❓ ¿Proceso de feedback durante calibración? (email, reunión semanal)
+
+6. Priorización:
+   ❓ ¿Cuál de los 5 casos aporta MÁS valor inmediato?
+   ❓ ¿Cuál es el que más dinero les está costando?
+   ❓ ¿Tienen descuadres históricos acumulados que quieran limpiar antes?
+
+🟢 NEGOCIO (PARA CONTEXTO):
+
+7. Impacto Económico:
+   ❓ ¿Estimación de mermas mensuales por descuadres? (€)
+   ❓ ¿Horas/semana actuales dedicadas a revisar manualmente?
+   ❓ ¿Cuánto tiempo llevan acumulando descuadres sin resolver?
+
+8. Escalabilidad:
+   ❓ ¿Plan de crecimiento empresa próximos 2 años?
+   ❓ ¿Apertura de nuevos almacenes?
+   ❓ ¿Migración de ERP planificada?
+
+
+==================================================
+SECCIÓN 4: PROPUESTAS DE ATAQUE (3 OPCIONES)
+==================================================
+
+OPCIÓN A: "Big Bang" - Todo de Golpe
+-------------------------------------
+Precio: 35.000€ (sin IVA)
+Duración: 8-10 semanas
+
+Fases:
+1. Exploración (1 sem): Mapeo BD, validación casos → 2.000€
+2. Desarrollo (6 sem): Los 5 casos completos → 25.000€
+3. Calibración (2 sem): Ajustes con feedback → 5.000€
+4. Producción (1 sem): Deploy + monitorización → 3.000€
+
+PROS:
+✅ Solución completa desde el inicio
+✅ Precio global con descuento
+✅ Un único proyecto, un único pago
+
+CONTRAS:
+❌ Inversión alta upfront
+❌ Riesgo alto si algo falla (especialmente Caso 3)
+❌ No hay validación temprana de valor
+
+
+OPCIÓN B: "Lean MVP" - Fases Incrementales (RECOMENDADO ✓)
+-----------------------------------------------------------
+Precio total: 32.500€ (escalonado por fases)
+Duración: 10-12 semanas
+
+FASE 0: Exploración & Validación (1 semana)
+Precio: 1.500€
+Entregable:
+- Mapa completo esquema BD
+- Validación viabilidad con datos reales
+- Propuesta refinada con tiempos ajustados
+MILESTONE: Decisión Go/No-Go
+
+FASE 1: Quick Wins - POC (3 semanas)
+Precio: 10.000€
+Scope:
+- Caso 4: Lotes zombie (BAJA complejidad)
+- Caso 1: Mismo producto distinto lote (BAJA-MEDIA)
+- Caso 5: Descuadres kg ventas (MEDIA)
+- Informe básico HTML + CSV
+Entregable:
+- Sistema funcionando para 3 casos
+- Validación con histórico 3 meses
+- Primera versión informe diario
+MILESTONE: Cliente ve valor real, decide continuar o no
+
+FASE 2: Completar Sistema (4 semanas)
+Precio: 13.000€
+Scope:
+- Caso 2: Productos distintos (MEDIA complejidad)
+- Informe mejorado con priorizacion
+- Dashboard de validación (opcional)
+- Periodo calibración 2 semanas
+Entregable:
+- Sistema completo 4 casos
+- Thresholds calibrados
+- Documentación uso
+MILESTONE: Sistema en pruebas pre-producción
+
+FASE 3: Producción + Caso 3 (opcional) (3 semanas)
+Precio: 8.000€
+Scope:
+- Deploy a producción
+- Monitorización y alertas
+- Caso 3: Sin motivo aparente (si lo quieren)
+Entregable:
+- Sistema en producción
+- SLA de soporte primer mes
+- Runbook para incidencias
+
+PROS:
+✅ Validación temprana (ven valor en 4 semanas)
+✅ Riesgo bajo (pueden cancelar tras Fase 1)
+✅ Pago escalonado (más manejable financieramente)
+✅ Feedback continuo → mejor producto final
+
+CONTRAS:
+⚠️ Duración total más larga
+⚠️ Requiere compromiso de disponibilidad del cliente
+
+
+OPCIÓN C: "Ultra Lean" - Solo Lo Crítico
+-----------------------------------------
+Precio: 18.000€
+Duración: 5-6 semanas
+
+Scope reducido:
+- Fase 0: Exploración (1.500€)
+- Solo Casos 1, 4, 5 (los más simples y valiosos)
+- Informe básico sin dashboard
+- Calibración mínima (1 semana)
+- Deploy básico sin monitorización avanzada
+
+PROS:
+✅ Precio más bajo
+✅ Rápido time-to-value (5 semanas)
+✅ Cubre 80% del valor con 40% del esfuerzo
+
+CONTRAS:
+❌ No incluye Casos 2 y 3 (pueden ser importantes)
+❌ Informe más básico
+❌ Sin monitorización avanzada
+
+
+==================================================
+SECCIÓN 5: RECOMENDACIÓN & ESTRATEGIA
+==================================================
+
+MI RECOMENDACIÓN: OPCIÓN B (Lean MVP)
+--------------------------------------
+
+RAZONES:
+
+1. GESTIÓN DE EXPECTATIVAS:
+   • Cliente cree que "IA aprenderá sola" → necesita ver realidad pronto
+   • Fase 1 les muestra que es detección basada en reglas (no magia)
+   • Evita decepción al final de proyecto largo
+
+2. GESTIÓN DE RIESGO:
+   • Caso 3 es BOMBA de complejidad → dejarlo para final opcional
+   • Si Fase 1 falla, perdemos menos tiempo
+   • Si Fase 1 funciona, cliente estará super comprometido para Fase 2
+
+3. CASH FLOW:
+   • Cobros escalonados: 1.5k → 10k → 13k → 8k
+   • Si ellos cancelan tras Fase 1, ya hemos cobrado 11.5k
+   • Si cancelan tras Fase 2, ya son 24.5k (justifica el esfuerzo)
+
+4. RELACIÓN CLIENTE:
+   • Miguel Ángel mencionó "si funciona bien seguimos con más"
+   • Prefieren probar antes de comprometerse full
+   • Opción B encaja perfecto con su mentalidad
+
+5. TÉCNICA:
+   • Fase 1 nos da tiempo de explorar BD real
+   • Ajustar algoritmos con datos reales antes de Caso 3
+   • Evita sobre-ingeniería prematura
+
+
+ESTRATEGIA DE PRESENTACIÓN EN REUNIÓN:
+---------------------------------------
+
+1. EMPATÍA PRIMERO (5 min):
+   "Entendemos que lleváis meses con esto acumulado..."
+   "Sabemos que el tiempo es crítico..."
+   "Vemos que necesitáis algo que funcione YA..."
+
+2. MOSTRAR QUE ENTENDEMOS (10 min):
+   • Presentar los 5 casos con SUS ejemplos (del PDF)
+   • Usar SU lenguaje (lotes zombie, kilos sospechosos)
+   • Mencionar detalles de la reunión (930 productos, 4000 lotes)
+   → Objetivo: "Estos tíos sí que nos entienden"
+
+3. ACLARAR EXPECTATIVAS (5 min):
+   "Queremos ser honestos: esto NO es IA que aprende sola..."
+   "Es detección inteligente basada en reglas que VOSOTROS definís..."
+   "Necesitamos trabajar en equipo, especialmente las primeras semanas..."
+   → Objetivo: Bajar expectativas de "magia", subir expectativas de colaboración
+
+4. PRESENTAR OPCIÓN B COMO NATURAL (10 min):
+   "Dado que esto es nuevo para todos..."
+   "Proponemos empezar por los casos más sencillos..."
+   "En 4 semanas ya ves resultados reales..."
+   "Si funciona, seguimos; si no, no perdemos mucho tiempo..."
+   → Objetivo: Que sea ELLOS quienes digan "sí, tiene sentido"
+
+5. PRECIOS ESTRATÉGICOS (5 min):
+   • Presentar Opción B como principal
+   • Mencionar A como "alternativa si queréis ir full"
+   • Mencionar C como "si presupuesto es crítico"
+   • Dejar claro: Fase 1 es obligatoria, resto opcional
+   → Objetivo: Anclar en 32.5k pero dar flexibilidad
+
+6. CERRAR CON SIGUIENTE PASO CLARO (2 min):
+   "Si os parece bien, necesitamos:"
+   "1. Ese documento de casuísticas que comentamos (David)"
+   "2. Acceso SQL de lectura para Fase 0"
+   "3. Punto de contacto para dudas técnicas (David?)"
+   "Fecha inicio propuesta: 1 diciembre 2025"
+
+
+FRASES CLAVE PARA LA REUNIÓN:
+------------------------------
+
+✅ USAR:
+- "Trabajamos en equipo"
+- "Validación continua"
+- "Riesgo compartido"
+- "Empezar por quick wins"
+- "Basado en VUESTRO expertise"
+
+❌ EVITAR:
+- "Inteligencia artificial"
+- "Machine learning"
+- "Aprenderá con el tiempo"
+- "Será automático 100%"
+- "Sin intervención humana"
+
+
+==================================================
+SECCIÓN 6: PRECIOS DETALLADOS & JUSTIFICACIÓN
+==================================================
+
+DESGLOSE OPCIÓN B (RECOMENDADA):
+---------------------------------
+
+FASE 0: Exploración & Validación - 1.500€
+------------------------------------------
+Horas: 10h
+Desglose:
+- Setup acceso SQL Server: 2h
+- Exploración esquema BD: 3h
+- Extracción y análisis datos de muestra: 2h
+- Validación casos con datos reales: 2h
+- Documentación hallazgos: 1h
+
+Tarifa: 150€/h
+Justificación: Fase crítica que reduce riesgo del proyecto completo
+
+
+FASE 1: Quick Wins POC - 10.000€
+---------------------------------
+Horas: 67h
+Desglose:
+
+Caso 4 - Lotes Zombie: 8h
+- Algoritmo SQL: 2h
+- Generador informe: 3h
+- Testing: 2h
+- Documentación: 1h
+
+Caso 1 - Mismo Producto Distinto Lote: 20h
+- Algoritmo similitud Levenshtein: 5h
+- Validación balance kg: 3h
+- Generador informe con confianza: 6h
+- Testing con datos reales: 4h
+- Ajuste thresholds: 2h
+
+Caso 5 - Descuadres Kg Ventas: 30h
+- Cálculo kg medio histórico: 6h
+- Detección outliers: 5h
+- Algoritmo desviación: 6h
+- Generador informe: 6h
+- Testing: 4h
+- Ajuste thresholds por tipo producto: 3h
+
+Infraestructura: 9h
+- Setup Cloud Run: 3h
+- Scheduler nocturno: 2h
+- Sistema de email (Gmail API): 3h
+- Logging y monitorización básica: 1h
+
+Tarifa: 149€/h (pequeño descuento por volumen)
+
+
+FASE 2: Sistema Completo - 13.000€
+-----------------------------------
+Horas: 87h
+Desglose:
+
+Caso 2 - Productos Distintos: 35h
+- Algoritmo similitud códigos: 6h
+- NLP similitud descripciones: 10h
+- Validación lote común: 4h
+- Generador informe: 8h
+- Testing: 5h
+- Ajuste thresholds: 2h
+
+Mejoras Informe: 15h
+- Priorización por severidad: 4h
+- Dashboard validación (web simple): 6h
+- Generador CSV accionable: 3h
+- Mejoras visuales HTML: 2h
+
+Calibración con cliente: 30h
+- Reuniones feedback (6 x 2h): 12h
+- Ajustes basados en feedback: 15h
+- Re-testing: 3h
+
+Infraestructura avanzada: 7h
+- Optimización queries SQL: 3h
+- Caché de datos: 2h
+- Mejoras logging: 2h
+
+Tarifa: 149€/h
+
+
+FASE 3: Producción + Caso 3 - 8.000€
+-------------------------------------
+Horas: 54h
+Desglose:
+
+Deploy Producción: 10h
+- Setup entorno producción: 3h
+- Migración configuración: 2h
+- Testing en producción: 3h
+- Documentación deploy: 2h
+
+Caso 3 - Sin Motivo Aparente: 35h ⚠️
+- Algoritmo análisis temporal: 12h
+- Detección regularizaciones: 8h
+- Cálculo balance esperado: 6h
+- Generador informe: 5h
+- Testing intensivo: 4h
+
+Monitorización: 6h
+- Alertas errores: 2h
+- Dashboard métricas: 3h
+- Runbook incidencias: 1h
+
+Soporte primer mes: 3h
+- Disponibilidad para dudas
+- Ajustes menores
+
+Tarifa: 148€/h (ligero descuento)
+
+
+TOTAL OPCIÓN B: 32.500€
+------------------------
+Horas totales: 218h
+Tarifa media: 149€/h
+
+COMPARATIVA:
+- Propuesta mayo 2025: 32.602,50€ (7 módulos genericos)
+- Propuesta actual: 32.500€ (sistema específico + calibración)
+→ Precio similar pero MUCHO más valor
+
+
+==================================================
+SECCIÓN 7: RIESGOS & MITIGACIONES
+==================================================
+
+RIESGO 1: Cliente espera "IA mágica" que aprende sola
+------------------------------------------------------
+Probabilidad: ALTA
+Impacto: ALTO (decepción → cancelación)
+
+Mitigación:
+✅ Aclarar desde reunión 1: es detección basada en reglas
+✅ Fase 1 rápida (4 semanas) muestra realidad pronto
+✅ Llamarlo "Sistema de Detección Inteligente" vs "IA"
+✅ Enfatizar: "basado en VUESTRO expertise"
+
+
+RIESGO 2: Caso 3 resulta imposible sin más info
+------------------------------------------------
+Probabilidad: MEDIA-ALTA
+Impacto: ALTO (si está en scope obligatorio)
+
+Mitigación:
+✅ Dejarlo OPCIONAL en Fase 3
+✅ Si lo intentan y falla, ya han pagado Fases 1-2
+✅ Advertencia clara en propuesta: "requiere colaboración intensiva"
+
+
+RIESGO 3: BD tiene estructura no documentada / sorpresas
+---------------------------------------------------------
+Probabilidad: MEDIA
+Impacto: MEDIO (retrasos)
+
+Mitigación:
+✅ Fase 0 obligatoria de exploración
+✅ Contingencia +20% horas incluida en pricing
+✅ Milestone Go/No-Go tras Fase 0
+
+
+RIESGO 4: SQL Server tiene límites de conexiones
+-------------------------------------------------
+Probabilidad: BAJA-MEDIA
+Impacto: MEDIO (afecta procesamiento paralelo)
+
+Mitigación:
+✅ Preguntar en reunión sobre límites
+✅ Arquitectura permite ajustar paralelismo
+✅ Plan B: procesamiento secuencial (más lento pero funciona)
+
+
+RIESGO 5: Cliente no tiene tiempo para calibración
+---------------------------------------------------
+Probabilidad: MEDIA
+Impacto: ALTO (producto final no útil)
+
+Mitigación:
+✅ Dejar claro en propuesta: requiere 30h de SU tiempo
+✅ Identificar sponsor comprometido (David parece ideal)
+✅ Reuniones semanales agendadas desde inicio
+✅ Si no colaboran → pausar proyecto
+
+
+RIESGO 6: Quieren precio más bajo (mencionaron ~4.500€)
+--------------------------------------------------------
+Probabilidad: MEDIA
+Impacto: MEDIO (negociación)
+
+Mitigación:
+✅ Mostrar valor: ahorros en mermas > inversión
+✅ Pricing escalonado (pueden parar tras Fase 1)
+✅ Tener Opción C preparada (18k) como fallback
+✅ No bajar de 18k → no es rentable
+
+
+==================================================
+SECCIÓN 8: SIGUIENTES PASOS POST-REUNIÓN
+==================================================
+
+SI DICEN SÍ:
+------------
+
+INMEDIATO (esa misma semana):
+1. Enviar propuesta formal PDF (Opción B detallada)
+2. Solicitar documento de casuísticas (David)
+3. Solicitar acceso SQL lectura (credenciales)
+4. Agendar kick-off Fase 0 (fecha concreta)
+
+SEMANA 1:
+5. Firma propuesta + factura 50% Fase 0 (750€)
+6. Inicio Fase 0: exploración BD
+7. Reunión de dudas técnicas con David
+
+SEMANA 2:
+8. Entrega informe Fase 0
+9. Decisión Go/No-Go
+10. Si Go: factura 50% Fase 1 (5.000€)
+11. Inicio desarrollo Fase 1
+
+
+SI DICEN "DÉJANOS PENSARLO":
+-----------------------------
+
+HACER:
+✅ Preguntar: ¿Qué os frena? ¿Precio? ¿Timing? ¿Dudas técnicas?
+✅ Ofrecer: "¿Queréis que hagamos una Fase 0 exploratoria sin compromiso?"
+✅ Dejar abierto: "Estamos disponibles cuando decidáis"
+
+NO HACER:
+❌ Presionar
+❌ Bajar precio inmediatamente
+❌ Sonar desesperados
+
+
+SI DICEN NO:
+------------
+
+PREGUNTAR:
+- ¿Qué os ha echado atrás?
+- ¿Es el precio, el timing, la confianza?
+- ¿Hay algo que podamos ajustar?
+
+APRENDER:
+- Documentar feedback para futuros proyectos
+- Mantener relación (puede que vuelvan)
+
+
+==================================================
+SECCIÓN 9: MATERIALS PARA LA REUNIÓN
+==================================================
+
+PREPARAR:
+
+1. PRESENTACIÓN (15 slides máximo):
+   • Slide 1: Agenda
+   • Slides 2-3: "Entendemos vuestro problema" (con SUS ejemplos)
+   • Slides 4-8: Los 5 casos explicados (1 slide c/u)
+   • Slide 9: "Cómo funciona el sistema" (arquitectura simple)
+   • Slide 10: "Qué NO es" (gestión expectativas)
+   • Slides 11-13: 3 opciones de pricing
+   • Slide 14: Timeline Opción B
+   • Slide 15: Próximos pasos
+
+2. DEMO (si es posible):
+   • Mockup de informe HTML
+   • Ejemplo de email que recibirían
+   • Ejemplo de CSV accionable
+
+3. DOCUMENTO PROPUESTA:
+   • PDF profesional con:
+     - Resumen ejecutivo
+     - Scope detallado
+     - Timeline
+     - Pricing
+     - Términos y condiciones
+   • Preparado para enviar post-reunión
+
+4. FAQ PREPARADAS:
+   • "¿Y si no funciona?" → Fase 1 es validación
+   • "¿Cuánto tiempo vuestro necesitamos?" → 30h calibración
+   • "¿Podemos cancelar?" → Sí, tras cada fase
+   • "¿Qué pasa con nuestros datos?" → Solo lectura, nunca sale de servidor
+
+
+==================================================
+SECCIÓN 10: REFLEXIONES FINALES
+==================================================
+
+LO QUE TENEMOS A FAVOR:
+-----------------------
+✅ Problema real y doloroso (pierden dinero cada día)
+✅ Sponsor interno comprometido (David + Miguel Ángel)
+✅ Datos disponibles (SQL Server accesible)
+✅ Casos bien documentados (PDF + reunión)
+✅ Relación previa (Pablo Sada intermediario de confianza)
+✅ Proyecto anterior "dormido" pero no muerto
+✅ Urgencia real (acumulación de descuadres)
+
+
+LO QUE PUEDE JUGAR EN CONTRA:
+------------------------------
+⚠️ Expectativas infladas de IA ("aprenderá sola")
+⚠️ Presupuesto limitado (empresa mediana)
+⚠️ Complejidad técnica alta (especialmente Caso 3)
+⚠️ Tiempo de calibración requerido (pueden no tenerlo)
+⚠️ Proyecto largo "dormido" (inercia)
+
+
+FACTOR DECISIVO:
+----------------
+David García Nadal (Director Operaciones)
+
+• Es ingeniero electrónico → entiende tech
+• Es quien más sufre el problema → motivado
+• Fue quien envió el PDF detallado → comprometido
+• Menciona "quiero automatización" → aliado natural
+
+ESTRATEGIA: Hacer que David sea nuestro champion interno
+Si convencemos a David, él convence al resto.
+
+
+PROBABILIDAD DE ÉXITO:
+----------------------
+Cerrar Fase 1: 70%
+Completar Fase 2: 85% (si Fase 1 va bien)
+Llegar a Fase 3: 60%
+
+PROBABILIDAD DE RENTABILIDAD:
+Si cierran solo Fase 0+1: 11.500€ / ~77h = 149€/h ✅ OK
+Si completan hasta Fase 2: 24.500€ / ~164h = 149€/h ✅ OK
+Si hacen proyecto completo: 32.500€ / ~218h = 149€/h ✅ OK
+
+→ PROYECTO RENTABLE EN CUALQUIER ESCENARIO
+
+
+MI CORAZONADA:
+--------------
+Este proyecto tiene ALTO potencial.
+
+Si Fase 1 funciona bien:
+1. Completarán Fase 2 seguro
+2. Querrán añadir features extra (no contempladas)
+3. Recomendarán a otras empresas del sector (tienen contactos)
+4. Proyecto recurrente de mantenimiento/mejoras
+
+Riesgo principal: Caso 3 puede ser un agujero negro de horas.
+Solución: Dejarlo opcional, cobrar aparte si insisten.
+
+
+==================================================
+CHECKLIST PRE-REUNIÓN
+==================================================
+
+[ ] Presentación preparada (15 slides)
+[ ] Mockup de informe HTML
+[ ] Propuesta PDF lista para enviar
+[ ] FAQ preparadas
+[ ] Pricing impreso (3 opciones)
+[ ] Timeline visual de Opción B
+[ ] Referencias/casos similares (si los tenemos)
+[ ] Contrato marco revisado (legal)
+
+ENSAYAR:
+[ ] Pitch de 2 minutos
+[ ] Respuesta a: "¿Por qué más caro que propuesta mayo?"
+[ ] Respuesta a: "¿Podéis bajar el precio?"
+[ ] Respuesta a: "¿Qué pasa si no funciona?"
+
+TENER A MANO:
+[ ] Calculadora (por si hay que ajustar números)
+[ ] Calendario (para agendar kick-off)
+[ ] Teléfono de Ignacio (por si necesitan hablar con tech lead)
+
+
+==================================================
+FIN DEL DOCUMENTO
+==================================================
+
+Última actualización: 19 noviembre 2025
+Próxima revisión: Post-reunión con cliente
+
+Responsable: Luis Alarcón de la Lastra
+Email: luis.alarcon@missioia.com
+Tel: [en firma]
+
+---
+
+NOTAS PARA MÍ MISMO:
+- Este es un buen proyecto. No bajemos precio por debajo de 18k.
+- David es el champion. Hablar su idioma (ingeniero).
+- Si funciona, hay más proyectos detrás (100 empresas con mismo ERP).
+- La clave es gestionar expectativas desde minuto 1.
+- Caso 3 = optional. No comprometerse a hacerlo en tiempo fijo.
+
+¡VAMOS A POR ELLO! 🚀

@@ -1,0 +1,146 @@
+BENIBALDO - PRESUPUESTO POR MÓDULO
+===================================
+
+MODELO DE COSTES BASE (por módulo)
+-----------------------------------
+Coste estimado: 31,05 h × 150 €/h = 4.657,50 €
+
+
+MÓDULOS DEL PROYECTO
+=====================
+
+1. DETECTOR DE DESCUADRES EN MISMO PRODUCTO DISTINTO LOTE
+----------------------------------------------------------
+Descripción:
+- Detecta cuando en el mismo producto hay 2 lotes "parecidos"
+- Identifica errores humanos donde un lote se va a negativo existiendo otro parecido en positivo
+- Tolerancia de variación de peso: ±0.05 kg
+- Detecta diferencias por falta de caracteres alfanuméricos (ej: "L-", "/21")
+
+Tecnología:
+- Cloud Run recibe datos del ERP
+- GPT-4o Vision analiza similitudes entre lotes
+- Compara códigos y detecta patrones de error humano
+
+Coste estimado: 4.657,50 €
+
+
+2. DETECTOR DE DESCUADRES EN DOS PRODUCTOS DISTINTOS
+-----------------------------------------------------
+Descripción:
+- Detecta confusiones entre productos diferentes
+- Los kg pueden no cuadrar exactamente (variación aceptable ±0.05 kg)
+- Identifica cuando productos similares se han registrado incorrectamente
+
+Tecnología:
+- Análisis de similitud entre referencias de productos
+- Comparación de pesos y lotes entre productos relacionados
+
+Coste estimado: 4.657,50 €
+
+
+3. DETECTOR DE DESCUADRES SIN MOTIVO APARENTE
+----------------------------------------------
+Descripción:
+- Detecta negativos "falsos" por errores de inventario físico
+- Valora que número de ventas sea menor que compras
+- Identifica regularizaciones (inventarios) con conteos incorrectos
+- Proporciona número de referencia del inventario problemático
+- Si no encuentra causa conocida, alerta de descuadre sin explicación
+
+Tecnología:
+- Análisis cruzado: Compras vs Ventas vs Inventarios
+- Detección de regularizaciones con fecha
+- Identificación de discrepancias en conteos físicos
+
+Coste estimado: 4.657,50 €
+
+
+4. DETECTOR DE DESCUADRES DE KILOS AL ACABARSE LOTES
+-----------------------------------------------------
+Descripción:
+- Detecta cuando quedan solo "algunos gramos" residuales
+- Identifica lotes con unidades = 0 pero kg en positivo
+- Permite regularizar lotes que se "van quedando"
+
+Tecnología:
+- Filtrado de lotes con unidades a cero y peso positivo
+- Generación de informes de lotes pendientes de regularización
+
+Coste estimado: 4.657,50 €
+
+
+5. DETECTOR DE DESCUADRES DE KG EN VENTAS
+------------------------------------------
+Descripción:
+- Calcula kgs medios de cada producto por lote
+- Detecta ventas con desviación >20% del peso medio esperado
+- Identifica posibles errores de pesaje o registro en ventas
+
+Tecnología:
+- Cálculo estadístico de peso medio por producto/lote
+- Análisis de desviaciones en cada transacción de venta
+- Alertas de ventas con pesos anómalos
+
+Coste estimado: 4.657,50 €
+
+
+6. DETECTOR DE CADUCIDAD DE PRODUCTOS DE PROVEEDORES
+-----------------------------------------------------
+Descripción:
+- ERP envía diariamente productos de proveedores al servidor
+- Cloud Run carga el JSON
+- ChatGPT marca lotes con caducidad inferior a X días
+- Devuelve JSON con lotes críticos
+- Envía informe por email al equipo de calidad
+
+Tecnología:
+- Análisis automático de fechas de caducidad
+- Alertas tempranas configurables
+- Informes diarios automatizados
+
+Coste estimado: 4.657,50 €
+
+
+7. PREFILTRADO DE PROPUESTAS DE COMPRA
+---------------------------------------
+Descripción:
+- ERP exporta cada madrugada CSV de propuestas
+- Cloud Run recibe y parsea el CSV
+- ChatGPT aplica reglas de: stock mínimo, pedido mínimo, estacionalidad
+- Genera informe y envía por mail
+
+Tecnología:
+- Procesamiento automático de propuestas de compra
+- Aplicación de reglas de negocio configurables
+- Optimización de pedidos según estacionalidad
+
+Coste estimado: 4.657,50 €
+
+
+RESUMEN DE COSTES
+=================
+Total módulos: 7
+Coste por módulo: 4.657,50 €
+COSTE TOTAL PROYECTO: 32.602,50 €
+
+
+ARQUITECTURA TÉCNICA COMÚN
+===========================
+- Infraestructura: Cloud Run (Google Cloud Platform)
+- Contenedores: Docker
+- IA: GPT-4o + GPT-4o Vision (OpenAI)
+- Integración: APIs RESTful con ERP DISTRI 2000
+- Base de datos: SQL Server (del cliente)
+- Notificaciones: Email automatizado
+- Frecuencia: Procesamiento diario nocturno
+
+
+NOTAS DEL CLIENTE
+=================
+- CPD propio (NO Cloud para datos sensibles)
+- IA Pública (OpenAI)
+- ERP: DISTRI 2000 (.Net, SQL Server)
+- CRM: ControlAnt (PHP, web)
+- Análisis actual: Power BI
+- Gestión documental: DocuWare

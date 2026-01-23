@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnología e IA para Rocabert Advocats | Missio IA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --blue-dark: #1e3a5f;
+            --blue-mid: #2d5a8a;
+            --blue-light: #4a90d9;
+            --gold: #c9a227;
+            --white: #ffffff;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-400: #9ca3af;
+            --gray-600: #4b5563;
+            --gray-800: #1f2937;
+            --green: #059669;
+            --orange: #d97706;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--gray-50);
+            color: var(--gray-800);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue-mid) 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+        }
+
+        .header h1 {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .header-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Main content */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* Executive Summary */
+        .exec-summary {
+            background: white;
+            margin: -30px 30px 50px;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .exec-summary h2 {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.5rem;
+            color: var(--blue-dark);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .exec-summary p {
+            color: var(--gray-600);
+            font-size: 1.05rem;
+        }
+
+        .exec-summary .highlight-box {
+            background: var(--gray-50);
+            border-left: 4px solid var(--blue-light);
+            padding: 20px 25px;
+            margin-top: 25px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .exec-summary .highlight-box p {
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 60px;
+        }
+
+        .section-header {
+            margin-bottom: 30px;
+        }
+
+        .section-number {
+            display: inline-block;
+            background: var(--blue-dark);
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 36px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-right: 15px;
+        }
+
+        h2 {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.8rem;
+            color: var(--blue-dark);
+            display: inline;
+            vertical-align: middle;
+        }
+
+        h3 {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.3rem;
+            color: var(--gray-800);
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: var(--gray-600);
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--blue-dark);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--gray-600);
+        }
+
+        /* Tool Cards */
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .tool-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border: 1px solid var(--gray-200);
+            transition: all 0.2s ease;
+        }
+
+        .tool-card:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+
+        .tool-card h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--gray-800);
+            margin-bottom: 8px;
+        }
+
+        .tool-card .tool-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            border-radius: 50px;
+            background: var(--gray-100);
+            color: var(--gray-600);
+            margin-bottom: 12px;
+        }
+
+        .tool-card .tool-tag.free {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .tool-card .tool-tag.moderate {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .tool-card .tool-tag.enterprise {
+            background: #e0e7ff;
+            color: #3730a3;
+        }
+
+        .tool-card p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        /* Area Cards */
+        .area-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .area-card {
+            background: white;
+            padding: 25px 30px;
+            border-radius: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .area-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--gray-100);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .area-content h4 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--gray-800);
+            margin-bottom: 6px;
+        }
+
+        .area-content p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .area-content .impact {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--green);
+        }
+
+        /* Tiers */
+        .tiers-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .tier {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border: 2px solid transparent;
+        }
+
+        .tier.recommended {
+            border-color: var(--blue-light);
+            position: relative;
+        }
+
+        .tier.recommended::before {
+            content: 'Recomendado';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--blue-light);
+            color: white;
+            padding: 4px 16px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .tier-header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--gray-200);
+            margin-bottom: 20px;
+        }
+
+        .tier-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gray-400);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .tier-price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--gray-800);
+        }
+
+        .tier-price span {
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: var(--gray-400);
+        }
+
+        .tier ul {
+            list-style: none;
+        }
+
+        .tier li {
+            padding: 10px 0;
+            font-size: 0.95rem;
+            color: var(--gray-600);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .tier li::before {
+            content: '✓';
+            color: var(--green);
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        /* Quote */
+        .quote-block {
+            background: var(--blue-dark);
+            color: white;
+            padding: 50px;
+            border-radius: 16px;
+            margin: 40px 0;
+            position: relative;
+        }
+
+        .quote-block::before {
+            content: '"';
+            font-family: Georgia, serif;
+            font-size: 8rem;
+            position: absolute;
+            top: -20px;
+            left: 30px;
+            opacity: 0.2;
+            line-height: 1;
+        }
+
+        .quote-block p {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.4rem;
+            color: white;
+            font-style: italic;
+            margin: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Comparison Table */
+        .comparison-table {
+            width: 100%;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin: 25px 0;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 16px 20px;
+            text-align: left;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .comparison-table th {
+            background: var(--gray-50);
+            font-weight: 600;
+            color: var(--gray-800);
+            font-size: 0.9rem;
+        }
+
+        .comparison-table td {
+            font-size: 0.95rem;
+            color: var(--gray-600);
+        }
+
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .time-saved {
+            color: var(--green);
+            font-weight: 600;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue-mid) 100%);
+            color: white;
+            padding: 60px 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .cta-section h2 {
+            font-family: 'Source Serif 4', Georgia, serif;
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .cta-section p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--blue-dark);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255,255,255,0.5);
+        }
+
+        .btn-secondary:hover {
+            border-color: white;
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--gray-400);
+            font-size: 0.9rem;
+        }
+
+        .footer-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            opacity: 0.6;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .stats-grid,
+            .tool-grid,
+            .tiers-container {
+                grid-template-columns: 1fr;
+            }
+
+            .exec-summary {
+                margin: -30px 15px 40px;
+                padding: 30px;
+            }
+
+            .container {
+                padding: 0 20px;
+            }
+        }
+
+        /* Print */
+        @media print {
+            .header {
+                background: var(--blue-dark) !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .cta-section {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-badge">Preparado para Rocabert Advocats</div>
+        <h1>Tecnología e IA para<br>Despachos de Abogados</h1>
+        <p class="header-subtitle">Qué están usando otros despachos y cómo puede beneficiaros</p>
+    </header>
+
+    <!-- Executive Summary -->
+    <div class="exec-summary container">
+        <h2>La oportunidad en 30 segundos</h2>
+        <p>
+            Los despachos pequeños en España están adoptando herramientas que les permiten competir con los grandes.
+            No se trata de reemplazar abogados, sino de <strong>multiplicar su capacidad</strong>: automatizar lo repetitivo
+            para dedicar más tiempo a lo que realmente aporta valor.
+        </p>
+        <div class="highlight-box">
+            <p>
+                <strong>La ventaja de Rocabert:</strong> Con 11 personas, podéis adoptar tecnología en semanas.
+                Los grandes despachos (Cuatrecasas, Garrigues) tardan años en implementar cambios por sus estructuras rígidas.
+                Es vuestra oportunidad de ser el David tecnológico.
+            </p>
+        </div>
+    </div>
+
+    <main class="container">
+
+        <!-- Section 1: El Panorama -->
+        <section>
+            <div class="section-header">
+                <span class="section-number">1</span>
+                <h2>El panorama actual</h2>
+            </div>
+
+            <p>
+                La adopción de tecnología en despachos españoles se ha acelerado dramáticamente.
+                Las ayudas del Kit Digital han impulsado a miles de bufetes a dar el salto.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">96.000+</div>
+                    <div class="stat-label">Despachos usan SuDespacho.net</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">90%</div>
+                    <div class="stat-label">Reducción tiempo en contratos con automatización</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50€</div>
+                    <div class="stat-label">Coste mensual de un copiloto IA legal</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Áreas de Impacto -->
+        <section>
+            <div class="section-header">
+                <span class="section-number">2</span>
+                <h2>Dónde está el impacto real</h2>
+            </div>
+
+            <p>
+                Basándonos en vuestras áreas de práctica (M&A, Procesal, Mercantil, Fiscal, Contable...),
+                estas son las oportunidades más relevantes:
+            </p>
+
+            <div class="area-grid">
+                <div class="area-card">
+                    <div class="area-icon">📄</div>
+                    <div class="area-content">
+                        <h4>Automatización de contratos</h4>
+                        <p>NDAs, compraventas, arrendamientos, pactos de socios... en 5 minutos en vez de 2 horas. Sin errores de formato ni datos olvidados.</p>
+                        <span class="impact">Impacto: 10-15 horas/semana ahorradas</span>
+                    </div>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">⚖️</div>
+                    <div class="area-content">
+                        <h4>Gestión de LexNET</h4>
+                        <p>Notificaciones judiciales extraídas automáticamente al expediente. Alertas de plazos. Cero riesgo de pérdida.</p>
+                        <span class="impact">Impacto: 7-10x más rápido</span>
+                    </div>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">🔍</div>
+                    <div class="area-content">
+                        <h4>Due Diligence con IA</h4>
+                        <p>En operaciones M&A, la IA revisa cientos de documentos detectando cláusulas, riesgos y anomalías que un humano tardaría semanas en encontrar.</p>
+                        <span class="impact">Impacto: 3 semanas → 3 días</span>
+                    </div>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">🧮</div>
+                    <div class="area-content">
+                        <h4>Contabilidad automatizada</h4>
+                        <p>Con 6 personas en contabilidad, es vuestra área con mayor potencial. Conciliación bancaria automática, cierre en 2 clics.</p>
+                        <span class="impact">Impacto: 1-2 días/mes por persona</span>
+                    </div>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">💬</div>
+                    <div class="area-content">
+                        <h4>Captación 24/7</h4>
+                        <p>Chatbot en la web que filtra consultas, agenda citas y responde preguntas frecuentes. Sin contratar recepcionista adicional.</p>
+                        <span class="impact">Impacto: +40% captación, -65% tiempo en consultas iniciales</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Herramientas Clave -->
+        <section>
+            <div class="section-header">
+                <span class="section-number">3</span>
+                <h2>Herramientas que están usando los despachos</h2>
+            </div>
+
+            <h3 style="margin-top: 30px;">Para el trabajo legal</h3>
+            <div class="tool-grid">
+                <div class="tool-card">
+                    <span class="tool-tag moderate">~50€/usuario/mes</span>
+                    <h4>MIAbogado (Ecix)</h4>
+                    <p>Copiloto IA que resuelve consultas legales, analiza documentos, detecta errores y redacta borradores. 97% precisión. Seguridad ISO27001.</p>
+                </div>
+                <div class="tool-card">
+                    <span class="tool-tag moderate">Personalizado</span>
+                    <h4>Bigle Legal</h4>
+                    <p>Automatización de contratos sin código. Genera documentos en 5 min, incluye firma electrónica. Usado por grandes corporaciones y pymes.</p>
+                </div>
+                <div class="tool-card">
+                    <span class="tool-tag enterprise">Enterprise</span>
+                    <h4>Vincent AI (vLex)</h4>
+                    <p>IA jurídica avanzada. Analiza demandas, transcribe vistas, encuentra jurisprudencia. Sin alucinaciones: siempre cita fuentes verificables.</p>
+                </div>
+                <div class="tool-card">
+                    <span class="tool-tag free">Sin coste de licencia</span>
+                    <h4>Little John</h4>
+                    <p>Gestión automatizada de LexNET. Extrae notificaciones en segundos, organiza por expediente, alerta de plazos.</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 40px;">Para gestión y productividad</h3>
+            <div class="tool-grid">
+                <div class="tool-card">
+                    <span class="tool-tag free">Gratis</span>
+                    <h4>HubSpot CRM</h4>
+                    <p>Gestión de clientes y leads sin coste. Historial de interacciones, tareas de seguimiento, pipeline de oportunidades.</p>
+                </div>
+                <div class="tool-card">
+                    <span class="tool-tag free">Gratis</span>
+                    <h4>AsesorIA (TaxDown)</h4>
+                    <p>Chat IA experto fiscal. Consultas rápidas sobre normativa tributaria. Podéis usarlo mañana mismo.</p>
+                </div>
+                <div class="tool-card">
+                    <span class="tool-tag moderate">Desde 35€/mes</span>
+                    <h4>SuDespacho.net</h4>
+                    <p>ERP jurídico español 100% cloud. Expedientes, facturación, LexNET integrado, CRM, apps móviles. +96.000 despachos lo usan.</p>
+                </div>
+                <div class="tool-card">
+                    <span class="tool-tag moderate">Desde 30€/mes</span>
+                    <h4>Chatbot web (Landbot)</h4>
+                    <p>Atención al visitante 24/7. Filtra consultas, agenda citas, responde FAQs. Español, sin código.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote -->
+        <div class="quote-block">
+            <p>
+                Con las herramientas correctas, 5 abogados pueden producir como 15,
+                y 6 administrativos pueden rendir como 12. El coste de no hacer esto:
+                seguir compitiendo en desventaja.
+            </p>
+        </div>
+
+        <!-- Section 4: Plan de Implementación -->
+        <section>
+            <div class="section-header">
+                <span class="section-number">4</span>
+                <h2>Recomendación: empezar por fases</h2>
+            </div>
+
+            <p>
+                No hace falta implementar todo a la vez. Un enfoque gradual permite
+                ver resultados rápido sin abrumar al equipo.
+            </p>
+
+            <div class="tiers-container">
+                <div class="tier">
+                    <div class="tier-header">
+                        <div class="tier-name">Fase 1</div>
+                        <div class="tier-price">0€ <span>/ mes</span></div>
+                    </div>
+                    <ul>
+                        <li>HubSpot CRM para gestión de clientes</li>
+                        <li>AsesorIA TaxDown para consultas fiscales</li>
+                        <li>Little John para LexNET</li>
+                        <li>ChatGPT para tareas puntuales</li>
+                    </ul>
+                </div>
+                <div class="tier recommended">
+                    <div class="tier-header">
+                        <div class="tier-name">Fase 2</div>
+                        <div class="tier-price">200-500€ <span>/ mes</span></div>
+                    </div>
+                    <ul>
+                        <li>MIAbogado como copiloto legal (~50€/usuario)</li>
+                        <li>Chatbot web para captación 24/7</li>
+                        <li>Bigle Legal para automatizar contratos</li>
+                        <li>Automatización contable</li>
+                    </ul>
+                </div>
+                <div class="tier">
+                    <div class="tier-header">
+                        <div class="tier-name">Fase 3</div>
+                        <div class="tier-price">Enterprise</div>
+                    </div>
+                    <ul>
+                        <li>Vincent AI para IA jurídica avanzada</li>
+                        <li>Luminance para due diligence M&A</li>
+                        <li>ERP jurídico completo integrado</li>
+                        <li>Formación especializada al equipo</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Impacto Esperado -->
+        <section>
+            <div class="section-header">
+                <span class="section-number">5</span>
+                <h2>Impacto esperado para Rocabert</h2>
+            </div>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Tarea</th>
+                        <th>Tiempo actual</th>
+                        <th>Con tecnología</th>
+                        <th>Ahorro</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Redactar contrato de arrendamiento</td>
+                        <td>2 horas</td>
+                        <td>5-10 minutos</td>
+                        <td class="time-saved">95%</td>
+                    </tr>
+                    <tr>
+                        <td>Revisar notificaciones LexNET</td>
+                        <td>30-45 min/día</td>
+                        <td>5 minutos</td>
+                        <td class="time-saved">85%</td>
+                    </tr>
+                    <tr>
+                        <td>Due diligence M&A (100 docs)</td>
+                        <td>2-3 semanas</td>
+                        <td>2-3 días</td>
+                        <td class="time-saved">80%</td>
+                    </tr>
+                    <tr>
+                        <td>Buscar jurisprudencia relevante</td>
+                        <td>1-2 horas</td>
+                        <td>10-15 minutos</td>
+                        <td class="time-saved">85%</td>
+                    </tr>
+                    <tr>
+                        <td>Conciliación bancaria mensual</td>
+                        <td>1-2 días/persona</td>
+                        <td>2-3 horas</td>
+                        <td class="time-saved">75%</td>
+                    </tr>
+                    <tr>
+                        <td>Filtrar consultas web iniciales</td>
+                        <td>Variable (personal)</td>
+                        <td>Automático 24/7</td>
+                        <td class="time-saved">100%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- CTA -->
+        <div class="cta-section">
+            <h2>El siguiente paso</h2>
+            <p>
+                La tecnología está lista. La inversión es accesible.
+                Solo falta decidir cuándo empezar.
+            </p>
+            <div class="cta-buttons">
+                <a href="https://chat.openai.com" target="_blank" class="btn btn-primary">Probar ChatGPT gratis</a>
+                <a href="mailto:luis@missioia.com" class="btn btn-secondary">Hablemos de cómo empezar</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            Preparado por <strong>Missio IA</strong> para Rocabert Advocats<br>
+            Diciembre 2024
+        </p>
+    </footer>
+
+</body>
+</html>

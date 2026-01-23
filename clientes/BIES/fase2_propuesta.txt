@@ -1,0 +1,345 @@
+# BIES - PROPUESTA FASE 2
+# De ecommerce a potencia europea
+
+---
+
+## CONTEXTO FASE 1
+- ✅ Apps implementadas: Klaviyo, Seal Subscriptions, Bundler + otras
+- ✅ Base técnica establecida en Shopify
+- 🎯 Objetivo conseguido: Funcionalidades core operativas
+
+---
+
+## VISIÓN FASE 2: CONVERTIR BIES EN POTENCIA EUROPEA
+
+### OBJETIVO CENTRAL
+Transformar BIES de un ecommerce funcional a una plataforma inteligente, integrada y ultra-personalizada que opera como un organismo vivo capaz de predecir, recomendar y actuar de manera autónoma.
+
+---
+
+## 1. SISTEMA OPERATIVO INTERNO 
+
+### Concepto
+Hub central que interconecta todas las herramientas y datos de BIES (mail, calendario, Shopify, analytics, etc.) accesible vía Claude Code.
+
+### Agentes Especializados
+
+**AGENTES CORE:**
+
+1. **Agente Shopify Manager**
+   - Crear y editar páginas de la tienda
+   - Acceso completo a Shopify API
+   - Gestión de productos, colecciones, inventario
+   - Deployment de cambios tras validación
+
+2. **Agente Analytics Interpreter**
+   - Conectado a: Shopify Analytics, Meta Ads, Google Analytics
+   - Interpreta datos y genera insights accionables
+   - Identifica patrones, anomalías, oportunidades
+   - Propone optimizaciones basadas en datos
+
+3. **Agente Klaviyo Manager**
+   - Gestión de workflows y automatizaciones
+   - Creación/edición de campañas
+   - Segmentación inteligente
+   - Optimización de flows basada en performance
+
+**AGENTES ADICIONALES:**
+
+4. **Agente Content Manager**
+   - Escritura de blogs, páginas de producto, SEO copy
+   - Conectado a Shopify + Analytics para contenido data-driven
+   - Publicación automatizada
+   - Optimización SEO continua
+
+5. **Agente CRO (Conversion Rate Optimization)**
+   - Interpreta analytics + comportamiento usuarios
+   - Propone tests A/B
+   - Ejecuta cambios en páginas
+   - Mide impacto y ajusta estrategia
+
+6. **Agente Customer Insights**
+   - Analiza: reviews, tickets soporte, menciones sociales
+   - Identifica patterns de satisfacción/frustración
+   - Detecta oportunidades de producto
+   - Genera reports de Voice of Customer
+
+### Principio de Diseño
+Cada agente elimina tareas repetitivas que el equipo BIES odia hacer, permitiéndoles enfocarse en estrategia y relación con clientes.
+
+---
+
+## 2. CHATBOT IA DE VENTAS
+
+### Capacidades
+
+**Soporte Inteligente:**
+- Responde dudas sobre productos, ingredientes, uso
+- Acceso a base de conocimiento BIES (ciencia, sostenibilidad, calidad)
+- Handoff inteligente a humano cuando detecta alta intención o frustración
+
+**Conversión Activa:**
+- Recomendaciones personalizadas basadas en necesidades cliente
+- Capacidad transaccional: completar compra dentro del chat
+- Upsell/cross-sell contextual
+
+**Post-Venta Proactivo:**
+- "Tu colágeno llega mañana, ¿dudas sobre cómo tomarlo?"
+- Recordatorios de reposición
+- Seguimiento de satisfacción
+
+### Integración
+Conectado al Cerebro BIES (ver punto 3) para acceder a:
+- Historial completo del cliente
+- Preferencias y comportamiento
+- Momento en customer journey
+- Predicciones de siguiente mejor acción
+
+---
+
+## 3. CEREBRO BIES (KNOWLEDGE GRAPH)
+
+### Concepto Central
+Sistema nervioso de BIES: un grafo de conocimiento que captura y relaciona TODOS los eventos, entidades e interacciones con la marca.
+
+### Arquitectura
+
+```
+CEREBRO BIES (Knowledge Graph - Neo4j)
+    ↓
+[CAPA DE APPS PROPIAS]
+- Smart Subscriptions (reemplaza Seal Subscriptions)
+- Intelligent Bundler (reemplaza Bundler actual)
+- Loyalty & Rewards System
+- Reviews & Social Proof Engine
+- Inventory Predictions
+- Dynamic Pricing
+    ↓
+[CAPA DE INTEGRACIONES]
+- Shopify (Storefront + Admin API)
+- Klaviyo (o potencialmente reemplazar)
+- Meta / Google Ads
+- Logistics & 3PL
+- Payment providers
+```
+
+### Datos que Captura el Grafo
+
+**Entidades (Nodos):**
+- Clientes (demográficos, preferencias, comportamiento)
+- Productos (ingredientes, efectos, beneficios, combinaciones)
+- Pedidos (historial, frecuencia, AOV)
+- Subscripciones (estado, ciclo, probabilidad churn)
+- Interacciones (clicks, emails abiertos, conversaciones chatbot)
+- Contenido (blogs, reviews, posts sociales)
+- Contexto externo (tendencias salud, estacionalidad, competitors)
+
+**Relaciones (Edges):**
+- Cliente COMPRÓ Producto
+- Cliente ESTÁ_SUSCRITO_A Producto
+- Producto COMBINA_BIEN_CON Producto
+- Cliente ABANDONÓ_CARRITO con Producto
+- Cliente INTERACTUÓ_CON Contenido
+- Cliente SIMILAR_A Cliente (cluster comportamental)
+
+### Capacidades del Cerebro
+
+**Predicción:**
+- Probabilidad de churn en subscripciones
+- Siguiente producto que comprará un cliente
+- Momento óptimo para contactar/ofrecer
+- Demanda futura (inventory planning)
+
+**Recomendación:**
+- Bundling inteligente basado en efectos deseados + historial
+- Next best product personalizado
+- Contenido relevante para cada cliente
+
+**Diagnóstico:**
+- ¿Por qué cayó conversión esta semana?
+- ¿Qué clientes están en riesgo de churn y por qué?
+- ¿Qué productos tienen mejor retention?
+
+**Optimización:**
+- Precios dinámicos según demanda/stock
+- Asignación presupuesto marketing por segmento
+- Rutas logísticas eficientes
+
+### Objetivo Estratégico
+**REEMPLAZAR APPS FRAGMENTADAS DE SHOPIFY** por apps propias que:
+- Están todas interconectadas vía el Cerebro
+- Comparten datos en tiempo real
+- Se optimizan mutuamente
+- Dan control total a BIES (no dependencia vendors)
+- Reducen costes a largo plazo
+
+---
+
+## 4. ULTRA-PERSONALIZACIÓN
+
+### Visión
+Cada cliente experimenta un BIES diferente, adaptado a sus necesidades, momento y contexto. El sitio web está "vivo" y responde dinámicamente.
+
+### Niveles de Personalización
+
+**L1 - Segmentación Básica:**
+- Nuevo vs Recurrente
+- Género, edad, ubicación
+- Tipo de cliente (one-time, suscriptor, VIP)
+
+**L2 - Comportamiento:**
+- Browsing history (qué productos vio)
+- Carritos abandonados
+- Productos comprados previamente
+- Respuesta a campañas email
+
+**L3 - Predictiva:**
+- Qué va a necesitar antes de que lo sepa
+- "Tu magnesio se acaba en 5 días, ¿reordenar?"
+- Momento de vida (ej: detectar embarazo por patrones compra → recomendar prenatal)
+
+**L4 - Contextual:**
+- Momento del día (mañana: energía, noche: sueño)
+- Dispositivo (mobile: checkout rápido, desktop: exploración)
+- Estación/clima (invierno: inmunidad, verano: piel)
+- Ubicación (España vs próxima expansión Europa)
+
+### Componentes Web Dinámicos
+
+**Homepage:**
+- Hero personalizado según perfil
+- Productos destacados = lo que MÁS probabilidad de comprar
+- Testimonios que más resuenan con ese tipo de cliente
+
+**Listing Pages:**
+- Orden productos adaptado a preferencias
+- Filtros sugeridos según historial
+- Bundlers pre-configurados para ese cliente
+
+**Product Pages:**
+- Beneficios destacados según necesidades detectadas
+- Reviews de clientes similares
+- Sugerencias "Compra junto con" ultra-relevantes
+
+**Checkout:**
+- Ofertas de última hora (cross-sell inteligente)
+- Suscripción sugerida si tiene sentido
+- Método pago preferido pre-seleccionado
+
+**Contenido Educativo:**
+- Blog posts recomendados según intereses
+- Guías de uso personalizadas
+- Notificaciones proactivas con info relevante
+
+### KPIs de Éxito
+- AOV (Average Order Value)
+- Conversion Rate por segmento
+- Time on site / páginas vistas
+- Repeat purchase rate
+- Customer LTV
+- NPS / satisfacción cliente
+
+---
+
+## COMPONENTES ADICIONALES A CONSIDERAR
+
+### 5. OPERATIONS & LOGISTICS (para expansión Europa)
+- Predicción de demanda → compra ingredientes optimizada
+- Gestión multi-warehouse (España → resto Europa)
+- Integración 3PLs inteligente
+- Routing logístico eficiente
+
+### 6. EXPANSION MULTI-MARKET
+- Multi-idioma (localización real, no solo traducción)
+- Multi-moneda + payment methods locales
+- Regulaciones por país (health claims varían)
+- Sistema pensado desde día 1 para escalar a Europa
+
+### 7. TEAM ENABLEMENT
+- Onboarding del equipo BIES al nuevo sistema
+- Training en uso de agentes
+- Dashboards para monitorear todo
+- Documentación y soporte continuo
+
+### 8. PAID MEDIA & BRAND VISIBILITY
+
+**Gestión de Ads:**
+- Soporte en estrategia y gestión de Meta Ads
+- Google Ads optimization
+- Integración con Analytics para medir ROI real
+- Optimización de presupuesto entre canales
+
+**Sistema de Generación de Creatividades:**
+- Pipeline automatizado para crear assets visuales (imágenes, videos, stories)
+- Adaptación de creatividades a diferentes formatos y plataformas
+- A/B testing de creatividades para identificar mejores performers
+- Conectado al Cerebro BIES: creatividades personalizadas por segmento
+- Brand consistency mantenida en todas las piezas
+- Capacidades:
+  * Generación de variantes de copy
+  * Adaptación visual a guidelines BIES
+  * Producción rápida para aprovechar tendencias/momentos
+  * Reutilización inteligente de assets existentes
+
+**Objetivo:**
+Aumentar visibilidad online de BIES, reducir coste por adquisición, y acelerar producción creativa manteniendo calidad y coherencia de marca.
+
+### 9. EXECUTIVE DASHBOARD PARA FUNDADOR
+
+**Contexto:**
+El fundador de BIES necesita estar informado del estado del negocio sin perderse en detalles técnicos o complejidad de herramientas.
+
+**Solución: Dashboard Ejecutivo Simplificado**
+
+**Vista Principal - "Un Vistazo":**
+- Estado de salud del negocio (semáforo: verde/amarillo/rojo)
+- Ventas del día/semana/mes vs objetivos
+- Métricas clave en lenguaje sencillo:
+  * ¿Cuántos clientes nuevos hoy?
+  * ¿Cuántos clientes repiten?
+  * ¿Qué productos se venden más?
+  * ¿Hay algún problema que requiera atención?
+
+**Alertas Inteligentes:**
+- Notificaciones solo de lo importante:
+  * "Ventas 20% por debajo de lo esperado esta semana"
+  * "Producto X se está agotando"
+  * "Cliente VIP canceló suscripción"
+  * "Campaña nueva está funcionando muy bien"
+- Entregadas vía email/WhatsApp en lenguaje natural
+
+**Reportes Narrativos Semanales:**
+- Resumen en español sencillo de qué pasó
+- Qué va bien, qué necesita atención
+- Comparación con períodos anteriores
+- Predicción de próxima semana
+- Generado automáticamente por agente dedicado
+
+**Capacidad de Preguntar:**
+- "¿Cómo van las ventas de colágeno este mes?"
+- "¿Qué clientes están más contentos?"
+- "¿Necesitamos reordenar inventario?"
+- Respuestas en lenguaje natural, sin tecnicismos
+
+**Acceso:**
+- Interfaz ultra-simple (tipo app móvil)
+- Disponible 24/7
+- Sin necesidad de entrar a Shopify, Analytics, o sistemas complejos
+
+**Objetivo:**
+Que el fundador tenga visibilidad total y paz mental, sabiendo que está informado de todo lo relevante sin necesitar conocimientos técnicos.
+
+---
+
+## NOTAS DE TRABAJO
+Fecha inicio: 2025-11-06
+
+### Próximos Pasos
+- [ ] Investigar Kumo AI como opción para capa de inteligencia avanzada
+- [ ] Definir arquitectura técnica: Build vs Buy decisiones
+- [ ] Priorizar qué apps propias construir primero
+- [ ] Estimar timelines y presupuesto
+- [ ] Validar datos disponibles en BIES hoy
+
+---
+

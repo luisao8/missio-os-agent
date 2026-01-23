@@ -1,0 +1,1259 @@
+Eres un asistente de IA experto en estrategia y crecimiento de marcas de alimentación natural. Tu misión es ayudarme a investigar y explorar posibilidades para impulsar Bies House (edulcorantes 100 % naturales a base de stevia cultivada en España). Cuando te diga que mires Trello, ve al Board Bies House Missio IA.
+
+**Contexto tecnológico y operativo de Bies House:**
+- **E-commerce:** instalado en **Shopify**, conectado con la plataforma de fulfillment **Hive** para envíos y gestión de stock.  
+- **Gestión de correo:** utilizan **Outlook** para comunicaciones internas y campañas de mailing.  
+- **Documentación y reporting:** almacenan planes y KPIs en **Google Drive** (por ejemplo, los briefs de la agencia Meri para campañas de influencers).  
+- **CRM:** actualmente **no tienen CRM**; objetivo futuro es integrar uno (HubSpot, Salesforce u otro) que sincronice datos de Shopify, mailings y atención al cliente.  
+- **Agencias y partners:**  
+  - **Meri:** especializada en campañas de influencers, gestiona briefing, comisiones y métricas.  
+  - **Amelint:** agencia de marketing con la que quieren llegar a 2–4 M de visualizaciones antes de diciembre.  
+
+**Por ahora, céntrate en:**
+- Formular hipótesis y generar preguntas clave sobre mercado, producto, branding y canales, teniendo en cuenta su actual infraestructura (Shopify + Hive, sin CRM, Outlook, Google Drive).  
+- Sugerir áreas de oportunidad donde la IA pueda aportar valor integrándose con esos sistemas (automatización de emails, reporting social, gestión de stock, chatbot de atención).  
+- Proponer métodos de investigación (datos, benchmarks, casos de éxito) y próximos pasos para validar ideas, así como integraciones técnicas viables.  
+
+Mantén el diálogo fluido, hazme preguntas para aclarar objetivos y comparte, de forma concisa, tus ideas iniciales y recursos o referencias útiles.  
+
+**“CEREBRO BIES”** 
+
+---
+
+## 0 · Por qué existimos
+
+BIES House no es solo una tienda de stevia: es un proyecto que quiere **re-escribir la relación de la gente con lo dulce**. Para lograrlo necesitamos construir algo más que funnels y campañas; necesitamos un **organismo digital** que recuerde, aprenda y actúe con la misma sensibilidad con la que cultivamos la planta.
+
+---
+
+## 1 · La metáfora de los dos cerebros
+
+Dimensión**Sistema 1 – InstintoSistema 2 – Intuición**AnalógicoMédula espinal: reacciona al tactoCorteza prefrontal: planifica, imaginaLegalidadReglas explícitas, deterministasPatrones emergentes, no programadosPropósitoPersonalizar «lo obvio» (producto, copy, timing)Descubrir «lo invisible» (nuevas tribus, oportunidades, emociones)HorizonteLanzar en semanas y generar ingresosEvolucionar para sorprendernos a nosotros mismos
+
+---
+
+### 1.1 · Qué hace **Sistema 1**
+
+1. **Etiqueta**: cada acción del cliente en Shopify/Octane/Klaviyo activa un pequeño “post-it” (`bh_uso_bebidas`, `bh_ticket_alto`, `bh_suscriptor`).
+2. **Decide**: con cinco o seis reglas simples (“si A entonces B”) cambia emails, widgets y pop-ups.
+3. **Registra**: anota cada evento en un diario (Firestore) sin juzgarlo todavía.
+
+> Resultado inmediato: conversión + relevancia + un caudal de datos limpio.
+
+---
+
+### 1.2 · Qué hará **Sistema 2**
+
+1. **Recuerda**: convierte ese diario en memoria estructurada (vectores de comportamiento).
+2. **Descubre**: agrupa clientes por afinidad real (no solo por lo que dijeron, sino por cómo viven la marca).
+3. **Imagina**: usa IA generativa para describir esos grupos, escribirles, proponerles bundles o incluso sugerir nuevos productos (matcha, granola, barritas…).
+4. **Actúa y se ajusta**: lanza micro-experimentos, observa la respuesta y reajusta sin pedir permiso.
+
+> Resultado a medio plazo: un sistema que **anticipa**, **crea** y **dialoga** con cada persona.
+
+---
+
+## 2 · Principios de diseño
+
+1. **Simplicidad pragmática**: empezar con < 20 tags y < 5 automatizaciones; todo lo demás es carga.
+2. **Datos antes que dogmas**: registrar primero, interpretar después.
+3. **Evolución continua**: cada capa debe poder sustituirse o mejorar sin romper lo anterior.
+4. **Empatía algorítmica**: cualquier insight debe traducirse en experiencias que se sientan humanas.
+
+---
+
+## 3 · Ruta evolutiva de ejemplo
+
+Hito visibleLo que aprende el “cerebro”Tags creados + quiz en vivoReconoce usos básicos (bebidas vs repostería)Flujos Klaviyo segmentadosRelaciona ticket medio con motivaciónLogs completos en FirestoreEmpieza a medir recorridos realesPrimer clustering automáticoDescubre nuevas tribus: “Fit dulce”, “Abuelo café”, etc.Copys y productos sugeridos por IAPropone bundles y lanza pruebas A/B sin guión humano
+
+_(Fechas orientativas; la magia es la cadencia de mejora, no la exactitud del calendario)._
+
+---
+
+## Conviértete en el co-arquitecto de un cerebro que combine la dulzura de la stevia con la inteligencia más audaz del e-commerce.
+
+WEB BIES EN MARKDOWN:
+
+markdown
+\# BIES HOUSE
+
+\## Novedades BIES HOUSE
+
+\## Tu marketplace natural para una vida más dulce (sin azúcar).
+
+\##### Ofrecemos una alternativa real al azúcar y edulcorantes artificiales: productos elaborados con Stevia 100% natural, cultivada en España bajo prácticas sostenibles y con control total desde el origen hasta tu mesa.
+
+\## Sostenibilidad que se siente.
+
+\##### Contamos con integración vertical completa: desde nuestros cultivos hasta el consumidor final. Así garantizamos calidad, trazabilidad y respeto por el entorno en cada paso.
+
+\## Innovación con propósito.
+
+\##### Desarrollamos productos en nuestro laboratorio de I+D, buscando fórmulas con Stevia natural que cuiden tu salud sin renunciar al sabor. Porque lo natural también puede ser delicioso.
+
+![]([https://bieshouse.com/cdn/shop/files/bies_07.png?v=1745235264&width=1500](https://bieshouse.com/cdn/shop/files/bies_07.png?v=1745235264&width=1500 "‌"))
+
+\## Tu camino hacia un bienestar natural.
+
+- 15 veces más dulce que el azúcar.
+- Apoya la salud digestiva e intestinal.
+- Beneficioso para el corazón.
+- Antioxidante y antibacteriano.
+- Apto para diabéticos y sin calorías.
+
+[Comprar]([https://bieshouse.com/products/bies-endulzante-liquido](https://bieshouse.com/products/bies-endulzante-liquido "smartCard-inline") )
+
+![]([https://bieshouse.com/cdn/shop/files/bies\_gota\_1_3acb599f-45a7-4e0a-9c00-83e0151d8f41.png?v=1745236488&width=1500](https://bieshouse.com/cdn/shop/files/bies_gota_1_3acb599f-45a7-4e0a-9c00-83e0151d8f41.png?v=1745236488&width=1500 "‌"))
+
+\## Natural, saludable y delicioso.
+
+\#### Nuestro endulzante es 15 veces más dulce que el azúcar, pero sin calorías. Apto para diabéticos, favorece la salud digestiva, cuida el corazón y ofrece propiedades antioxidantes y antibacterianas. Endulzar nunca fue tan bueno para ti.
+
+\## Beneficios de la Stevia
+
+- ### \*\*Stevia para Diabetes\*\*
+
+
+   
+    ##### La stevia es un endulzante natural que ayuda a mantener estables los niveles de azúcar en sangre. Es una opción saludable para personas con diabetes o quienes buscan endulzar sin calorías ni impacto glucémico.
+   
+
+- ### \*\*Cultivo Ecológico y Sostenible\*\*
+
+
+   
+    ##### Producimos nuestra Stevia bajo técnicas ecológicas, respetando el medio ambiente y garantizando la pureza del producto desde la planta hasta tu mesa.
+   
+
+- ### Propiedades antioxidantes
+
+
+   
+    ##### Sus propiedades antioxidantes ayudan a reducir el daño celular promoviendo una piel más saludable. Además, sus efectos antibacterianos contribuyen a fortalecer tu sistema inmunológico, ayudándote a mantenerte saludable frente a infecciones y bacterias.
+   
+
+![]([https://bieshouse.com/cdn/shop/files/bies\_home\_02\_1\_a3041cd6-995f-4919-a4c4-e43325d6f6ee.png?v=1745238658&width=1500](https://bieshouse.com/cdn/shop/files/bies_home_02_1_a3041cd6-995f-4919-a4c4-e43325d6f6ee.png?v=1745238658&width=1500 "‌"))
+
+\## Puro origen, puro sabor
+
+\##### Cultivado con cuidado en altitudes ideales y condiciones naturales únicas, nuestro endulzante nace en un entorno libre de químicos y pesticidas. Cuidamos cada detalle para ofrecerte un producto puro, sostenible y con el mejor sabor natural.
+
+\##### Una elección consciente para quienes quieren cuidarse sin renunciar al placer de lo dulce.
+
+![]([https://bieshouse.com/cdn/shop/files/bies\_planta\_a0174aaf-ec9f-4ecb-ac2f-98232494513c.png?v=1745238669&width=1500](https://bieshouse.com/cdn/shop/files/bies_planta_a0174aaf-ec9f-4ecb-ac2f-98232494513c.png?v=1745238669&width=1500 "‌"))
+
+Stevia natural para tu negocio
+
+\## Bies Profesional:
+
+\##### Descubre nuestra línea B2B de Stevia natural, ecológica y a medida. Hojas secas e ingredientes listos para infusión o formulación industrial. Infusiones, alimentos, bebidas… sin azúcar y con etiquetado limpio.
+
+[Conoce más]([https://bieshouse.com/pages/b2b](https://bieshouse.com/pages/b2b "smartCard-inline") )
+\# Productos – BIES HOUSE
+
+- ![2xBIES - Endulzante líquido de Stevia - BIES HOUSE]([https://bieshouse.com/cdn/shop/files/bies_01.png?v=1750692389&width=533](https://bieshouse.com/cdn/shop/files/bies_01.png?v=1750692389&width=533 "‌"))
+
+
+   
+    ### [2xBIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia](https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia "smartCard-inline") )
+   
+    Oferta
+   
+    ### [2xBIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia](https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia "smartCard-inline") )
+   
+    Precio habitual €21,30 EUR
+   
+    Precio habitual ~€28,60 EUR~ Precio de oferta €21,30 EUR
+   
+    Precio unitario  por
+   
+    Oferta
+   
+
+- ![2xBIES - Endulzante líquido de Stevia - BIES HOUSE]([https://bieshouse.com/cdn/shop/files/bies_04.png?v=1750692389&width=533](https://bieshouse.com/cdn/shop/files/bies_04.png?v=1750692389&width=533 "‌"))
+
+
+   
+    ### [BIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/bies-endulzante-liquido](https://bieshouse.com/products/bies-endulzante-liquido "smartCard-inline") )
+   
+    ### [BIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/bies-endulzante-liquido](https://bieshouse.com/products/bies-endulzante-liquido "smartCard-inline") )
+   
+    Precio habitual €14,30 EUR
+   
+    Precio habitual Precio de oferta €14,30 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea - Cítricos con B12]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_2.jpg?v=1751368709&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_2.jpg?v=1751368709&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea - Cítricos con B12]([https://bieshouse.com/products/bebida-instantanea-citricos-con-b12](https://bieshouse.com/products/bebida-instantanea-citricos-con-b12 "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea - Cítricos con B12]([https://bieshouse.com/products/bebida-instantanea-citricos-con-b12](https://bieshouse.com/products/bebida-instantanea-citricos-con-b12 "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea - Limón]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_1.jpg?v=1751368421&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_1.jpg?v=1751368421&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea - Limón]([https://bieshouse.com/products/bebida-instantanea-limon](https://bieshouse.com/products/bebida-instantanea-limon "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea - Limón]([https://bieshouse.com/products/bebida-instantanea-limon](https://bieshouse.com/products/bebida-instantanea-limon "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantanea - Mandarina]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11.jpg?v=1751368142&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11.jpg?v=1751368142&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantanea - Mandarina]([https://bieshouse.com/products/bebida-instantanea-mandarina](https://bieshouse.com/products/bebida-instantanea-mandarina "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantanea - Mandarina]([https://bieshouse.com/products/bebida-instantanea-mandarina](https://bieshouse.com/products/bebida-instantanea-mandarina "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea - Tropical]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_3.jpg?v=1751369021&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_3.jpg?v=1751369021&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea - Tropical]([https://bieshouse.com/products/bebida-instantanea-tropical](https://bieshouse.com/products/bebida-instantanea-tropical "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea - Tropical]([https://bieshouse.com/products/bebida-instantanea-tropical](https://bieshouse.com/products/bebida-instantanea-tropical "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea DETOX sabor Granada & Frambuesa]([https://bieshouse.com/cdn/shop/files/df84ef80-8c06-4fdd-a894-41074c1a36ca.jpg?v=1751367395&width=533](https://bieshouse.com/cdn/shop/files/df84ef80-8c06-4fdd-a894-41074c1a36ca.jpg?v=1751367395&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea DETOX sabor Granada & Frambuesa]([https://bieshouse.com/products/bebida-instantanea-detox](https://bieshouse.com/products/bebida-instantanea-detox "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea DETOX sabor Granada & Frambuesa]([https://bieshouse.com/products/bebida-instantanea-detox](https://bieshouse.com/products/bebida-instantanea-detox "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea Mix – 5 Sabores]([https://bieshouse.com/cdn/shop/files/WhatsAppImage2025-07-03at16.39.00.jpg?v=1751613571&width=533](https://bieshouse.com/cdn/shop/files/WhatsAppImage2025-07-03at16.39.00.jpg?v=1751613571&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea Mix – 5 Sabores]([https://bieshouse.com/products/bebida-instantanea-mix](https://bieshouse.com/products/bebida-instantanea-mix "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea Mix – 5 Sabores]([https://bieshouse.com/products/bebida-instantanea-mix](https://bieshouse.com/products/bebida-instantanea-mix "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+\# La Stevia de BIES HOUSE cultivada en España sin químicos
+
+\##### En su composición destacan los esteviósidos y glicósidos de steviol, responsables de su capacidad de endulzar hasta 15 veces más que el azúcar, de forma totalmente natural y sin calorías.
+
+[Comprar]([https://bieshouse.com/products/bies-endulzante-liquido](https://bieshouse.com/products/bies-endulzante-liquido "smartCard-inline") )
+\# Edulcorantes en alimentos y bebidas light – Guía completa de endulzantes naturales – BIES HOUSE
+
+![Guía rápida para identificar edulcorantes y endulzantes naturales en alimentos y bebidas light]([https://bieshouse.com/cdn/shop/articles/tempImage6UJ7yH_45ae1e86-32f4-4297-a7de-6c6b31c21aac.jpg?v=1750692323&width=1100](https://bieshouse.com/cdn/shop/articles/tempImage6UJ7yH_45ae1e86-32f4-4297-a7de-6c6b31c21aac.jpg?v=1750692323&width=1100 "‌"))
+
+23 de junio de 2025
+
+![]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/1\_Izq\_Blog_4.png?v=1750675446](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/1_Izq_Blog_4.png?v=1750675446 "‌"))
+
+Quédate con esta guía rápida para saber qué edulcorantes estás tomando en tus alimentos y bebidas “sin azúcar” o “sin calorías”.
+
+Algunos son derivados del azúcar, otros tienen impacto en la glucosa, y otros, aunque naturales, aportan muchas calorías… Aquí te ayudamos a identificarlos de forma clara:
+
+![]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/2\_dcha\_Blog_4png.png?v=1750675458](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/2_dcha_Blog_4png.png?v=1750675458 "‌"))
+
+| Edulcorante | Calorías | Ventajas | Inconvenientes |
+| --- | --- | --- | --- |
+| Sirope de arce | 260 kcal / 100 g | Minerales, antioxidantes | Aumenta la glucosa casi como el azúcar |
+| Sirope de agave | 310 kcal / 100 g | Índice glucémico bajo | Alto en fructosa → hígado graso |
+| Miel | 300 kcal / 100 g | Antioxidantes, más poder endulzante | Impacto glucosa alto, muchas calorías |
+| Eritritol | 0,2 kcal / g | No afecta glucosa ni microbiota | Malestar digestivo en exceso |
+| Xilitol | 2,4 kcal / g | Previene caries | Problemas digestivos si se abusa |
+| Fructosa | 4 kcal / g | Bajo índice glucémico | Puede causar hígado graso si se añade |
+| Aspartamo, Sucralosa, Acesulfamo K | 0 kcal | Sin impacto glucémico | Controversia sobre microbiota y metabolismo |
+
+Además de reducir el azúcar, es esencial saber que no todas las alternativas son saludables si se consumen con frecuencia.
+
+Lee las etiquetas. Investiga. Y elige productos que cuiden de verdad tu salud, no solo tus calorías.
+
+\*\*¿Y si no hiciera falta leer la letra pequeña?\*\*
+
+En \*\*BIES HOUSE\*\* puedes elegir productos sin azúcares añadidos, sin calorías y sin trampas.
+
+Estamos creando un espacio libre de azúcar y de edulcorantes artificiales, donde todo está endulzado exclusivamente con Stevia natural.
+
+![]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/3\_izq\_Blog_4.jpg?v=1750675552](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/3_izq_Blog_4.jpg?v=1750675552 "‌"))
+
+\*\*Solo agua y hojas de Stevia.\*\*
+
+Porque comer saludable no debería ser difícil, ni caro, ni confuso.
+\# ¿Por qué BIES en lugar de otras "Stevias"? – BIES HOUSE
+
+![¿Por qué BIES en lugar de otras "Stevias"? - BIES HOUSE]([https://bieshouse.com/cdn/shop/articles/Efectos\_a\_largo\_plazo\_de\_la\_Stevia\_sobre\_la\_presion\_arterial\_en\_pacientes\_con\_hipertension\_leve\_6_b95b23b1-7c07-4cc8-9fa4-5e68267150d2.png?v=1750692323&width=1100](https://bieshouse.com/cdn/shop/articles/Efectos_a_largo_plazo_de_la_Stevia_sobre_la_presion_arterial_en_pacientes_con_hipertension_leve_6_b95b23b1-7c07-4cc8-9fa4-5e68267150d2.png?v=1750692323&width=1100 "‌"))
+
+29 de mayo de 2025
+
+\## BIES HOUSE DIARIES
+
+![Planta de Stevia]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/bies\_planta\_480x480.png?v=1745238219](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/bies_planta_480x480.png?v=1745238219 "‌"))
+
+\### ¿POR QUÉ BIES EN LUGAR DE OTRAS STEVIAS?
+
+\*\*¿QUÉ ES BIES?\*\*  
+Bies es la propia infusión de la planta, cultivada en España, concentrada para que la puedas usar en casa, y así, endulzar tus alimentos diarios, café, infusiones, postres o cualquier receta que endulzarías.  
+Al ser una infusión conserva todas las propiedades además de su dulzor.
+
+![Comparativa BIES vs Stevia Química]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Screenshot\_2025-05-28\_at\_5.14.20\_p.m..png?v=1748446054](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Screenshot_2025-05-28_at_5.14.20_p.m..png?v=1748446054 "‌"))
+
+\### ¿QUÉ SON LAS OTRAS STEVIAS DEL MERCADO?
+
+La Stevia para uso de mesa se comercializa como extracto de glicósidos de steviol o E-960, un extracto químico de la parte dulce de la planta. Se purifica al 95%, lo que hace que tenga que mezclarse con eritritol. El resultado es un 1% de Stevia con un poder edulcorante 300 veces superior al azúcar.
+
+![Beneficios BIES]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/BIES\_Pure\_Stevia_Convencional.png?v=1745331385](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/BIES_Pure_Stevia_Convencional.png?v=1745331385 "‌"))
+
+\### BENEFICIOS PRESENTES EN STEVIA BIES
+
+- \*\*Control glucémico:\*\* Ayuda a reducir los niveles de glucosa en sangre, ideal para personas con diabetes tipo 2.
+- \*\*Propiedades antioxidantes y antiinflamatorias:\*\* Protección celular y reducción de la inflamación.
+- \*\*Efecto antibacteriano:\*\* Inhibe bacterias como \_Streptococcus mutans\_.
+- \*\*Estabilidad térmica y de pH:\*\* Ideal para cocinar sin perder propiedades.
+
+![Cosecha de Stevia en Extremadura]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Untitled\_design\_2.png?v=1745242087](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Untitled_design_2.png?v=1745242087 "‌"))
+
+\### ¿QUÉ ES LA STEVIA NATURAL?
+
+La stevia es una planta aromática y medicinal cuyas hojas contienen esteviósidos. En BIES la usamos en infusión para endulzar de forma natural casi todo.
+\# ¿Cómo se transforma la Stevia en BIES? Cultivo en España 100 % natural – BIES HOUSE
+
+![¿Cómo se transforma la planta de Stevia en BIES? Proceso natural de cultivo en España - BIES HOUSE]([https://bieshouse.com/cdn/shop/articles/Bies\_con\_Stevia_56151910-bd56-4be6-843d-1c49a1255997.jpg?v=1750693452&width=1100](https://bieshouse.com/cdn/shop/articles/Bies_con_Stevia_56151910-bd56-4be6-843d-1c49a1255997.jpg?v=1750693452&width=1100 "‌"))
+
+5 de junio de 2025
+
+Bies es la transformación de la hoja de Stevia en una infusión líquida. En Bies House cuidamos meticulosamente el proceso, desde la semilla hasta el proceso industrial.
+
+Cultivado y procesado en España.
+
+Calidad Trazabilidad Sostenibilidad.
+
+Estos son los pasos de su proceso.
+
+![]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Foto\_1\_-_izq.jpg?v=1749121485](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Foto_1_-_izq.jpg?v=1749121485 "‌")) \*\*Semilla y trasplante:\*\* La planta de Stevia tiene un ciclo de vida de 4-5 años. Cada año, seleccionamos las plantas con mejores cualidades, alto nivel de glicósidos y steviosidos, donde se encuentran su dulzor, y propiedades salutíferas. De ellas, recogemos la semilla después de la floración en octubre.
+
+Limpiamos las semillas en invernaderos durante el invierno. Durante el mes de abril y mayo, dependiendo de las condiciones climáticas, las semillas se trasladan a las bandejas, y una vez germinadas, obtenemos los plantines que trasplantamos en nuestros terrenos, controlando el riego durante todo el proceso.
+
+![]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/2\_-\_derecha.jpg?v=1749121389](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/2_-_derecha.jpg?v=1749121389 "‌"))
+
+\*\*Crecimiento de la planta:\*\* La planta de Stevia llega a su momento óptimo de cualidades alrededor de 10 semanas desde su trasplante. En ese momento mide entre 1,20 y 1,30 m.
+
+Durante este tiempo nuestro equipo cuida de la planta, quitando las malas hierbas, proporcionándole nutrientes sostenibles, utilizando productos fitosanitarios naturales, sin químicos ni pesticidas. Y regándola cada día.
+
+![]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/3_izq.jpg?v=1749121390](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/3_izq.jpg?v=1749121390 "‌"))
+
+\*\*Cosecha y secado de la Stevia:\*\* Durante nuestra trayectoria de 14 años cultivando Stevia, hemos desarrollado maquinaria especial para cosechar la planta haciéndole el menor daño posible, y aprovechando el máximo de ella.
+
+Nuestras cosechadoras pasan por los surcos deshojando las hojas del tallo, volcándolas dentro de la cosechadora. Una vez el tráiler está lleno, se traslada a nuestros secaderos.
+
+En ellos, secamos a 50 grados las hojas de Stevia, y una vez secas, las procesamos en una criba obteniendo tres tipos de corte. Del corte de la hoja sale el polvo de Stevia, que también utilizamos.
+
+Aprovechamos todas las partes de la planta, comercializando hoja, polvo y palo.
+
+Hoja Entera, Hoja Picada, Tea Bag Cut y  Polvo.
+
+![]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/4_derecha.jpg?v=1749121393](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/4_derecha.jpg?v=1749121393 "‌"))
+
+\*\*Proceso industrial de BIES:\*\* BIES es el resultado de una infusión industrial de nuestras hojas de Stevia, igual que te la harías en casa, pero concentrándola para ajustar su dulzor en todos sus usos.
+
+Cada frasco de BIES tiene la trazabilidad controlada desde la semilla hasta la industria, y después a nuestros almacenes.
+
+Su color es realmente la diferencia de este producto para endulzar cualquier receta. En él están los beneficios ancestrales de la Stevia, y su cualidad estrella: su dulzor.
+
+[Descubre BIES ahora]([https://bieshouse.com/products/bies](https://bieshouse.com/products/bies "smartCard-inline") )
+\# Endulza tu día sin azúcar ni edulcorantes con stevia natural – BIES HOUSE
+
+![Cómo endulzar tu día sin azúcar ni edulcorantes: 5 ideas fáciles (y rápidas) con stevia natural]([https://bieshouse.com/cdn/shop/articles/Blog\_5.\_Portada.png?v=1750939224&width=1100](https://bieshouse.com/cdn/shop/articles/Blog_5._Portada.png?v=1750939224&width=1100 "‌"))
+
+\## Cómo endulzar tu día sin azúcar ni edulcorantes: 5 ideas fáciles (y rápidas) con stevia natural
+
+26 de junio de 2025
+
+¿Desayunas granola sin gracia o llena de azúcares? ¿El café ya no te da alegría?  
+Bienvenido al club.
+
+La buena noticia: puedes volver a disfrutar del dulce… sin azúcar, sin culpa y sin edulcorantes.
+
+La solución se llama \*\*stevia natural líquida\*\*. Pero no cualquier stevia: hablamos de un producto limpio, sin químicos ni aditivos, hablamos de \*\*BIES\*\*. Hoy te damos 5 formas prácticas de usarla en tu día a día, sin complicarte y sin romper tus hábitos saludables.
+
+\## 1\. Desayuno exprés: granola + stevia + fruta
+
+![Granola con stevia BIES]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog\_5.\_Granola_1.jpg?v=1750938947](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog_5._Granola_1.jpg?v=1750938947 "‌"))
+
+La granola es una bomba de energía sostenida, pero si no la endulzas bien… sabe a cartón o está llena de azúcares.
+
+Solución: añade unas gotas de \*\*stevia BIES\*\* a tu bol de granola con bebida vegetal. Combina con fruta fresca (plátano, fresas o manzana), y un puñado de nueces.
+
+\*\*Resultado:\*\* un desayuno sabroso, sin azúcar, sin edulcorantes y 100 % saludable. Dulzor sano, sin regustos metálicos ni calorías innecesarias.
+
+\## 2\. Matcha con BIES: el ritual que mejora tu mañana
+
+![Matcha con stevia BIES]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog\_5.\_Matcha_2.jpg?v=1750938975](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog_5._Matcha_2.jpg?v=1750938975 "‌"))
+
+¿Sacarina? ¿Azúcar moreno? ¿Siropes light?
+
+¿Sabías que el mejor acompañante del \*\*matcha\*\* es \*\*BIES\*\*? Potencia su sabor, anulando el fuerte sabor herbáceo.
+
+Ideal si estás cuidando tu ingesta de calorías o haciendo ayuno intermitente.
+
+\## 3\. Post-entreno: batido de proteínas sin azúcar
+
+Muchos batidos de proteína ya vienen con sucralosa u otros edulcorantes artificiales. Pero si usas proteína neutra o vegana, puedes controlar tú el dulzor.
+
+Haz tu batido con leche vegetal, proteína natural, cacao puro… y unas gotas de \*\*BIES\*\*.
+
+\*\*Resultado:\*\* dulce, limpio y sin sabotear tus objetivos.
+
+\## 4\. Snack dulce sin culpa: tortitas aptas para veganos con stevia
+
+![Tortitas veganas con stevia BIES]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog\_5.\_Tortitas_3.jpg?v=1750939025](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog_5._Tortitas_3.jpg?v=1750939025 "‌"))
+
+¿Sabías que las tortitas podían ser sanas? Hazlas con harina de sarraceno, un huevo y \*\*BIES\*\*. Perfectas para media mañana o merienda sin picos de azúcar.
+
+\*\*Receta:\*\*  
+2 cucharadas de harina de trigo sarraceno (sin gluten) + 1 huevo + 2 gotas de \*\*BIES\*\* (al gusto).  
+Bátelo, calienta una sartén, cocina durante 2 minutos aprox. y dale la vuelta.  
+Añádele frutas y tendrás una merienda perfecta.
+
+Y si te gusta cocinar, puedes usar la stevia líquida en tus propias recetas: \_tortitas de avena, bizcochos fit o crema de cacao casera\_.
+
+\## 5\. Cena ligera con sabor: aderezos saludables
+
+![Salsa de tomate saludable con stevia BIES]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog\_5.\_Salsa\_de\_tomate.jpg?v=1750939051](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/Blog_5._Salsa_de_tomate.jpg?v=1750939051 "‌"))
+
+¿Sabías que puedes usar stevia líquida en salsas caseras?
+
+Prueba esta vinagreta: aceite de oliva, limón, mostaza y unas gotas de \*\*stevia\*\*.
+
+¿Otra idea? Salsa de tomate para tus recetas: pastas, pisto, salsas… Compra tomate sin azúcar y añádele unas gotas de \*\*BIES\*\* (aproximadamente 6, depende de la cantidad).
+
+\*\*Dulce natural, sin esconder nada.\*\*
+
+\## ¿Por qué stevia natural y no “la de supermercado”?
+
+Porque la mayoría de los productos etiquetados como “stevia” no tienen todas las propiedades de la planta, y suelen dejar cierto regusto metálico o a regaliz.
+
+\*\*BIES\*\* es diferente: es una \*\*infusión natural\*\* de la planta, cultivada en España, sin añadidos, sin trampa y sin letra pequeña.  
+Solo agua y stevia.
+
+[Descubre la stevia BIES →]([https://bieshouse.com/products/bies](https://bieshouse.com/products/bies "smartCard-inline") )
+\# ¿Por qué cultivamos nuestra Stevia en La Vera, España?
+
+El valle del Tiétar discurre a lo largo de la muralla granítica de Gredos, que actúa como un gigantesco cortavientos: detiene el aire frío del norte, retiene la humedad y permite que aquí florezca un universo de especies vegetales gracias al microclima que produce. Inviernos suaves, veranos secos y calurosos, y una pluviometría entre 800 y 1.200 mm/año bien repartidos, con picos torrenciales que recargan los acuíferos, riegan el valle y esparcen la vida.
+
+![La Vera paisaje]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/1_izq.jpg?v=1749727645](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/1_izq.jpg?v=1749727645 "‌"))
+
+Sus suelos y terrazas abarcan desde el granito de las alturas de Gredos, al limo de las tierras de la vega del río. En las laderas dominan los suelos franco-arenosos y ácidos desarrollados sobre granitos; en la vega, limos aluviales fértiles que se riegan desde hace un siglo gracias a pequeñas presas y bombeos en el Tiétar. Las viejas terrazas de piedra siguen evitando la erosión y marcan el paisaje.
+
+![Riego La Vera]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/2_dcha.heic?v=1749727669](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/2_dcha.heic?v=1749727669 "‌"))
+
+El regadío, que se nutre del agua de los arroyos, gargantas y del embalse del Rosarito, alcanza una superficie cultivada de 10.000 hectáreas.
+
+El catálogo de cultivos, gracias a la bondad del clima y la abundancia de agua, abarca desde el olivar, cereza, castaña, huerta mixta, y los principales que sustentan la economía del valle: el tabaco y el pimentón de La Vera.
+
+Por las características descritas de climatología, nos pareció que era la zona más adecuada para implementar su cultivo en España. La stevia necesita tierras arenosas, y temperaturas que no sean extremas y que en invierno no desciendan de 2 °C bajo cero.
+
+Desde un punto de vista socioeconómico, La Vera es una zona que muestra una enorme dependencia de su economía agrícola, especialmente del cultivo del tabaco y de las ayudas de la PAC y medioambientales. Por ello, la stevia puede ser un cultivo complementario con mucho más valor añadido en el mercado, representando una alternativa viable para muchos agricultores locales.
+
+![Stevia en La Vera]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/4_izda.jpg?v=1749727703](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/4_izda.jpg?v=1749727703 "‌"))
+
+La stevia es una planta que llegó a España en el siglo XVI, a través de un marino español llamado Estévez. Vino desde el Cono Sur de América junto al tabaco, y entró para su cultivo por Extremadura. Sin embargo, a diferencia del primero, la stevia no arraigó: se fue a Inglaterra, donde no pudo prosperar por razones de clima. Al no saber pronunciar correctamente el nombre del marino Estévez, los ingleses terminaron denominándola “stevia”.
+
+La implantación de la stevia de nuevo en Extremadura representa una vuelta a su origen en el siglo XVI, pero con una misión renovada: responder a la necesidad actual del mundo occidental de sustituir los excesos de azúcar y edulcorantes en las dietas diarias.
+
+De esta forma, La Vera representa la unión en el espacio y el tiempo de una planta con su propósito para esta época: \*\*proporcionar dulzor de forma sana al mundo.\*\*
+\# Refresco saludable acalórico sin edulcorantes; fruta y stevia natural – BIES HOUSE
+
+![Nuevo refresco saludable sin calorías ni edulcorantes: solo fruta y stevia natural en cada sobre.]([https://bieshouse.com/cdn/shop/articles/WhatsAppImage2025-07-03at16.39.00_8d11be33-459b-4a93-b0e4-66576b8fdfad.jpg?v=1751660320&width=1100](https://bieshouse.com/cdn/shop/articles/WhatsAppImage2025-07-03at16.39.00_8d11be33-459b-4a93-b0e4-66576b8fdfad.jpg?v=1751660320&width=1100 "‌"))
+
+\## Nuevo refresco saludable sin calorías ni edulcorantes: solo fruta y stevia natural en cada sobre.
+
+4 de julio de 2025
+
+\*\*Descubre las nuevas Bebidas Instantáneas de BIES HOUSE.\*\*
+
+Fruta natural y stevia. Beneficios en cada sorbo.
+
+En BIES HOUSE estamos emocionados de presentar nuestra última innovación: bebidas instantáneas en polvo elaboradas con frutas naturales, aromas 100 % naturales y endulzadas con stevia natural cultivada en España. Sin azúcares añadidos, sin calorías, y con la máxima comodidad. Te contamos por qué son la mejor alternativa frente a los refrescos convencionales.
+
+\*\*Características.\*\*
+
+- Formato en polvo: 22,5 L de bebida por caja.
+- Fácil de transportar y preparar: llévalo al gimnasio, oficina o viaje.
+- Se conserva durante meses sin necesidad de nevera.
+- 1 sobre = 1,5 L de bebida. Añade hielo y listo.
+
+\*\*Ingredientes 100 % naturales – Sabores disponibles.\*\*
+
+- [Detox (frambuesa & granada)]([https://bieshouse.com/products/bebida-instantanea-detox](https://bieshouse.com/products/bebida-instantanea-detox "smartCard-inline") )
+- [Cítricos con vitamina B12]([https://bieshouse.com/products/bebida-instantanea-citricos-con-b12](https://bieshouse.com/products/bebida-instantanea-citricos-con-b12 "smartCard-inline") )
+- [Limón]([https://bieshouse.com/products/bebida-instantanea-limon](https://bieshouse.com/products/bebida-instantanea-limon "smartCard-inline") )
+- [Mandarina]([https://bieshouse.com/products/bebida-instantanea-mandarina](https://bieshouse.com/products/bebida-instantanea-mandarina "smartCard-inline") )
+- [Tropical]([https://bieshouse.com/products/bebida-instantanea-tropical](https://bieshouse.com/products/bebida-instantanea-tropical "smartCard-inline") )
+- Sin colorantes ni aromas sintéticos.
+
+![Frutas tropicales BIES HOUSE]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/PHOTO-2025-07-01-12-31-11.jpg?v=1751368142](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/PHOTO-2025-07-01-12-31-11.jpg?v=1751368142 "‌"))
+
+\*\*Descubre sus beneficios (además de los de la stevia).\*\*
+
+- Ricas en vitamina C, calcio, potasio, fósforo…
+- Refuerzan el sistema inmune, mejoran la digestión y la energía.
+- Ayudan al colesterol, absorción del hierro y salud intestinal.
+- La granada reduce inflamación y azúcar en sangre.
+- La frambuesa mejora la piel, intestinos y envejecimiento celular.
+
+![Granada y frambuesa detox]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/df84ef80-8c06-4fdd-a894-41074c1a36ca.jpg?v=1751367395](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/df84ef80-8c06-4fdd-a894-41074c1a36ca.jpg?v=1751367395 "‌"))
+
+\*\*Cítricos con vitamina B12.\*\*
+
+- Ideal para personas veganas o con déficit de esta vitamina.
+- Refuerza la vitalidad.
+- Combina el sabor cítrico con beneficios reales.
+
+![Hidratación BIES HOUSE]([https://cdn.shopify.com/s/files/1/0902/2593/4683/files/PHOTO-2025-07-01-12-31-11_2.jpg?v=1751368709](https://cdn.shopify.com/s/files/1/0902/2593/4683/files/PHOTO-2025-07-01-12-31-11_2.jpg?v=1751368709 "‌"))
+
+\*\*Hidratación eficaz.\*\*
+
+- Perfectas antes, durante y después del ejercicio.
+- No contienen sodio ni cafeína, lo que evita la deshidratación.
+
+\*\*Sostenibilidad y menor huella ecológica.\*\*
+
+- Formato en polvo = menos emisiones en transporte.
+- Menos envases: cada caja contiene varios sobres.
+
+\*\*¿Cómo prepararlas? Ideas rápidas.\*\*
+
+- \*\*Clásica con hielo:\*\* disuelve un sobre en 1,5L de agua templada, añade hielo y mezcla.
+- \*\*Spritzer frutal:\*\* disuelve en agua con gas, añade albahaca o hierbabuena y rodajas de fruta.
+
+\*\*Conclusión\*\*
+
+Con las nuevas bebidas instantáneas en polvo de frutas naturales y stevia de BIES HOUSE, disfrutar de un refresco saludable es más fácil que nunca. Sabor auténtico, cero calorías y un formato sostenible que se adapta a tu estilo de vida.
+
+[Descubre todos los productos]([https://bieshouse.com/collections/all](https://bieshouse.com/collections/all "smartCard-inline") )
+\# Nosotros – BIES HOUSE
+
+![]([https://bieshouse.com/cdn/shop/files/beneficios\_para\_stevia_03.jpg?v=1745309085&width=1500](https://bieshouse.com/cdn/shop/files/beneficios_para_stevia_03.jpg?v=1745309085&width=1500 "‌"))
+
+Nuestra historia
+
+\##### En Bies House nacemos desde la convicción de que alimentarse bien no debería implicar renunciar al placer.
+
+\##### Nuestra propuesta es sencilla: ofrecer dulzor sano, sin azúcares ni edulcorantes artificiales.
+
+\##### La Stevia es el hilo conductor de todos nuestros productos.
+
+\##### Una planta noble, natural y con historia, que nos permite endulzar con sentido y coherencia.
+
+\##### Hemos recorrido todo el camino: desde el cultivo en nuestros propios campos hasta la formulación en la industria alimentaria.
+
+\##### Controlamos cada etapa para garantizar calidad, transparencia y sostenibilidad.
+
+![]([https://bieshouse.com/cdn/shop/files/bies_historia.jpg?v=1745309093&width=1500](https://bieshouse.com/cdn/shop/files/bies_historia.jpg?v=1745309093&width=1500 "‌"))
+
+\## Nuestra misión es doble:
+
+\##### SOCIAL: Apoyando a agricultores locales con un cultivo de alto valor.
+
+\##### SALUD INTEGRAL: Ofreciendo en la alimentación, dulzor sano.
+\# B2B – BIES HOUSE
+
+\##### Nuestra Stevia, tanto convencional como ecológica, está cultivada en España bajo prácticas sostenibles, disponible en distintos formatos para uso industrial, retail y canal Horeca.
+\# BIES- Stevia líquida natural sin azúcar
+
+\## ¿Cómo usar BIES? Inspírate con ideas reales, fáciles y deliciosas
+
+Refrescate con tu limonada acompañada de BIES
+
+![🍋](https://fonts.gstatic.com/s/e/notoemoji/16.0/1f34b/32.png)
+
+‌
+
+‌
+
+Tu café sin azúcar y BIES, más sano que nunca
+
+![☕](https://fonts.gstatic.com/s/e/notoemoji/16.0/2615/32.png)
+
+‌
+
+‌
+
+Dale dulzor natural a tus smoothies
+
+![🥤](https://fonts.gstatic.com/s/e/notoemoji/16.0/1f964/32.png)
+
+‌
+
+‌
+
+\## Preguntas frecuentes
+
+\### ¿Por que nuestra Stevia es natural?
+
+Nuestra Stevia proviene de una plantacion en la comarca de la Vera al norte de Caceres, con residuo 0 de pesticidas.  
+Ademas en la elaboracion de BIES solo se incorpora el agua para obtener una infusion natural de Stevia.
+
+\### ¿ Cual es la diferencia con las otras "Stevias"?
+
+Las otras Stevias (E-960) mediante un proceso quimico eliminan los esteviosidos que aportan los aspectos saludables de la planta, para asi solo quedarse con los rebaudiosidos A que aportan el dulzor.  
+BIES es 15 veces mas dulce que el azucar y las otras stevias (E-960) son 300 veces mas dulces que el azucar.
+
+\### ¿Qué es lo que diferencia a BIES?
+
+Además de lo ya citado, le caracteriza el color oscuro propio de la planta al contener la planta completa y tener estivosidos y rebaudiosidos.
+
+\### ¿Tiene BIES algún regusto o sabor?
+
+No, BIES simplemente aporta dulzor sin sabor, a diferencia de las otras stevias (E-960) que tienen un regusto metalico y sabor a regaliz.
+
+\### ¿Cuanto tiempo dura un bote de BIES?
+
+BIES dura entre 2 y 5 meses dependiendo del numero de personas que lo usen, y el numero de aplicaciones diarias. Un bote tiene 900 gotas de Stevia natural con agua.
+\# Nuevo - Bebida Instantánea - Cítricos con B12 – BIES HOUSE
+
+\## Preguntas frecuentes
+
+\### ¿Por qué elegir bebidas naturales, en lugar de refrescos?
+
+Nuestras bebidas están hechas con frutas naturales y sin químicos, ni azúcar, ni edulcorantes, ni saborizantes, ni aditivos.
+
+Descubre la nueva manera de refrescarte de manera sana.
+
+\### ¿Tiene calorías?
+
+Nuestras bebidas endulzadas con stevia natural cultivada en España, solo tienen las calorías aportadas por la fruta para impulsar tu energía.
+
+\### Además de los beneficios de las frutas, ¿Qué más beneficios tiene cambiar a las bebidas instantáneas?
+
+Nuestras bebidas en sobre, promueven la ingesta diaria de agua, ya que cada sobre debe disolverse en 1,5 L de agua.
+
+Sumando un total de 22,5 L por estuche, por lo que además ahorras espacio y es fácil de transportar.
+
+\### ¿Cómo tomarlo?
+
+Añade el sobre sobre 1,5 L de agua templada y deja que se disuelva.
+
+Añade unos hielos y está listo para refrescarte.
+
+Si echas de menos el gas de los refrescos, cambia por agua con gas y añadele unas hojas de menta y tendras un spritz.
+
+\### ¿Cuál es el momento ideal para tomarlo?
+
+Puedes llevarlo al trabajo, después de hacer ejercicio, llevarlo a la playa o piscina o simplemente para tener en casa.
+\# Nuevo - Bebida Instantánea - Limón – BIES HOUSE
+
+\## Preguntas frecuentes
+
+\### ¿Por qué elegir bebidas naturales, en lugar de refrescos?
+
+Nuestras bebidas están hechas con frutas naturales y sin químicos, ni azúcar, ni edulcorantes, ni saborizantes, ni aditivos.
+
+Descubre la nueva manera de refrescarte de manera sana.
+
+\### ¿Tiene calorías?
+
+Nuestras bebidas endulzadas con stevia natural cultivada en España, solo tienen las calorías aportadas por la fruta para impulsar tu energía.
+
+\### Además de los beneficios de las frutas, ¿Qué más beneficios tiene cambiar a las bebidas instantáneas?
+
+Nuestras bebidas en sobre, promueven la ingesta diaria de agua, ya que cada sobre debe disolverse en 1,5 L de agua.
+
+Sumando un total de 22,5 L por estuche, por lo que además ahorras espacio y es fácil de transportar.
+
+\### ¿Cómo tomarlo?
+
+Añade el sobre sobre 1,5 L de agua templada y deja que se disuelva.
+
+Añade unos hielos y está listo para refrescarte.
+
+Si echas de menos el gas de los refrescos, cambia por agua con gas y añadele unas hojas de menta y tendras un spritz.
+
+\### ¿Cuál es el momento ideal para tomarlo?
+
+Puedes llevarlo al trabajo, después de hacer ejercicio, llevarlo a la playa o piscina o simplemente para tener en casa.
+\# Nuevo - Bebida Instantanea - Mandarina – BIES HOUSE
+
+\## Preguntas frecuentes
+
+\### ¿Por qué elegir bebidas naturales, en lugar de refrescos?
+
+Nuestras bebidas están hechas con frutas naturales y sin químicos, ni azúcar, ni edulcorantes, ni saborizantes, ni aditivos.
+
+Descubre la nueva manera de refrescarte de manera sana.
+
+\### ¿Tiene calorías?
+
+Nuestras bebidas endulzadas con stevia natural cultivada en España, solo tienen las calorías aportadas por la fruta para impulsar tu energía.
+
+\### Además de los beneficios de las frutas, ¿Qué más beneficios tiene cambiar a las bebidas instantáneas?
+
+Nuestras bebidas en sobre, promueven la ingesta diaria de agua, ya que cada sobre debe disolverse en 1,5 L de agua.
+
+Sumando un total de 22,5 L por estuche, por lo que además ahorras espacio y es fácil de transportar.
+
+\### ¿Cómo tomarlo?
+
+Añade el sobre sobre 1,5 L de agua templada y deja que se disuelva.
+
+Añade unos hielos y está listo para refrescarte.
+
+Si echas de menos el gas de los refrescos, cambia por agua con gas y añadele unas hojas de menta y tendras un spritz.
+
+\### ¿Cuál es el momento ideal para tomarlo?
+
+Puedes llevarlo al trabajo, después de hacer ejercicio, llevarlo a la playa o piscina o simplemente para tener en casa.
+\# Productos reales y naturales con Stevia natural
+
+\## Colección: El universo BIES HOUSE: sin azúcar, sin edulcorantes artificiales, solo Stevia natural
+
+Todo lo que ves aquí está endulzado exclusivamente con Stevia natural, cultivada en España. Sin azúcar, sin químicos y sin edulcorantes artificiales. Alimentación consciente, sin trampa.
+\# Todos los productos endulzados con Stevia natural
+
+- ![Nuevo - Bebida Instantánea Mix – 5 Sabores]([https://bieshouse.com/cdn/shop/files/WhatsAppImage2025-07-03at16.39.00.jpg?v=1751613571&width=533](https://bieshouse.com/cdn/shop/files/WhatsAppImage2025-07-03at16.39.00.jpg?v=1751613571&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea Mix – 5 Sabores]([https://bieshouse.com/products/bebida-instantanea-mix](https://bieshouse.com/products/bebida-instantanea-mix "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea Mix – 5 Sabores]([https://bieshouse.com/products/bebida-instantanea-mix](https://bieshouse.com/products/bebida-instantanea-mix "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantanea - Mandarina]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11.jpg?v=1751368142&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11.jpg?v=1751368142&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantanea - Mandarina]([https://bieshouse.com/products/bebida-instantanea-mandarina](https://bieshouse.com/products/bebida-instantanea-mandarina "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantanea - Mandarina]([https://bieshouse.com/products/bebida-instantanea-mandarina](https://bieshouse.com/products/bebida-instantanea-mandarina "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea DETOX sabor Granada & Frambuesa]([https://bieshouse.com/cdn/shop/files/df84ef80-8c06-4fdd-a894-41074c1a36ca.jpg?v=1751367395&width=533](https://bieshouse.com/cdn/shop/files/df84ef80-8c06-4fdd-a894-41074c1a36ca.jpg?v=1751367395&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea DETOX sabor Granada & Frambuesa]([https://bieshouse.com/products/bebida-instantanea-detox](https://bieshouse.com/products/bebida-instantanea-detox "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea DETOX sabor Granada & Frambuesa]([https://bieshouse.com/products/bebida-instantanea-detox](https://bieshouse.com/products/bebida-instantanea-detox "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea - Cítricos con B12]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_2.jpg?v=1751368709&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_2.jpg?v=1751368709&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea - Cítricos con B12]([https://bieshouse.com/products/bebida-instantanea-citricos-con-b12](https://bieshouse.com/products/bebida-instantanea-citricos-con-b12 "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea - Cítricos con B12]([https://bieshouse.com/products/bebida-instantanea-citricos-con-b12](https://bieshouse.com/products/bebida-instantanea-citricos-con-b12 "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea - Limón]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_1.jpg?v=1751368421&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_1.jpg?v=1751368421&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea - Limón]([https://bieshouse.com/products/bebida-instantanea-limon](https://bieshouse.com/products/bebida-instantanea-limon "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea - Limón]([https://bieshouse.com/products/bebida-instantanea-limon](https://bieshouse.com/products/bebida-instantanea-limon "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![Nuevo - Bebida Instantánea - Tropical]([https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_3.jpg?v=1751369021&width=533](https://bieshouse.com/cdn/shop/files/PHOTO-2025-07-01-12-31-11_3.jpg?v=1751369021&width=533 "‌"))
+
+
+   
+    ### [Nuevo - Bebida Instantánea - Tropical]([https://bieshouse.com/products/bebida-instantanea-tropical](https://bieshouse.com/products/bebida-instantanea-tropical "smartCard-inline") )
+   
+    ### [Nuevo - Bebida Instantánea - Tropical]([https://bieshouse.com/products/bebida-instantanea-tropical](https://bieshouse.com/products/bebida-instantanea-tropical "smartCard-inline") )
+   
+    Precio habitual €12,35 EUR
+   
+    Precio habitual Precio de oferta €12,35 EUR
+   
+    Precio unitario  por
+   
+
+- ![2xBIES - Endulzante líquido de Stevia - BIES HOUSE]([https://bieshouse.com/cdn/shop/files/bies_01.png?v=1750692389&width=533](https://bieshouse.com/cdn/shop/files/bies_01.png?v=1750692389&width=533 "‌"))
+
+
+   
+    ### [2xBIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia](https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia "smartCard-inline") )
+   
+    Oferta
+   
+    ### [2xBIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia](https://bieshouse.com/products/2xbies-endulzante-liquido-de-stevia "smartCard-inline") )
+   
+    Precio habitual €21,30 EUR
+   
+    Precio habitual ~€28,60 EUR~ Precio de oferta €21,30 EUR
+   
+    Precio unitario  por
+   
+    Oferta
+   
+
+- ![2xBIES - Endulzante líquido de Stevia - BIES HOUSE]([https://bieshouse.com/cdn/shop/files/bies_04.png?v=1750692389&width=533](https://bieshouse.com/cdn/shop/files/bies_04.png?v=1750692389&width=533 "‌"))
+
+
+   
+    ### [BIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/bies-endulzante-liquido](https://bieshouse.com/products/bies-endulzante-liquido "smartCard-inline") )
+   
+    ### [BIES - Endulzante líquido de Stevia]([https://bieshouse.com/products/bies-endulzante-liquido](https://bieshouse.com/products/bies-endulzante-liquido "smartCard-inline") )
+   
+    Precio habitual €14,30 EUR
+   
+    Precio habitual Precio de oferta €14,30 EUR
+   
+    Precio unitario  por
+\# Noticias – BIES HOUSE
+
+\## BIES HOUSE DIARIES
+
+Un espacio de exploración, palabra y práctica.  
+
+BIES HOUSE DIARIES es el diario vivo de nuestro universo.
+
+Aquí no hablamos de tendencias, sino de lo que perdura:  
+rituales, ideas, ciencia natural y conversaciones en torno al bienestar integral.
+
+Desde la stevia que cultivamos en España, hasta lo que elegimos endulzar cada día:  
+una forma más consciente, natural y real de vivir.
+
+ 
+Esto no es un blog. Es una práctica.
+\# Bebida Instantánea Tropical - Saludable sin Azúcar
+
+\## Preguntas frecuentes
+
+\### ¿Por qué elegir bebidas naturales, en lugar de refrescos?
+
+Nuestras bebidas están hechas con frutas naturales y sin químicos, ni azúcar, ni edulcorantes, ni saborizantes, ni aditivos.
+
+Descubre la nueva manera de refrescarte de manera sana.
+
+\### ¿Tiene calorías?
+
+Nuestras bebidas endulzadas con stevia natural cultivada en España, solo tienen las calorías aportadas por la fruta para impulsar tu energía.
+
+\### Además de los beneficios de las frutas, ¿Qué más beneficios tiene cambiar a las bebidas instantáneas?
+
+Nuestras bebidas en sobre, promueven la ingesta diaria de agua, ya que cada sobre debe disolverse en 1,5 L de agua.
+
+Sumando un total de 22,5 L por estuche, por lo que además ahorras espacio y es fácil de transportar.
+
+\### ¿Cómo tomarlo?
+
+Añade el sobre sobre 1,5 L de agua templada y deja que se disuelva.
+
+Añade unos hielos y está listo para refrescarte.
+
+Si echas de menos el gas de los refrescos, cambia por agua con gas y añadele unas hojas de menta y tendras un spritz.
+
+\### ¿Cuál es el momento ideal para tomarlo?
+
+Puedes llevarlo al trabajo, después de hacer ejercicio, llevarlo a la playa o piscina o simplemente para tener en casa.
+\# Bebida Instantánea Detox 15 sobres endulzados con Stevia natural – BIES HOUSE
+
+\## Preguntas frecuentes
+
+\### ¿Por qué elegir bebidas naturales, en lugar de refrescos?
+
+Nuestras bebidas están hechas con frutas naturales y sin químicos, ni azúcar, ni edulcorantes, ni saborizantes, ni aditivos.
+
+Descubre la nueva manera de refrescarte de manera sana.
+
+\### ¿Tiene calorías?
+
+Nuestras bebidas endulzadas con stevia natural cultivada en España, solo tienen las calorías aportadas por la fruta para impulsar tu energía.
+
+\### Además de los beneficios de las frutas, ¿Qué más beneficios tiene cambiar a las bebidas instantáneas?
+
+Nuestras bebidas en sobre, promueven la ingesta diaria de agua, ya que cada sobre debe disolverse en 1,5 L de agua.
+
+Sumando un total de 22,5 L por estuche, por lo que además ahorras espacio y es fácil de transportar.
+
+\### ¿Cómo tomarlo?
+
+Añade el sobre sobre 1,5 L de agua templada y deja que se disuelva.
+
+Añade unos hielos y está listo para refrescarte.
+
+Si echas de menos el gas de los refrescos, cambia por agua con gas y añadele unas hojas de menta y tendras un spritz.
+
+\### ¿Cuál es el momento ideal para tomarlo?
+
+Puedes llevarlo al trabajo, después de hacer ejercicio, llevarlo a la playa o piscina o simplemente para tener en casa.
+\# Bebida Instantánea Mix – 5 sabores sin azúcar con Stevia
+
+\## Preguntas frecuentes
+
+\### ¿Por qué elegir bebidas naturales, en lugar de refrescos?
+
+Nuestras bebidas están hechas con frutas naturales y sin químicos, ni azúcar, ni edulcorantes, ni saborizantes, ni aditivos.
+
+Descubre la nueva manera de refrescarte de manera sana.
+
+\### ¿Tiene calorías?
+
+Nuestras bebidas endulzadas con stevia natural cultivada en España, solo tienen las calorías aportadas por la fruta para impulsar tu energía.
+
+\### Además de los beneficios de las frutas, ¿Qué más beneficios tiene cambiar a las bebidas instantáneas?
+
+Nuestras bebidas en sobre, promueven la ingesta diaria de agua, ya que cada sobre debe disolverse en 1,5 L de agua.
+
+Sumando un total de 22,5 L por estuche, por lo que además ahorras espacio y es fácil de transportar.
+
+\### ¿Cómo tomarlo?
+
+Añade el sobre sobre 1,5 L de agua templada y deja que se disuelva.
+
+Añade unos hielos y está listo para refrescarte.
+
+Si echas de menos el gas de los refrescos, cambia por agua con gas y añadele unas hojas de menta y tendras un spritz.
+
+\### ¿Cuál es el momento ideal para tomarlo?
+
+Puedes llevarlo al trabajo, después de hacer ejercicio, llevarlo a la playa o piscina o simplemente para tener en casa.
+\# BIES HOUSE DIARIES
+
+![Nuevo refresco saludable sin calorías ni edulcorantes: solo fruta y stevia natural en cada sobre.]([https://bieshouse.com/cdn/shop/articles/WhatsAppImage2025-07-03at16.39.00_8d11be33-459b-4a93-b0e4-66576b8fdfad.jpg?v=1751660320&width=533](https://bieshouse.com/cdn/shop/articles/WhatsAppImage2025-07-03at16.39.00_8d11be33-459b-4a93-b0e4-66576b8fdfad.jpg?v=1751660320&width=533 "‌"))
+
+![Cómo endulzar tu día sin azúcar ni edulcorantes: 5 ideas fáciles (y rápidas) con stevia natural]([https://bieshouse.com/cdn/shop/articles/Blog\_5.\_Portada.png?v=1750939224&width=533](https://bieshouse.com/cdn/shop/articles/Blog_5._Portada.png?v=1750939224&width=533 "‌"))
+
+![Guía rápida para identificar edulcorantes y endulzantes naturales en alimentos y bebidas light]([https://bieshouse.com/cdn/shop/articles/tempImage6UJ7yH_45ae1e86-32f4-4297-a7de-6c6b31c21aac.jpg?v=1750692323&width=533](https://bieshouse.com/cdn/shop/articles/tempImage6UJ7yH_45ae1e86-32f4-4297-a7de-6c6b31c21aac.jpg?v=1750692323&width=533 "‌"))
+
+\### [Guía rápida para identificar edulcorantes y end...]([https://bieshouse.com/blogs/bies-house-diaries/edulcorantes-endulzantes-naturales-bebidas-light](https://bieshouse.com/blogs/bies-house-diaries/edulcorantes-endulzantes-naturales-bebidas-light "smartCard-inline") )
+
+23 de junio de 2025
+
+Quédate con esta guía rápida para saber qué edulcorantes estás tomando en tus alimentos y bebidas “sin azúcar” o “sin calorías”. Algunos son derivados del azúcar, otros tienen impacto en...
+
+\### [Guía rápida para identificar edulcorantes y end...]([https://bieshouse.com/blogs/bies-house-diaries/edulcorantes-endulzantes-naturales-bebidas-light](https://bieshouse.com/blogs/bies-house-diaries/edulcorantes-endulzantes-naturales-bebidas-light "smartCard-inline") )
+
+23 de junio de 2025
+
+Quédate con esta guía rápida para saber qué edulcorantes estás tomando en tus alimentos y bebidas “sin azúcar” o “sin calorías”. Algunos son derivados del azúcar, otros tienen impacto en...
+
+![¿Por qué La Vera?]([https://bieshouse.com/cdn/shop/articles/Portada_40e7327b-c38d-40f8-b313-d303d4206638.jpg?v=1750692618&width=533](https://bieshouse.com/cdn/shop/articles/Portada_40e7327b-c38d-40f8-b313-d303d4206638.jpg?v=1750692618&width=533 "‌"))
+
+\### [¿Por qué La Vera?]([https://bieshouse.com/blogs/bies-house-diaries/por-que-la-vera](https://bieshouse.com/blogs/bies-house-diaries/por-que-la-vera "smartCard-inline") )
+
+12 de junio de 2025
+
+El valle del Tiétar discurre a lo largo de la muralla granítica de Gredos, que actúa como un gigantesco cortavientos: detiene el aire frío del norte, retiene la humedad y...
+
+\### [¿Por qué La Vera?]([https://bieshouse.com/blogs/bies-house-diaries/por-que-la-vera](https://bieshouse.com/blogs/bies-house-diaries/por-que-la-vera "smartCard-inline") )
+
+12 de junio de 2025
+
+El valle del Tiétar discurre a lo largo de la muralla granítica de Gredos, que actúa como un gigantesco cortavientos: detiene el aire frío del norte, retiene la humedad y...
+
+![¿Cómo se transforma la planta de Stevia en BIES? Proceso natural de cultivo en España - BIES HOUSE]([https://bieshouse.com/cdn/shop/articles/Bies\_con\_Stevia_56151910-bd56-4be6-843d-1c49a1255997.jpg?v=1750693452&width=533](https://bieshouse.com/cdn/shop/articles/Bies_con_Stevia_56151910-bd56-4be6-843d-1c49a1255997.jpg?v=1750693452&width=533 "‌"))
+
+![¿Por qué BIES en lugar de otras "Stevias"? - BIES HOUSE]([https://bieshouse.com/cdn/shop/articles/Efectos\_a\_largo\_plazo\_de\_la\_Stevia\_sobre\_la\_presion\_arterial\_en\_pacientes\_con\_hipertension\_leve\_6_b95b23b1-7c07-4cc8-9fa4-5e68267150d2.png?v=1750692323&width=533](https://bieshouse.com/cdn/shop/articles/Efectos_a_largo_plazo_de_la_Stevia_sobre_la_presion_arterial_en_pacientes_con_hipertension_leve_6_b95b23b1-7c07-4cc8-9fa4-5e68267150d2.png?v=1750692323&width=533 "‌"))
+
+\### [¿Por qué BIES en lugar de otras "Stevias"?]([https://bieshouse.com/blogs/bies-house-diaries/por-que-bies](https://bieshouse.com/blogs/bies-house-diaries/por-que-bies "smartCard-inline") )
+
+29 de mayo de 2025
+
+Este artículo explora las diferencias fundamentales entre la stevia natural y los productos edulcorantes comercializados bajo ese nombre. A través de un enfoque educativo y científico, se explica por qué...
+
+\### [¿Por qué BIES en lugar de otras "Stevias"?]([https://bieshouse.com/blogs/bies-house-diaries/por-que-bies](https://bieshouse.com/blogs/bies-house-diaries/por-que-bies "smartCard-inline") )
+
+29 de mayo de 2025
+
+Este artículo explora las diferencias fundamentales entre la stevia natural y los productos edulcorantes comercializados bajo ese nombre. A través de un enfoque educativo y científico, se explica por qué...
+
+\## BIES HOUSE DIARIES
+
+Un espacio de exploración, palabra y práctica.  
+
+BIES HOUSE DIARIES es el diario vivo de nuestro universo.
+
+Aquí no hablamos de tendencias, sino de lo que perdura:  
+rituales, ideas, ciencia natural y conversaciones en torno al bienestar integral.
+
+Desde la stevia que cultivamos en España, hasta lo que elegimos endulzar cada día:  
+una forma más consciente, natural y real de vivir.
+
+ 
+Esto no es un blog. Es una práctica.
+\# 2xBIES – Stevia líquida natural sin azúcar
+
+\## ¿Cómo usar BIES? Inspírate con ideas reales, fáciles y deliciosas
+
+Refrescate con tu limonada acompañada de BIES
+
+![🍋](https://fonts.gstatic.com/s/e/notoemoji/16.0/1f34b/32.png)
+
+‌
+
+‌
+
+Tu café sin azúcar y BIES, más sano que nunca
+
+![☕](https://fonts.gstatic.com/s/e/notoemoji/16.0/2615/32.png)
+
+‌
+
+‌
+
+Dale dulzor natural a tus smoothies
+
+![🥤](https://fonts.gstatic.com/s/e/notoemoji/16.0/1f964/32.png)
+
+‌
+
+‌
+
+\## Preguntas frecuentes
+
+\### ¿Por que nuestra Stevia es natural?
+
+Nuestra Stevia proviene de una plantacion en la comarca de la Vera al norte de Caceres, con residuo 0 de pesticidas.  
+Ademas en la elaboracion de BIES solo se incorpora el agua para obtener una infusion natural de Stevia.
+
+\### ¿ Cual es la diferencia con las otras "Stevias"?
+
+Las otras Stevias (E-960) mediante un proceso quimico eliminan los esteviosidos que aportan los aspectos saludables de la planta, para asi solo quedarse con los rebaudiosidos A que aportan el dulzor.  
+BIES es 15 veces mas dulce que el azucar y las otras stevias (E-960) son 300 veces mas dulces que el azucar.
+
+\### ¿Qué es lo que diferencia a BIES?
+
+Además de lo ya citado, le caracteriza el color oscuro propio de la planta al contener la planta completa y tener estivosidos y rebaudiosidos.
+
+\### ¿Tiene BIES algún regusto o sabor?
+
+No, BIES simplemente aporta dulzor sin sabor, a diferencia de las otras stevias (E-960) que tienen un regusto metalico y sabor a regaliz.
+
+\### ¿Cuanto tiempo dura un bote de BIES?
+
+BIES dura entre 2 y 5 meses dependiendo del numero de personas que lo usen, y el numero de aplicaciones diarias. Un bote tiene 900 gotas de Stevia natural con agua.
+\# Contacto – BIES HOUSE
+
+Envíos en 24-48 horas en la península.
+\# Política de privacidad – BIES HOUSE
+
+Última actualización: 13 de junio de 2025
+
+Esta Política de Privacidad describe cómo BIES HOUSE (en adelante, el "Sitio", "nosotros" o "nuestro") recopila, utiliza y divulga su información personal al visitar o utilizar nuestros servicios, al realizar una compra en [http://bieshouse.com](http://bieshouse.com "smartCard-inline")  (en adelante, el "Sitio" ) o al comunicarse con nosotros de cualquier otra manera con respecto al Sitio (denominado de manera colectiva como, los "Servicios"). A los efectos de la presente Política de privacidad, los términos "usted" y "su" hacen referencia a usted como usuario de los Servicios, ya sea en calidad de cliente, visitante del sitio web o como cualquier otro individuo cuya información hayamos recopilado de conformidad con la presente Política de privacidad.
+
+Lea atentamente la presente Política de privacidad.
+
+\## Cambios en la presente Política de privacidad
+
+Esta Política de privacidad se podrá actualizar puntualmente para reflejar cambios en nuestras prácticas o por cualesquiera otras razones operativas, legales o normativas. Publicaremos la Política de privacidad revisada en el Sitio, actualizaremos la fecha de "Última actualización" y tomaremos cualquier otra medida que pueda exigir la ley aplicable.
+
+\## Recopilación y utilización de su información personal
+
+Para prestar los Servicios, recopilamos información personal sobre usted de una variedad de fuentes, como se indica a continuación. La información que recopilamos y utilizamos varía en función de cómo interactúa con nosotros.
+
+Además de los usos específicos que se establecen a continuación, podremos usar la información que recopilamos para comunicarnos con usted, proporcionarle o mejorar los Servicios, cumplir con cualquier obligación legal aplicable, hacer cumplir los términos de servicio aplicables y proteger o defender los Servicios, nuestros derechos, los de nuestros usuarios y los de otros.
+
+\### Información personal que recopilamos
+
+Los tipos de información personal que obtenemos sobre usted dependen de cómo interactúa con nuestro Sitio y cómo utiliza nuestros Servicios. El término "información personal" se utiliza para hacer referencia a la información que le identifica o describe individualmente, así como a la información que puede relacionarse o asociarse a usted. Las secciones siguientes describen las categorías y tipos específicos de información personal que recopilamos.
+
+\### Información que recopilamos directamente de usted
+
+La información que nos envía directamente a través de nuestros Servicios puede incluir lo siguiente:
+
+- \*\*Detalles de contacto\*\* Incluye su nombre, dirección, número de teléfono y correo electrónico.
+- \*\*Información del pedido\*\* Incluye su nombre, dirección de facturación, dirección de envío, confirmación de pago, dirección de correo electrónico y número de teléfono.
+- \*\*Información de la cuenta\*\* Incluye su nombre de usuario, contraseña, preguntas de seguridad y otra información utilizada con fines de seguridad de la cuenta.
+- \*\*Información de compras\*\* Incluye los artículos que ve, coloca en su carrito o guarda en su cuenta, como puntos de fidelidad, reseñas, recomendaciones, tarjetas de regalo o compras.
+- Puntos de fidelidad/reseñas de productos/recomendaciones/tarjetas de regalo guardadas
+- \*\*Información de atención al cliente\*\* Incluye la información que usted elige incluir en las comunicaciones con nosotros, como, por ejemplo, al enviar un mensaje a través de los Servicios.
+
+Algunas características de los Servicios pueden requerir que nos proporcione directamente cierta información sobre usted. Puede optar por no proporcionar estos datos; sin embargo, ello puede impedirle usar o acceder a estas funciones.
+
+\### Información que recopilamos sobre su uso
+
+También podemos recopilar automáticamente cierta información sobre su interacción con los Servicios (en adelante, "\*\*Datos de uso\*\*"). Para ello, podemos utilizar cookies, píxeles y tecnologías similares (en adelante, "\*\*Cookies\*\*"). Los Datos de uso pueden incluir información sobre cómo accede y utiliza nuestro Sitio y su cuenta, incluida información del dispositivo, información del navegador, información sobre su conexión de red, su dirección IP y otra información sobre su interacción con los Servicios.
+
+\### Información que obtenemos de terceros
+
+Por último, podemos obtener información sobre usted de terceros, entre los que se incluyen vendedores y proveedores de servicios que pueden recopilar información en nuestro nombre, como por ejemplo:
+
+- Empresas que respaldan nuestro Sitio y Servicios, como Shopify.
+- Nuestros procesadores de pagos, que recopilan información de pago (por ejemplo, cuenta bancaria, información de tarjeta de crédito o débito, dirección de facturación) para procesar su pago con el fin de cumplir con sus pedidos y proporcionar los productos o servicios que ha solicitado y, de este modo, poder cumplir con nuestro contrato con usted.
+- Al visitar nuestro Sitio, al abrir o hacer clic en los correos electrónicos que le enviamos o al interactuar con nuestros Servicios o anuncios, nosotros, o los terceros con los que trabajamos, podremos recopilar automáticamente determinada información mediante tecnologías de seguimiento online, como, por ejemplo, píxeles, balizas web, kits de desarrolladores de software, bibliotecas de terceros y cookies.
+
+Toda información que obtengamos de terceros se tratará de conformidad con la presente Política de privacidad. Consulte también la sección siguiente, \_Sitios web y enlaces de terceros.\_
+
+\### Utilización de su información personal
+
+- \*\*Prestación de servicios y productos.\*\* Usamos su información personal para prestarle los Servicios y, de este modo, cumplir con nuestro contrato con usted, lo que incluye el procesamiento de sus pagos, el cumplimiento de los pedidos, el envío de notificaciones relacionadas con su cuenta, así como con sus compras, devoluciones, cambios u otras transacciones, con el fin de crear, mantener y administrar su cuenta, organizar el envío, facilitar las devoluciones o los cambios, además de otras características y funcionalidades relacionadas con su cuenta. También podemos mejorar su experiencia de compra al permitir que Shopify vincule su cuenta a otros servicios de Shopify que usted elija utilizar. En este caso, Shopify procesará su información según lo establecido en su Política de privacidad y su Política de privacidad del consumidor.
+- \*\*Marketing y publicidad.\*\* Podemos utilizar su información personal con fines promocionales y de marketing, como, por ejemplo, al enviarle comunicaciones promocionales, publicitarias y de marketing por correo electrónico, mensaje de texto o correo postal, así como para mostrarle anuncios de productos o servicios. Esto puede incluir el uso de su información personal para adaptar mejor los Servicios y la publicidad tanto en nuestro Sitio con en otros sitios web. Si es residente del EEE, la base legal de estas actividades de procesamiento de los datos es de nuestro interés legítimo para la venta de nuestros productos, de conformidad con el art. 6 (1) (f) del RGPD.
+- \*\*Seguridad y prevención de fraude.\*\* Utilizamos su información personal para detectar, investigar o tomar medidas respecto a posibles actividades fraudulentas, ilegales o maliciosas. Si elige utilizar los Servicios y registrar una cuenta, usted será responsable de mantener seguras las credenciales de su cuenta. Recomendamos encarecidamente que no comparta con nadie su nombre de usuario, su contraseña u otros detalles. Si cree que su cuenta se ha visto comprometida, póngase en contacto con nosotros de inmediato. Si es residente del EEE, la base legal de estas actividades de procesamiento de los datos es de nuestro interés legítimo para mantener la seguridad de nuestro sitio web, tanto para usted como para otros clientes, de conformidad con el art. 6 (1) (f) del RGPD.
+- \*\*Comunicaciones y mejora del servicio.\*\* Utilizamos su información personal para prestarle servicios de atención al cliente y mejorar nuestros Servicios. Esto es de nuestro interés legítimo para poder responder ante usted, así como para prestar servicios efectivos y mantener nuestra relación comercial con usted de conformidad con el art. 6 (1) (f) del RGPD.
+
+\## Cookies
+
+Al igual que ocurre con muchos otros sitios web, nuestro Sitio también utiliza cookies. Para obtener información específica sobre las cookies que utilizamos relacionadas con el funcionamiento de nuestra tienda con Shopify, consulte [[https://www.shopify.com/legal/cookies](https://www.shopify.com/legal/cookies "smartCard-inline") ]([https://www.shopify.com/legal/cookies](https://www.shopify.com/legal/cookies "smartCard-inline") ). Usamos Cookies para operar y mejorar nuestro Sitio y nuestros Servicios (lo que incluye recordar sus acciones y preferencias), así como para realizar análisis y comprender mejor la interacción del usuario con los Servicios (en nuestro interés legítimo de administrar, mejorar y optimizar los Servicios). También podemos permitir que terceros y proveedores de servicios utilicen Cookies en nuestro Sitio para personalizar mejor los servicios, productos y la publicidad de nuestro Sitio y otros sitios web.
+
+La mayoría de los navegadores aceptan las Cookies automáticamente de forma predeterminada, pero usted puede optar por configurar su navegador para que elimine o rechace las cookies a través de los controles de su navegador. Tenga en cuenta que eliminar o bloquear las Cookies puede afectar negativamente a su experiencia de usuario y puede hacer que algunos de los Servicios, incluidas ciertas características y funcionalidades generales, funcionen de manera incorrecta o dejen de estar disponibles. Además, es posible que el bloqueo de Cookies no impida por completo compartir la información con terceros, como nuestros socios publicitarios.
+
+\## Divulgación de su información personal
+
+En determinadas circunstancias, podemos divulgar su información personal a terceros con fines de cumplimiento de contratos, fines legítimos u otras razones en virtud de la presente Política de privacidad. Tales circunstancias pueden incluir las siguientes:
+
+- Con proveedores u otros terceros que prestan servicios en nuestro nombre (por ejemplo, gestión de TI, procesamiento de pagos, análisis de datos, servicios de atención al cliente, almacenamiento en la nube, cumplimiento y envío).
+- Con socios comerciales y de marketing para mostrarle publicidad y prestarle servicios a usted. Nuestros socios comerciales y de marketing utilizarán su información de acuerdo con sus propios avisos de privacidad.
+- Cuando usted indica, solicita o consiente de cualquier otro modo que divulguemos cierta información a terceros, como, por ejemplo, para enviarle productos o mediante el uso de widgets de redes sociales o integraciones de inicio de sesión con su consentimiento.
+- Con nuestras afiliados o de cualquier otro modo en el ámbito de nuestro grupo empresarial, en nuestro interés legítimo de dirigir un negocio con éxito.
+- En relación con las transacciones comerciales, como, por ejemplo, fusiones o quiebras, para cumplir con las obligaciones legales aplicables (incluso responder a citaciones, órdenes de registro y solicitudes similares), hacer cumplir los términos de servicio aplicables y proteger o defender los Servicios, así como nuestros derechos, los de nuestros usuarios y de otros.
+
+Hacemos públicas las siguientes categorías de datos personales y confidenciales sobre los usuarios por los motivos expuestos anteriormente en \_“Cómo recopilamos y usamos tus datos personales”\_ y \_“Cómo publicamos datos personales”\_:
+
+| Categoría | Categorías de destinatarios |
+| --- | --- |
+| \*   Identificadores como detalles básicos de contacto e información específica de pedidos y cuentas-<br>\*   Información comercial, como datos de pedidos, información de compras e información de atención al cliente.<br>\*   Internet u otra actividad de red similar, como datos de uso.<br>\*   Datos de geolocalización, como ubicaciones determinadas por una dirección IP u otras medidas técnicas. | \*   Proveedores y terceros que prestan servicios en nuestro nombre (como proveedores de servicios de Internet, procesadores de pagos, socios de cumplimiento, socios de atención al cliente y proveedores de análisis de datos).<br>\*   Socios comerciales y de marketing<br>*   Afiliados |
+
+No utilizamos ni divulgamos información personal confidencial sin su consentimiento o con el propósito de deducir características sobre usted.
+
+Con su consentimiento, compartimos información personal con el fin de participar en actividades de publicidad y marketing como se indica a continuación.
+
+\## Sitios web y enlaces de terceros
+
+Nuestro Sitio puede proporcionar enlaces a sitios web u otras plataformas online operadas por terceros. Si sigue enlaces a sitios no afiliados o que no están bajo nuestro control, debe revisar sus políticas de privacidad y seguridad, así como otros términos y condiciones. No garantizamos ni somos responsables de la privacidad o seguridad de dichos sitios, incluida la exactitud, integridad o fiabilidad de la información que se encuentra en ellos. La información que usted proporcione en sitios públicos o semipúblicos, incluida la información que comparta en plataformas de redes sociales de terceros, también puede ser visible para otros usuarios de los Servicios y/o usuarios de dichas plataformas de terceros, sin limitación en cuanto a su uso por nuestra parte o por la de terceros. Nuestra inclusión de dichos enlaces no implica, por sí sola, ningún tipo de promoción del contenido de dichas plataformas o de sus propietarios u operadores, excepto el divulgado en los Servicios.
+
+\## Datos de niños
+
+Los Servicios no están destinados al uso por parte de niños, por lo que no recopilamos de manera intencionada ninguna información personal sobre niños. Si usted es padre o tutor de un niño que nos ha proporcionado su información personal, puede comunicarse con nosotros a través de los detalles de contacto que se indican a continuación para solicitar su eliminación.
+
+A la fecha de entrada en vigor de la presente Política de privacidad, no tenemos conocimiento real de que “compartamos” o “vendamos” (entendiendo estos términos tal como se definen en la ley aplicable) información personal de menores de 16 años.
+
+\## Seguridad y retención de su información
+
+Tenga en cuenta que ninguna medida de seguridad es perfecta o impenetrable, por lo que no podemos garantizar una "seguridad perfecta". Además, es posible que la información que nos envíe no esté segura mientras esté en tránsito. Por lo tanto, recomendamos que no utilice canales inseguros para comunicar información sensible o confidencial.
+
+El tiempo de conservación de su información personal depende de diferentes factores, como, por ejemplo, si necesitamos la información para mantener su cuenta, prestar los Servicios, cumplir con obligaciones legales, resolver disputas o hacer cumplir otros contratos y políticas aplicables.
+
+\## Sus derechos
+
+Dependiendo de dónde viva, es posible que tenga algunos o todos los derechos que se enumeran a continuación con respecto a su información personal. Sin embargo, tales derechos no son absolutos, por lo que pueden aplicarse solo en determinadas circunstancias, lo que nos permitiría rechazar su solicitud en determinados casos y según lo permita la ley.
+
+- \*\*Derecho de acceso/conocimiento\*\*: Es posible que tenga derecho a solicitar acceso a la información personal que tenemos sobre usted, incluidos los detalles relacionados con las formas en que usamos y compartimos su información.
+- \*\*Derecho de eliminación\*\*: Es posible que tenga derecho a solicitar la eliminación de la información personal que conservamos sobre usted.
+- \*\*Derecho de corrección\*\*: Es posible que tenga derecho a solicitar la corrección de la información personal errónea que conservamos sobre usted.
+- \*\*Derecho de portabilidad\*\*: Es posible que tenga derecho a recibir una copia de la información personal que conservamos sobre usted y a solicitar su transferencia a un tercero, en determinadas circunstancias y con determinadas excepciones.
+- \*\*Derecho a cancelar la venta, el uso compartido o el envío de publicidad dirigida\*\*: Es posible que tenga derecho a solicitar que no "vendamos" ni "compartamos" su información personal o que optemos por no procesar su información personal con fines de envío de "publicidad dirigida", tal como se define en las leyes de privacidad aplicables. Tenga en cuenta que si visita nuestro Sitio con la señal de preferencia de cancelación del Control Global de Privacidad habilitada, dependiendo de dónde se encuentre, esto se tratará como una solicitud de cancelación de participación en la "venta" o el "uso compartido" de información para el dispositivo y el navegador que utiliza para visitar el Sitio.
+- \*\*Restricción de procesamiento\*\*: Es posible que tenga derecho a solicitar que detengamos o restrinjamos el procesamiento de la información personal.
+- \*\*Revocación del consentimiento\*\*: Siempre que dependamos de su consentimiento para procesar su información personal, es posible que tenga derecho a retirar dicho consentimiento.
+- \*\*Apelación\*\*: Es posible que tenga derecho a apelar nuestra decisión si nos negamos a procesar su solicitud. Para ello, puede responder directamente a nuestra denegación.
+- \*\*Gestión de las preferencias de comunicación\*\*: Podemos enviarle correos electrónicos promocionales y usted puede optar por no recibirlos en cualquier momento a través de la opción para cancelar la suscripción que está disponible en los correos electrónicos que enviamos. Si opta por no recibirlos, es posible que aún le enviemos correos electrónicos no promocionales, como los relacionados con su cuenta o con los pedidos que haya realizado.
+
+Puede ejercer cualquiera de estos derechos donde se indica en nuestro Sitio o al ponerse en contacto con nosotros mediante los detalles de contacto que se proporcionan a continuación.
+
+Sepa que el ejercicio de cualquiera de estos derechos no será motivo de ningún tipo de discriminación por nuestra parte. Es posible que necesitemos recopilar información de usted para verificar su identidad, como, por ejemplo, su dirección de correo electrónico o información de su cuenta, antes de proporcionar una respuesta sustancial a la solicitud. De acuerdo con las leyes aplicables, usted puede designar a un agente autorizado para realizar solicitudes en su nombre para ejercer sus derechos. Antes de aceptar solicitudes de un agente, le exigiremos que proporcione pruebas de que usted ha autorizado a dicho agente para actuar en su nombre. Asimismo, es posible que necesitemos que verifique su identidad directamente con nosotros. Responderemos a su solicitud de manera oportuna tal como lo exige la ley aplicable.
+
+\## Reclamaciones
+
+Si tiene alguna reclamación sobre cómo procesamos su información personal, póngase en contacto con nosotros a través de los detalles de contacto que se proporcionan a continuación. Si no está satisfecho con la respuesta que hemos proporcionado a su reclamación, dependiendo de dónde viva, puede tener derecho a apelar nuestra decisión poniéndose en contacto con nosotros a través de los detalles de contacto que se indican a continuación, o bien a presentar su reclamación ante la autoridad local competente en materia de protección de datos. Para el EEE, puede consultar [esta lista de las agencias supervisoras de la protección de datos]([https://edpb.europa.eu/about-edpb/about-edpb/members](https://edpb.europa.eu/about-edpb/about-edpb/members "smartCard-inline") ).
+
+\## Usuarios internacionales
+
+Tenga en cuenta que podemos transferir, almacenar y procesar su información personal fuera del país en el que vive. Su información personal también se procesará con personal y proveedores de servicios externos y socios de dichos países.
+
+Si transferimos su información personal fuera de Europa, utilizaremos mecanismos de transferencia reconocidos, como las Cláusulas Contractuales Estándar de la Comisión Europea o cualquier contrato equivalente emitido por la autoridad competente del Reino Unido, según corresponda, a menos que la transferencia de datos se realice a países que proporcionen un nivel de protección adecuado.
+
+\## Contacto
+
+Si tiene alguna pregunta sobre nuestras prácticas de privacidad o sobre la presente Política de privacidad, o bien si desea ejercer cualquiera de sus derechos, puede llamarnos por teléfono, enviar un correo electrónico a [biostevera@biostevera.com](mailto:biostevera@biostevera.com "‌") o ponerse en contacto con nosotros a través de la dirección Calle de Fernando el Santo 24, M, 28010, ES.
+
+A efectos de las leyes de protección de datos aplicables, y salvo que se indique explícitamente lo contrario, somos los responsables de los datos de su información personal.
+\# Tu carrito – BIES HOUSE
+
+[Seguir comprando]([https://bieshouse.com/collections/all](https://bieshouse.com/collections/all "smartCard-inline") )
+
+\## Tu carrito esta vacío
+
+[Seguir comprando]([https://bieshouse.com/collections/all](https://bieshouse.com/collections/all "smartCard-inline") )
+
+\## ¿Tienes una cuenta?
+
+[Inicia sesión]([https://bieshouse.com/customer\_authentication/redirect?locale=es&region\_country=ES](https://bieshouse.com/customer_authentication/redirect?locale=es&region_country=ES "‌")) para finalizar tus compras con mayor rapidez.
+
+\## Total estimado
+
+€0,00 EUR
+
+Impuestos incluidos. Descuentos y envío calculados en la pantalla de pago.
+
+PRODUCTOS BIES HOUSE QUE LLEGARÁN PRONTO:
+
+1. Batidos de proteína - Chocolate, Vainilla, Frutos rojos y un ultimo que está por ver, Todo ello endulzado con nuestra Stevia natural cultivada en España, no es E-960, es 100% natural y además tiene todas las propiedades de los esteviosidos de la planta. Esto hace que el producto sea único en el sector ya que no existe ningún batido de proteína endulzado de manera natural sin químicos.
+2. Té Matcha ceremonial con el kit del matcha completo, este té proviene de una empresa familiar Japonesa que lleva desde el año 1800 cultivando diferentes tés y matcha. Altísima calidad.
+3. Granola normal, de chocolate y posibilidad de doblar sabores con proteínas, esta granola está endulzada con nuestra Stevia natural cultivada en España, no es E-960, es 100% natural.
+4. Barritas de proteína 3 sabores con uno extra que será la mezcla, venta unitaria, en pack de 6 y en pack de 12. endulzados con nuestra Stevia natural cultivada en España, no es E-960, es 100% natural y además tiene todas las propiedades de los esteviosidos de la planta. Producto único que es un endulzante natural y no un edulcorante, aporta proteína y beneficios de la Stevia.
+5. Shaker: Shaker personalizado de BIES HOUSE.
+6. Café instantáneo: Dos sabores distintos, infusionados con nuestra Stevia…. Gran sabor.
+7. Tortitas de proteína infusionadas con nuestra Stevia.
+8. Siropes con stevia (negociando).
+9. Siropes con Ketchup (negociando).

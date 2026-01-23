@@ -1,0 +1,932 @@
+Transcripción
+22 de octubre de 2025, 8:09a.m.
+Pablo Sada ha iniciado la transcripción
+Pablo Sada 0:03
+Y no pinto nada.
+Yo, yo solo yo soy el Secretario, me encargo de mandar correos YY convocar y escuchar y aprender de de Luis, así que nada, eso adelante, o sea, yo creo que la reunión de hoy es para desatascar un poco estos meses que entre verano YY mucha ocupación han han retrasado el poder arrancar con.
+Luis 0:21
+No.
+Pablo Sada 0:28
+Con este proyecto que os presupuestamos hace unos meses, tanto por la vía de los GPTS como por la vía del posible desarrollo de software que necesitéis y que luego se Irán piliando conforme vuestra necesidad en caso de que lo consideréis, no, así que no sé. Luis si quieres matizar algo o si quieres refrescar algo, o o o Miguel Ángel.
+Miguel Ángel 0:45
+Uhm Uhm.
+Pablo Sada 0:53
+O si pasamos directamente a ver cómo encajar esto, formato, tiempos, calendario, etcétera.
+Miguel Ángel 0:59
+Sí, si quieres, si quieres abrir, había un Excel por ahí en el que había un resumen, si queréis abrirlo para refrescarlo simplemente 1 segundo.
+Pablo Sada 1:09
+El te refieres al presupuesto que os compartimos o al Excel de las o sea, al Excel de las sí, el el PDF de la oferta. Os lo compartimos.
+Miguel Ángel 1:12
+Sí.
+El el, el, ese en el que poníamos. Bueno, pues ya con el dinero, mira, podemos tirar por aquí o por allí. Esto tiene un presupuesto de aproximado de XY es t de I, o sea, el el dinero que hay, todo eso no, eso ya lo vimos el otro día.
+Pablo Sada 1:27
+Sí, perfecto, pues ahora mismo os comparto aquí.
+El presupuesto.
+Refrescarlo todo. Básicamente el el presupuesto que preparaban. Luis Ignacio bueno, que en el Fondo, Luis, no sé si quieres contarlo, tú y te voy bajando, que estoy aquí compartiendo la pantalla porque lo tenía abierto, pero es bastante intuitivo, en cualquier caso.
+Luis 2:00
+Sí, no, yo no quiero, o sea, yo lo que quiero yo, no. O sea, bueno, yo yo entiendo que nosotros estamos aquí porque porque el tema de los CMTS lo hacéis vosotros, os encargáis vosotros y porque beneval necesita algo que es más desarrollo, no que es lo que hacemos nosotros y por eso no. Yo, yo mi. Mi idea era simplemente que fuésemos directos al desarrollo.
+Pablo Sada 2:01
+¿Lo cuento yo?
+Miguel Ángel 2:14
+Sí, sí, yo creo yo.
+Luis 2:20
+Y viésemos cómo empezar con ver una solución que necesitéis empezar con una rápida y potente, la que mejor os venga y dale caña. Eso es eso es lo que eso es nuestra idea. Vamos con lo que venía yo a aquí en mente vamos, si no me contáis si nos volveros a a ajustar, que que es verdad que ha pasado mucho tiempo.
+Miguel Ángel 2:40
+No, no, no, si nosotros creemos lo mismo. ¿Quiero decir el tema del GPT Pablo, no el que el que iba a ponerlo en marcha y dices tú que Pablo no? ¿La empresa no iban a poner, íbamos a tener alguna licencia, alguna historia? No.
+Luis 2:55
+Pablo Sansón.
+Pablo Sada 2:55
+Luego, o sea, eso nada. Eso, eso. Miguel Ángel se ha quedado obsoleto. De hecho, si recordáis en las primeras reuniones estaba se conectaba también Pablo Martínez con nosotros, que era la persona que en teoría.
+Miguel Ángel 3:09
+Sí, no, pero no, no. ¿No me refiero a no me refiero al al Elías SS, no me refiero a que lógicamente, aparte de un desarrollo subual con IE, qué tal que alguna licencia de GPT teníamos que tener, dijiste alguna historia, pero ya para el propio desarrollo, no? Y para.
+Pablo Sada 3:16
+A Elias.
+Miguel Ángel 3:29
+No, no, Luis, no teníamos que tener para trabajar por la I. A desarrollo de soluciones, no tenemos que tener alguna licencia de I a.
+Pablo Sada 3:32
+Pues.
+O sea eso eso esos. Luis lo sabrá mejor. Yo creo que.
+Luis 3:35
+No, no, no, no, no. Eso sería para los que metes.
+No, tú tienes por un lado lo que son los GPTS, que eso es simplemente que tú tienes una licencia SLGPT de de teams, creo que es o de Enterprise, y con eso ya puedes hacer los GPTS que necesites. Para eso sí que necesitas una licencia SPT, pero para las para las para las soluciones no. Las soluciones de Código YY hacer lo que quieras básicamente, o sea que que no, yo creo que se ha quedado ahí un poco lo que comenta Pablo.
+Miguel Ángel 3:53
+Uh.
+Luis 4:04
+Se ha quedado absoluto lo que pudisteis hablar de de esa parte y ahí no hubo ni idea. La verdad de de cómo se habrá quedado la cosa.
+Pablo Sada 4:06
+Sí.
+Miguel Ángel 4:09
+Sí, pero.
+¿Pero estas soluciones?
+Pablo Sada 4:11
+Sí, Miguel Ángel, me me acabo de acordar, me acabo de acordar Miguel Ángel es que claro, esto han pasado muchos meses con el verano de por medio YY no, no recordaba cómo había sido el final de la historia cuando Pablo Martínez se da cuenta de que Elías no lo está comprando el mercado y en su proceso de reinventarse, una de las cosas.
+Que busca vender a las empresas es una gestión delegada de open. Ahí no, de chat GPT desde la creación de las cuentas, la administración de las mismas y dar soporte, pues de eso, de generar GPTSY. Demás, entonces, luego, cuando o sea, cuando nos enteramos que vosotros necesitabais, no solamente hacer algún GPT, que es que eso lo puede hacer, no, no cualquier.
+Mira, EH, y luego habrá GPTS que están bien hechos YGPTS, pero en el fondo hacen 1 G P t tampoco tiene muchísimo misterio y entonces lo que vimos es que vosotros necesitarais un ir un paso más allá, no con algo de desarrollo. Ahí es cuando recurrimos a a Luis y a su equipo, entonces al principio.
+Miguel Ángel 5:12
+Vale, vale, vale, vale, pero una una duda, esta solución software entonces no tiene. I a.
+Luis 5:20
+Este, sí, en principio sí va a tener lo que pasa es que por un lado están los GPTS, que es que tú puedas controlar alguna idea por por interfaz como por ser GPT. Vamos, y luego está el que nosotros tengamos nuestro servidor con nada, pues comías haciendo sus cosas y entregándoos los resultados, pero es distinto, es distinto, es distinto.
+Pablo Sada 5:21
+Sí, sí, es que.
+Miguel Ángel 5:29
+¿Ah, vale, vale?
+Vale, vale, vale, vale, vale, vale, no, no será por entender cómo funciona, cuál es la diferencia y cómo funciona. Vale, vale, vale, pues entonces entendido.
+Luis 5:47
+Vale, vale, no, no, pues pues nada, ahí podríamos haber refrescado. Mejor, pero vamos, que esa es la diferencia, un poco el tema de que se ha quedado obsoleto y luego el tema de a ver cómo, qué soluciones atacamos con vosotros de desarrollo y simplemente un poco ver ver cuál cuál os explica más ahora mismo para empezar a trabajar y yo empezaría con una.
+La atacaría, la solucionaría y si va todo bien seguimos con con más YY listo, no sé, no sé qué. ¿Os parece esto, entonces nosotros teníamos aquí apuntado que teníais el agente de análisis y filtrado de escuadras de almacén el el filtrado de propuesta de compra?
+Miguel Ángel 6:15
+¿Vale?
+David 6:25
+¿Vale?
+Luis 6:28
+El detector de caducidad de productos y proveedores, detector de kilos sospechosos, agenda de consultas comerciales, agente de consulta sobre catálogo de productos y ya está. Y ya está. Eso es lo que.
+Miguel Ángel 6:41
+Sí, yo creo, David, yo creo, yo creo que habría ahí lo que pasa, que todos los que ha dicho varios medio conectados porque lo del Descuadre es del día y caducidades, todo eso al final viene a ser del mismo sitio, digamos.
+David 6:53
+Sí.
+Miguel Ángel 6:54
+O sea, el stock gestión de stock te lleva a kilos sospechosos del día de Escuadres y con ello controlas las caducidades. O sea, eso es como un una ayuda a nivel almacén, que yo creo que quizás podemos empezar por ahí para no por no empezar, por lo que estoy yo trabajando Por otro lado con lo anterior, por ejemplo, que estamos implantando un CRMY, lo están usando a nivel comercial y demás, pues a los comerciales no les voy a calentar la cabeza.
+Luis 7:06
+Muy bien.
+Muy bien.
+Miguel Ángel 7:19
+De momento vamos a empezar con almacén que no lo usamos y que pueda ayudar mucho en calidad y en compras. Yo creo.
+Luis 7:20
+¿Mejor, mejor, poco, a poco vale?
+David 7:22
+Sí.
+¿Sí, a ver el tema de de escuadres de almacén vale? ¿Nosotros, al ser empresa alimentaria estamos obligados a llevar la gestión por lotes, vale? Entonces, cada vez que realizamos una venta realizamos la venta.
+Miguel Ángel 7:42
+Con un lote.
+David 7:42
+De un de un.
+Luis 7:42
+¿Pero, perdón, perdón por interrumpir David, perdón, Eh? Pablo Sada lo se puede grabar esto por favor, lo que está contando, David está grabándose. Ah, vale.
+David 7:45
+Dime.
+Está está grabando.
+Pablo Sada 7:51
+Lo lo lo estoy transcribiendo, pero si preferís grabarlo en vídeo, lo grabo en vídeo también.
+Luis 7:54
+Ah, no, no, no, no, no, sí, no, no, no. La transcripción perfecto, perdóname, perdóname, que no. No me he liado. Perdón, David, sí.
+Pablo Sada 8:00
+Genial.
+David 8:01
+¿Vale entonces el? ¿A ver, nosotros hacemos una venta por lotes de todas las unidades de producto que hacemos una lectura vale? Una vez que que va a salir el producto, siempre lo leemos como un supermercado, pero en vez de leer el código de barras del supermercado, leemos un código de barras un poco más complicado, que llevan un poco más de información. ¿Vale? Entonces eso va provoca.
+¿Que a veces se producen descuadres en almacén que llamamos, es decir, se descuadran lotes, vale? ¿Entonces por qué vienen esos descuadres? Vienen de los productos que no vienen directamente etiquetados de proveedor, es decir, los proveedores generalmente todos tienen preparados sus sus códigos de barras para que los lean en un supermercado, porque es digamos lo estandarizado, es decir, van contra super.
+De mercado y normalmente sus códigos de barras son unos códigos de barras simples que es el que lee el supermercado que lo único que identifica es producto. Qué pasa, que como para nosotros eso no es suficiente, etiqueta utilizamos una etiqueta de modo interno para para controlarlo. Entonces hay veces que, como esa etiqueta, la generamos de forma manual.
+Digamos, bueno, manual, totalmente manual, pues hay veces que hay errores. ¿Por qué? Porque el usuario, cuando mira el lote es un lote diferente al que realmente compra. ¿Imagínate que pone 2, 3, 4 y el trabajador lee 235, vale?
+Miguel Ángel 9:30
+Sí, bueno, si si la la causística de por qué se generan descuadre es casi que el informático, lo que hay que centrarnos es en qué queremos que nos saque de la base de datos para nosotros vigilar y ayudarnos.
+Luis 9:31
+Y David.
+David 9:39
+Sí, sí, entonces sí.
+Es que es que.
+Miguel Ángel 9:47
+No, no, pero.
+No, no, no, pero vamos.
+No, pero.
+David 10:05
+Sí.
+Luis 10:06
+Sí.
+Miguel Ángel 10:06
+Se me oye, no quiero decir, nuestro ERP tiene control de lotes, avisos por caducidad corta, etcétera, etcétera, pero lo que nunca un software va a prevenir son los errores humanos. ¿Existen errores humanos en lo que, como te dice David, yo tengo en mi casa 5 unidades con 5 lotes al final el lote es una matrícula asociada a un producto que con esa matrícula sabes qué caducidad tiene?
+Luis 10:18
+Por eso.
+Miguel Ángel 10:31
+¿Y cómo se hizo y qué día se hizo? Y por si hay una alerta sanitaria, bueno, si con eso es básico teniendo el lote y la caducidad sobra, eso ya a nivel de sanidad se controla así, ya está. Tengo 5 unidades con 5 caducidades y se equivoca 1 en la pistola, imagínate que lleva un cliente dos unidades y en vez de leer por ejemplo.
+David 10:33
+Incluso los kilos, muchas cosas.
+Luis 10:36
+¿Vale?
+¿Vale?
+Miguel Ángel 10:53
+Las dos unidades que pasan por la cita del Mercadona lee dos veces la misma en Mercadona, no pasa nada, nada, tú llevas dos botellas de agua, lee dos veces la botella del agua, te cobra dos botellas de agua. El ean se utiliza solo para identificar producto en, en nuestro caso, el ean lleva la información de esa matrícula con caducidad.
+Luis 10:59
+Sí.
+Ajá.
+Miguel Ángel 11:12
+Y necesitamos identificar el producto y su matrícula. Si el de la cinta se salta el Protocolo por el forro porque se lo saltan a veces, o se equivoca o lo que sea y lee dos veces la misma botella de agua, en mi caso salen dos botellas de agua, cobro bien dos botellas de agua, pero se me ha ****** el stock de 2 lotes.
+Luis 11:15
+¿Vale?
+Miguel Ángel 11:33
+¿Un lote se me ha ido a negativo porque tenía una botella de agua de un lote y han salido dos botellas de agua de ese lote y un producto que ha salido su botella ya de agua me dice, mi ordenador, mi RP, que sigue estando la botella de agua cuando ya no está porque ha salido por la puerta, me entiendes? Entonces eso lleva detrás un proceso de seguimiento humano porque el ordenador, adivino, no es, o sea, inteligencia no tenía ninguna igual que si.
+
+Luis 11:48
+Uhm Uhm.
+Miguel Ángel 11:58
+¿Esta causística de Descuadres, pues hay 2 o 3 más, como ha dicho David, a ojo humano, ven un número y a la hora de escribir?
+David 12:04
+No 11111, etiqueta que llega a la cinta que no se lee y pone en el lote de forma manual.
+Miguel Ángel 12:11
+Sí que hay temas causísticas, pero vamos a ti al final las causísticas para programarte, da igual, tú tienes que entender cómo funciona un poco a nivel de software para para ayudarnos.
+David 12:19
+Sí, claro, entonces lo lo lo que quiero decir es que como sí a ver la causística da igual y no da igual porque sí que luego lo que tú vas a buscar es que te proponga que el que te masque un poco hasta la solución, es decir, que te diga hasta lo que creemos que ha pasado. Ejemplo en el ejemplo que ha puesto Miguel de que se te van los dos lotes.
+¿Vale?
+¿Lo que lo que debe debe de interpretar llegado un momento, es esta, la tienes en negativo? Una unidad y esta se te está quedando en, es decir, como sí porque tú.
+Miguel Ángel 12:52
+Sí, pero bueno en en el caso que yo he dicho es difícil porque quedan cuatro unidades en positivo con una unidad.
+David 12:58
+¿Sí, pero pero tú terminas a lo mejor detectándolo cuando vendes todo ese lote empiezas a gastar otro lote y tú interpretas que no es normal que se te haya quedado una unidad de una y una unidad de otra en negativo cuando has ido haciendo cambios de lote porque lo normal es que rotemos el lote completo, me entiendes entonces?
+Miguel Ángel 13:02
+Sí.
+Sí, sí que que ese día no lo sabes, pero a los 7 días has vendido todo. El agua ha vuelto a entrar. Agua, has vuelto a vender el agua y se te ha quedado el lote colgado con una unidad, lógicamente que cuadra con el negativo.
+David 13:17
+Cuando hayas vendido.
+Exacto, y has cambiado, claro, y has cambiado de nombre.
+Luis 13:25
+YYY, vosotros tenéis, por ejemplo, un lote de qué, de 100 botellas de agua y de eso vais vendiendo vais sacando y de repente el problema es cuando hay, o sea, cuando eso no, cuando se han sacado.
+Miguel Ángel 13:32
+Sí, por ejemplo.
+El problema es cuando si si tengo 100 botellas de agua y vendo 101 es un problema y si vendo 99, en teoría es un problema porque el ordenador mi rp me va a decir, Oye, que tienes que vender una unidad que se te va a caducar. Pero claro es que físicamente no está porque viene de otro fallo, al final es un proceso de de cuadre de lotes.
+David 13:38
+A ver.
+Luis 13:42
+Vale, es un problema.
+¿Vale?
+Miguel Ángel 13:57
+Y con ese cuadre de lotes solucionamos el seguimiento de caducidades, que antes hemos mencionado como un caso de seguimiento de Caducidades. Las caducidades va asociadas a ese lote, claro el ERP. Yo saco un informe de caducidad corta, pero me sale un libro. ¿Por qué? Porque todos los lotes negativos me salen todos los lotes positivos que se van quedando, me salen y cuando hablamos de miles de productos.
+Luis 14:03
+Ajá.
+David 14:14
+Y lo.
+Miguel Ángel 14:19
+Pues al final es una causística que al día a día humano lleva mucho trabajo.
+David 14:24
+Sí.
+Miguel Ángel 14:25
+Es yo creo que es un caso que si consiguiendo encauzar el desarrollo tal la I a al final, pues eso es información, información. ¿Sabes lo que tiene que hacer con la información? Eso es lo que hay que intentar enseñarle y estar todos los días viéndolo. Una persona puede estar horas y la I a, pues va a tardar más.
+Luis 14:25
+¿Vale?
+David 14:37
+Sí, y luego, y luego, y luego el el y luego. El caso complicado, vale, es el el claro, el hemos hablado en el descuadre sobre el mismo producto, pero el descuadre puede estar entre 2 productos. Vale, es decir, recibo salmón ahumado y salmón ahumado con pimienta.
+Luis 14:43
+Vale, sale ahí que tiene que haber, de esos tiene que que vengan.
+Miguel Ángel 15:01
+Sí.
+David 15:01
+Vale, tengo bueno, bueno, bueno, perdón, recibo. Salmón ahumado, vale, y tengo también una referencia interna que es salmón ahumado con pimienta. El comercial vende salmón ahumado con pimienta. Se equivocan en el almacén, vale, y normalmente a ver, se equivocan. En el almacén, se equivocan.
+Miguel Ángel 15:26
+Chica en etiquetar salmón ahumado como con pimienta.
+David 15:27
+El.
+Juan Carlos Mora Medina 15:28
+Etiquetando en la entrada.
+David 15:30
+A ver el. El problema se pueden equivocar en en en el etiquetado de entrada y es a ver en en eso. En principio tenemos otros avisos, pero que que sí, que digamos que lo que los si es ya. Pero bueno, al final al final.
+Miguel Ángel 15:41
+No, no, pero, pero va lo mismo, va lo mismo.
+David 15:48
+Tendríamos el siguiente aviso, imagínate, hemos pedido para comprarle al proveedor salmón ahumado y el proveedor me manda salmón ahumado con pimienta. ¿Vale? Cuando eso sucede, el de almacén dice lo ve y si lo hace bien dice esto es salmón ahumado con pimienta y el etiqueta salmón ahumado con pimienta y da la entrada.
+Luis 15:58
+¿Vale?
+David 16:12
+Salmón ahumado con pimienta. ¿Almacén coge y dice, esto es almacén, pasa un albarán y en el albarán el proveedor que se ha equivocado? No, no, no.
+Miguel Ángel 16:22
+Pero te estás, pero ahora yo creo que te estás liando ya un poco, te está yendo un caso muy diferente.
+David 16:27
+No lo lo que te quiero decir es que tiene que interrelacionar entre productos por el lote, cuando se descuadra y proponer YY proponer similitudes. Sí.
+Miguel Ángel 16:34
+Sí, pero no hace falta.
+Sí, imagínate tú. Tienes salmón ahumado con un lote, salmón ahumado con otro lote y se equivocan y se equivocan y sacan.
+David 16:42
+No, pero, pero pero, pero de pero diferente producto.
+Miguel Ángel 16:46
+Sí, sí diferente producto, salmón ahumado y salmón ahumado con pimienta y se equivocan, YYY saco un salmón ahumado con pimienta del lote que tengo salmón ahumado entonces ahí es decir, hostia del lote que has sacado del salmón ahumado con pimienta no existe, pero tienes un ese mismo lote sí existe en el salmón ahumado, que es un producto del mismo proveedor. La descripción es similar.
+Luis 16:51
+Sí.
+David 17:03
+¿No tienes?
+Miguel Ángel 17:11
+A ver si se han equivocado, ahí ya podría hacer eso, es decir, a ver si se han equivocado.
+David 17:14
+Claro, porque a veces nos pasa eso. Os poco ejemplo de esa mano ahumado, pero a lo mejor con croquetas, con panco. Tenemos 20 tipos de de diferentes gramajes y, a veces se equivocan.
+Miguel Ángel 17:22
+Eso pasa o porque o porque la la claro, porque lo etiqueta mal, lo etiqueta mal el el que lo entra.
+David 17:30
+O lo o pasan las dos o lo etiqueta mal o lo pasa mal, me entiendes en.
+Miguel Ángel 17:37
+Sí, pero cuidado, que el el pasado.
+David 17:40
+A ver, lo tiene que detectar con el informe de diferencias, pero si si, si se saltase que sea un aviso también, es decir, te tiene que actuar entre el mismo producto. Imagínate en este caso al final la causística es similar a la que a la que tienes cuando es el mismo producto y tienes dos lotes diferentes que te diga, Oye, creo que te has equivocado, vale, creo que lo de este lote es este.
+Miguel Ángel 17:41
+Siguiente.
+David 18:03
+¿O?
+Luis 18:03
+¿Vale, YY esto? ¿Y esto esto cómo? ¿O sea, tenéis un informe que se pasa todos los días de de los lotes que se han vendido, no? O bueno, los lotes o las órdenes que que han habido. No lo digo por cuáles serían las fotos.
+Miguel Ángel 18:14
+No, a ver, a ver, tenemos una, tenemos una base de datos en SQL tenemos una base de datos en SQL, lógicamente en el que está registrado todo está registrado. Los lotes al final cómo entran y salen con albaranes de entrada y albaranes de salida.
+Luis 18:19
+¿Vale?
+Miguel Ángel 18:31
+O sea, entrando de una manera y salen de otra y con esas entradas y salidas, pues tú al final tienes todo esto.
+Luis 18:32
+Ajá.
+¿Vale?
+Miguel Ángel 18:38
+YYY claro, diariamente salen, no sé. 5000 líneas de albarán de salida, pues las 5000 líneas de albarán, pues es lo que te digo, se puede revisar, quiero decir al final.
+Luis 18:51
+Vale, entonces habría que sí.
+Miguel Ángel 18:51
+Cuando en su día lo comentamos, cuando en su día lo comentamos tú dijiste, me acuerdo que en lugar de ver informes del RP que implican tal que si podíamos tener un usuario de lectura de bases de datos SQL.
+Luis 19:03
+Sí, no, eso, desde luego, sería lo más, lo más ágil, sin duda.
+Miguel Ángel 19:05
+Que que que podemos por eso digo que que en lugar de informes de mi sistema es mejor trabajar contra la base de datos con un informe de lectura, tú al final solo necesitas leer porque no queremos que la I a ejecute y actúe. Queremos que que si queremos que que que ayude, queremos que ayude, que ese informe de no sé cuántas páginas.
+Luis 19:17
+No, no, no, no, eso, eso, eso por ahora sí, sí, sí.
+David 19:18
+Y por.
+Miguel Ángel 19:25
+Te asista para que al final sea mucho más el día a día sea más llevadero.
+David 19:27
+A ver.
+Las cosas, las cosas, las cosas que miramos, te las puedo decir yo, es decir, imagínate un producto que se va a negativo, imagínate que es un producto por peso, si tengo otro lote similar que ha entrado el el stock hace poco.
+Miguel Ángel 19:41
+Claro.
+David 19:45
+¿De con ese con ese mismo peso o 10 g arriba o abajo que hay veces que la etiquetadora, pues bueno, te te puede meter 111 diferencia, entiendes?
+Luis 19:53
+¿Vale, vale David, entonces por por preguntar, Eh? Por por entender que yo voy, como poco a poco aproximándome a a lo que creo que.
+Sí.
+David 20:08
+Y sencillo, parece ahora es que la la explicación, hacerte la la imagen mental es más complicado pero sencillo.
+Miguel Ángel 20:10
+¿Pues lo que pasa, que que?
+Que hay que claro es que es que es que hay que tener en cuenta que Luis es eso, es informático, hay que explicárselo. Sencillito y escueto.
+Luis 20:15
+¿Vale?
+Total total, desde luego, plan, como si, como si tuviese 5 años, sí.
+David 20:21
+Claro, a ver, duda.
+Miguel Ángel 20:22
+Como como empieces a como empieces a derivar y hacen esto y hacen lo otro en el almacén estás perdido, seguro.
+David 20:26
+No, pero claro, lo que yo te quiero decir es el. En el caso de lo que decíamos, el salmón ahumado y el salmón ahumado con pimienta 1 y el producto 1 y el producto dos vale producto 1 y producto dos en almacén damos de entrada el producto 1 con el lote a y luego se vende producto dos con el lote a.
+Y la descripción de producto a y de producto 1 y producto dos es muy parecida. ¿Entonces que me diga, oye, de producto dos, no deberías de tener, no tienes stock y has vendido, no crees que puede ser el stock del producto 1?
+
+Luis 20:48
+¿Vale?
+Miguel Ángel 21:04
+¿Cuál?
+Luis 21:04
+Vale, vale, pues mira entonces. Bueno, pues para empezar, para ver.
+David 21:07
+Ahora 1 segundo, que es que me ha salido una duda y se me va a olvidar, Miguel, podemos conectar con base de datos, pero el el stock no se guarda como tal en base de datos, tendríamos que generarlo.
+Luis 21:10
+Sí, sí.
+Miguel Ángel 21:18
+¿Sí, sí se sí se sí se guarda, Eh? Sí se guarda el stock, sí por sí por lote no lo sé, pero el stock sí por por lote creo que no, pero el stock sí. O sea, el stock sí, pero por lote creo que no, tal cual. El stock sí, porque lo estoy mostrando en en el CRM.
+David 21:22
+No, tú, lo que.
+Por lo que no.
+Entonces, a lo mejor tendríamos que forzar una tarea. A lo mejor tendríamos que forzar una tarea que sacase el stock para que se analizase contrase.
+Miguel Ángel 21:39
+No la no. Yo creo que él puede hacer mucho más rápido, o sea él, él, él por base de datos, puede revisar todas las entradas de un lote y todas las salidas. Creo quiero decir con.
+David 21:54
+¿Vale, vale?
+Miguel Ángel 21:55
+Que no tienes que estar tirando de district para nada. Yo creo que no hay que generar, es como un informe de trazabilidad, o sea, la I a lo que yo creo que haría ser cruzar informe de trazabilidad muerto 1 detrás de otro o algo así.
+Luis 22:06
+Sí, o sea, yo lo que me estoy imaginando ahora mismo es un poco que coja todas las noches y se meta, pues vaya, por todos los albaranes de salida. Igual en la entrada, vaya que pasa eso no lo sé. No habría que verlo y que y que vaya. Básicamente orden por orden, literalmente es la B, tenéis una serie de casuísticas.
+Miguel Ángel 22:18
+Sí, a ver tenemos.
+Claro.
+Claro.
+Luis 22:27
+Como la que me que me estáis narrando de que si el lote puede estar descuadrado, que si no sé qué o que hay 1 kg sospechoso, todo eso, eso lo lo, lo lo tenemos todo muy bien bajo tierra y De hecho os voy a pedir un documento, el que os paréis y penséis muy bien en todas las posibilidades que pueden pasar, que hagáis memoria de último año.
+David 22:44
+Sí.
+Miguel Ángel 22:44
+Sí, con lo suyo, ahí. Ahí es cuando ahí deberíamos nosotros pasarte esos informes que dice David cómo capturas, aparte de escribirte, pues pasa esto, pasa lo otro con nuestros informes del RP, podemos ayudarte a que lo entiendas.
+Luis 22:55
+Sí o sea.
+Aquí es muy importante también que hagamos un poco. Trabajamos aquí en equipo, vale y vosotros paráis todo un poco penséis cómo son las casuísticas, cómo funciona. El último año lo pongáis por escrito ya ordenado. O sea, que vosotros lo tengáis muy claro. Y a partir de ahí ya podemos empezar a a construir YYY, darle tener la solución preparada.
+Miguel Ángel 23:18
+Sí, pero que al tener una cosa que entienda al tener un usuario de lectura es lo que yo creo, por ejemplo, mi R p a 1, informe que se llama cuando al final tú tienes que indagar algo de este caso, un poco complejo. ¿Miras un informe de trazabilidad que qué significa? Pues miras todas las entradas y todas las salidas de un producto y un lote.
+¿Eso es lo que vas a hacer tú, pero una detrás de otra, no? ¿A nivel interno, entiendo rastrear todas las entradas y salidas del lote y dice, pues han entrado 80 y han salido 79 y se ha quedado ya atrás este lote y este otro se han salido 81, ahí hay 80, no? ¿Tú lo irás rastreando con esa tarea?
+Luis 23:42
+Sí.
+David 23:53
+Sí.
+Luis 23:55
+Sí, yo bueno, yo había pensado inicialmente, pero porque no tengo ni idea, vosotros aquí sabéis mejor que yo hacerlo con los albaranes, pero vamos, que que si no lo hacemos con con los lotes, lo único que no sé si puede acceder o no con la base de datos o con el con la lectura de de usuario, no.
+Miguel Ángel 24:11
+A ver los lotes. Mira ahí existe a nivel de tabla. ¿Tienes tabla de albaranes que son las cabeceras de los albaranes?
+Luis 24:18
+¿Vale?
+Miguel Ángel 24:19
+Las tablas de las tablas de líneas de albarán son las líneas las que habla del producto precio y 200 campos más sin lote y relacionado a esa línea de albarán, al final tienes la tabla línea, albarán, lote en el que relacionas un producto con un lote con una línea de albarán, o sea que con esas 3 tablas tienes todo.
+Luis 24:27
+¿Vale?
+Miguel Ángel 24:39
+Con esas 3 tablas enlazas todo.
+Luis 24:39
+Sí, vamos en en realidad con la última, con la con la última tienes todo y ya puedes volver a las otras dos.
+Miguel Ángel 24:43
+No sé, no sé si tendrás todo, pero vamos, te sí rastrear todo ahí.
+Luis 24:45
+No, bueno me refiero, poder, o sea, que puedo acceder a las que puedo utilizar las otras dos cuando necesite información, básicamente sí.
+Miguel Ángel 24:51
+Sí, las otras dos para decir, pues esto pertenece hasta albarán, que es la única duda, es decir, de cara a informar al ser humano en este albarán este producto se ha ido. Míralo, yo qué sé.
+Luis 24:54
+¿Vale?
+¿Vale, vosotros, o sea vosotros, cómo lo revisáis cuando lo hacéis, en la que la persona que esté mirando eso cómo lo hace?
+Miguel Ángel 25:05
+A través de informes.
+David 25:05
+A ver, no se, no se mira, no se no se no se miran todas las líneas a ver, ese es 1 de los problemas que tenemos que no llegamos a a a sacar informes de caducidad YY no, pero es no llegamos a sacar los informes de caducidad porque tenemos muchos descuadres cuando cogemos y sacamos un informe de algún producto que entendemos que se han podido.
+Miguel Ángel 25:17
+No de de los cuadres.
+David 25:30
+Nos empezamos a encontrar un montón de causísticas y entonces de ese producto concreto empezamos y las empezamos a arreglar. Es decir, ahora mismo tenemos muchos productos que los tenemos descuadrados.
+Miguel Ángel 25:38
+Aquí para para que no se descuadre lo que habría que hacer, es diariamente ver los descuadres, que no se hace porque da faena que no da tiempo a hacer.
+Luis 25:46
+Claro, claro, no, no, si la la gracia, vamos a intentar.
+Miguel Ángel 25:48
+Porque una vez que no hay descuadre, ya no tienes que mirar el informe de Caducidades porque sale solo.
+Luis 25:52
+¿Oye, y Miguel Ángel, un cómo es factible? ¿O tiene sentido montar, aparte de que día a día se lea todo para que empiece ya a pillarse todo? Ir al pasado YYY buscar todas las que hayan podido ir mal. Lo digo por si os sirve para.
+David 26:12
+¿El qué, el qué?
+Luis 26:12
+¿Para hacer una gran, para hacer una gran reorganización, por decirlo así y que todo eso que tenéis, todo ese, todo ese caos que tenéis por por ahí, como pues rulando no? Pues ver si se puede adaptar un poco y veo por por si os aporta valor a vosotros, nada más sabes mirar al pasado, ordenar un poco, montar un proceso para ordenar el pasado. Y luego aparte cogerles el presente al futuro y todos los días. Revisar.
+Miguel Ángel 26:13
+No, pero sí dice que si aparte.
+Bueno, a ver, realmente yo creo que es el mismo proceso, prácticamente en 1 te vas a leer las líneas de hoy, o sea tú tú el con el mismo software, puedes rastrear el pasado y el presente. ¿Por qué? Porque cuando lo tengas funcionando vas a estar rastreando las líneas de salida de hoy y revisando para atrás cómo está el tema para saber.
+Luis 26:37
+No sé si me explico.
+Miguel Ángel 26:58
+Y para mirar el pasado solo tienes que poner que que empiece a rastrear el 1 de enero.
+Luis 27:03
+Sí, no, no, no decía, decía por si queríais montar un poco de un especie de informe general desde todos los errores que han habido y ver si los puede solucionar en el pasado aparte.
+Miguel Ángel 27:10
+Sí, sí, no, pero si si, cogiendo cogiendo ciertos productos que hayan fallado. Hoy te van a salir muchos distintos errores. Al final los errores son repetitivos. No hay 200 casos de errores. Hay, no sé, imagínate 8 o 10, pero se repiten en el tiempo.
+Luis 27:15
+¿Vale?
+Vale, o sea, que no vale.
+David 27:21
+Sí.
+Luis 27:22
+¿Sí, y que los errores ya y ya os los habéis comido, aparte de los errores, no? ¿O sea, ya, ya están, vale, vale, vale la maquinaria? Sí.
+Miguel Ángel 27:28
+Sí, más hombre nunca se puede decir, nunca se puede decir nunca, pero 99.
+Luis 27:33
+Sí, vale, vale, fenómeno. Pues, pues muy bien. Sí, sí, sí, lo único.
+David 27:35
+Sí.
+Miguel Ángel 27:38
+Esa es la idea.
+¿Entonces, qué quieres que te hagamos? Un un documento, por ejemplo, con esos casos de errores.
+David 27:43
+Iba a decir 1 segundo, el que Miguel que dices que luego el de caducidad, no haría falta el de caducidad, luego lo que no, no, no, a ver. No, no, no va de la no, del va de la mano, pero ya aprovecho para comentarlo. El de caducidad sí que haría falta, porque digamos que lo que te va a ir proponiendo es en función de las fechas de caducidad de los productos que tienes. Este vas mal en la venta, se te está quedando, se te va a quedar.
+Luis 27:44
+Sí.
+Aprovechad, Aprovechad.
+Miguel Ángel 28:06
+Sí.
+David 28:07
+Para para reaccionar antes de que sea tarde. Es decir, si yo sé que vendo, claro, si yo sé que tengo.
+Luis 28:11
+¿Es eso es brutal, Eh? O sea eso para vosotros os va a suponer un ahorro de vamos, o sea, brutal.
+David 28:17
+Sí es, si yo si yo sé que tengo esta tendencia de venta y vendo 10 a la semana y tengo 6000 y caduca en 20 de días, pues se me va a caducar, entonces puedo, dime.
+Miguel Ángel 28:18
+Sí, bueno sí.
+Luis 28:29
+¿Oye y y? ¿1 1 pregunta, sí, perdóname macho David, que no me va por interrumpir, EH? ¿Que es que cree que ha sacado que os quería preguntar, vosotros tenéis algún tipo de?
+Miguel Ángel 28:29
+Sí.
+David 28:34
+No, no, no.
+Luis 28:41
+Tenéis algún algún sitio donde donde descansen todos los datos de los procesales de lo que está pasando, por ejemplo, predicción de stock, predicción de de errores y bueno, YYY aparte de lo que vamos a hacer hoy, lo digo por por por ver si de alguna manera podéis sabes que que al final.
+Miguel Ángel 28:59
+A ver el.
+El es.
+No te voy a decir que el software tiene un módulo interno, le voy a repetir un módulo de previsión, o sea, propuestas de pedido de compra en esas propuestas de pedido de compra sí que hace su previsión de que tengo que comprar, o sea, esa parte sí la tiene trabajada.
+David 29:09
+Propuesta de pedido, exacto.
+A ver con con, con, con, con eso, digamos que es con lo que vamos regulando, es decir, la persona de compras como ve los stocks, porque va teniendo las propuestas de pedido por proveedor y esas las revisa prácticamente todos los proveedores a la semana como, digamos el 90% de los proveedores, los los ves todas las semanas, entonces, si en 1 b 1 stock desórbitado de una cantidad.
+Luis 29:34
+¿Vale?
+David 29:39
+Es es el que dice, Oye, que puedo tener este problema, pero es.
+Miguel Ángel 29:43
+Claro.
+Luis 29:44
+Vale, vale, no lo digo por si, porque.
+David 29:45
+Pero, pero claro, pero, pero el de compras sabe que tiene tanta cantidad, pero no sabe qué caducidades tiene.
+
+Miguel Ángel 29:50
+A ver el rp. Lógicamente ha trabajado esa.
+David 29:53
+No sabe ni si están rotando mal el producto.
+Luis 30:03
+Ajá.
+David 30:09
+A nivel de lote, el el el 90% es es el lote.
+Luis 30:12
+¿Vale?
+Miguel Ángel 30:12
+El ERP lógicamente, pues al final tú sabes que 1 e r p pues programan lo que quieran y han programado lo que vende. ¿Qué vende? Proponer pedidos de compra, poder planificar tus compras. ¿El módulo de fallos este no lo tienen programado, me entiendes? Ni trabajan con él.
+Luis 30:29
+Sí, no lo sí, perfecto. Lo decía por si no sé. ¿Habéis pensado en algún momento en en modernizar ahí YY tener un poco todo ese tema más? ¿Pues más controlado, pero al dedillo, o sea, es milimétrico para para para ir eficientando simplemente y que y que vayáis? Pues.
+¿Bajando un poco todos esos costes que suponen no tener el stock, o sea, tener stock de sobra tener sabes? ¿Bueno, lo típico, como como como intentar hacerlo más que igual ya lo tenéis así, Eh? No digo que que no sea así, pero intentar semejaros cada vez más a Amazon, por ejemplo, y que y que sea todo más automatizado, medido y controlado. ¿Lo digo por por nada, EH? Por si por si os aporto la idea, nada más, o cómo como a ver cómo estáis con eso.
+David 30:53
+A ver, lo lo, lo lo.
+Sí, a ver, al final.
+Luis 31:14
+Nada más, aparte de lo que os montemos nosotros.
+David 31:15
+En la en la en la automatización de la rotación y todo eso a ver es que el el tipo de almacén es más complejo, por ejemplo en congelado, que es donde a veces peor se rota el producto en congelado. No hay almacenes inteligentes que soporten temperaturas de congelación.
+Luis 31:29
+Claro.
+David 31:36
+¿Me entiendes? Porque suele ser un un inconveniente. La electrónica, con 1. − 20°.
+Luis 31:36
+¿Vale?
+¿Vale, vale?
+David 31:43
+¿Entiendes? ¿YYYY no y no tienen soluciones porque no las fabrican en en masa, me entiendes?
+Miguel Ángel 31:49
+Sí, luego a nivel a nivel, a nivel robótica, en almacén y demás, tenemos infinitos tamaños, formatos. Quiero decir que no hemos metido, no tenemos ni un brazo asistido de robot para encajar jamones en cajas y fíjate que que eso ya no es tan difícil, pero tampoco lo no son capaces. A nivel hardware no son capaces.
+Luis 32:10
+Claro, no, no, hardware está mucho peor. El software, desde luego, sí. Sí es, es mucho más difícil aparte. Total, vale, no era por por si de repente podíamos ver ahí cómo hay de la sacie y entrar un poco eso y minimizar. Pero bueno, da igual no me no me quiero ir aquí a al al infinito.
+David 32:10
+A ver.
+Sí.
+Sí.
+Sí, a ver para para, te explico. Para para para que te hagas una idea. Yo soy ingeniero electrónico y la parte que más me gusta es la automatización industrial. Es decir, estoy deseando poder hacer algo en ese sentido. Lo que pasa es que sí que es verdad que cuando coges y te pones a analizarlo al dedillo.
+Miguel Ángel 32:26
+A ver, nosotros un módulo.
+Luis 32:35
+¿Vale?
+Es la movida, no, no me imagino.
+David 32:44
+Es es, no es cajas de muchos formatos, lotes muy pequeños. Fíjate si el en en en ese punto.
+Luis 32:51
+U.
+Miguel Ángel 32:55
+¿Sí hay, hay veces hay veces que entra un producto que es esto esto, o sea, te entra una unidad? Sí, y esto es salsa coreana de curry amarillo y viene una unidad y se vende una unidad y otras veces viene un palé lleno de cajas.
+Luis 33:02
+¿Qué es eso?
+David 33:05
+Y eso mira.
+Y no, no. ¿Y cómo la cómo, la y cómo la etiquetarías?
+Miguel Ángel 33:13
+De culo.
+Luis 33:13
+Ya.
+David 33:14
+En el culo.
+Miguel Ángel 33:15
+Para que no para que no veas la etiqueta por aquí que molesta.
+David 33:17
+Claro, es decir, ya ya tienes que girar el el el recipiente para pegarse en el culo. ¿Por qué? Porque tiene que interpretar que no lo puedo pegar. Donde está la etiqueta porque la etiqueta es lo bonito y si se lo están vendiendo a una tienda ya no lo puede tal o o tapo información sanitaria que no puedo tapar.
+Miguel Ángel 33:24
+Hasta luego.
+O incluso, o o, o incluso eso es eso es.
+David 33:38
+Es que se nos complica en en eso, entonces nosotros nuestro trabajo para conseguir que esa parte es con el proveedor y que nos venga mejor etiquetado, pero también imagínate un proyecto que tenemos, que tenemos que quesos artesanos, pues explícaselo al al Cabrero, que tiene cabras y hace un queso.
+Miguel Ángel 33:52
+¿El proveedor?
+Luis 33:56
+Ya, ya, ya vale, vale, vale, no, no, pues culpa mía, culpa mía que.
+Miguel Ángel 33:57
+Claro, quiero decir, pero vamos, que el módulo necesitamos este módulo de revisión de escuadres de stock, incluso como dice David, eso del seguimiento de la caducidad está muy bien porque es más fácil casi el seguimiento de caducidad que el de escuadre de stock. Una vez tienes hecho una cosa.
+David 34:10
+Sí, 111. Una vez que esté lo otro es un pasito utilizando esto muy sencillo también.
+Miguel Ángel 34:16
+Por eso yo digo que que necesitamos enfocarnos aquí, inicialmente yo creo que es lo más importante porque hay de las de los 6 casos que has dicho, 3 van aquí y los vendedores lógicamente es de **** madre, pero como los llevo atascados con otras cosas que es ya ves tú que 1 C R M sin I a solo el CRM.
+Luis 34:25
+Muy bien, muy bien, perfecto, perfecto.
+¿Vale, vale, vale, vale, no os preocupéis, no os preocupéis, vamos a culpa mía, que me he ido ahí un poquito al horizonte a pensar en en en en tal se me ha ido, vale? Pues vamos con esto, que además es claramente lo que lo que primero va a a tener efecto y tal, pues si os parece bien aquí es simplemente que me pongáis un poco esas casuísticas.
+Miguel Ángel 34:35
+Que registres lo mínimo y estoy ahí trabajando en ello.
+Y sí.
+Luis 34:58
+¿Y que me pongáis un poco cómo lo hace la persona que cuando lo revisa cómo lo hace, es decir, dónde lo mirabas? Es verdad que no van a estar estos informes, pero bueno, lo simulamos con hacemos juegos que.
+Miguel Ángel 34:58
+Ajá.
+Sí.
+¿No, pero no nos va a venir, nos va a venir bien porque dado el momento que imagínate, no te pones tú a trabajar YY pueda pasar que digas Miguel, coño, esto dónde coño sale? ¿Podemos consultar al a la A los ingenieros del ERP? ¿Oye en el informe este sale esto, esto es base de datos, cómo coño lo miro, me entiendes?
+David 35:24
+Muy bien.
+Luis 35:26
+Claro, claro.
+Miguel Ángel 35:26
+Por si acaso que al final la base de datos medio es intuitiva, porque yo el CRM al final se ha montado un software específico con un usuario de lectura y me he traído al CRM la información que he querido.
+Luis 35:37
+¿Sí, no te preocupes, porque en cuanto al CRM, si nos dan accesos de lectura y nos dicen un poco, cómo son las tablas? No creo que debería de, o sea, creo que podríamos manejarnos con eso. ¿Eh? ¿O sea, no, no te preocupes mucho por eso, y si no, pues oye, nos pones en contacto y les preguntamos, pero?
+Miguel Ángel 35:50
+Vale, sí, sí, no, no. Es lo que te digo, que si medio me he apañado, yo, que llevo 18 años desde que terminé la ingeniería informática o o o 1514, llevo 14 sin programar porque sí que al principio programaba en en, en navision, en Business Center.
+Luis 35:58
+¿Y no has hecho nada de informática?
+*****, mi Ángel macho, pues tienes que tienes que tío, tienes que tienes que ponerte a programar, EH? ¿Porque ahora, o sea, te haces no, no, de verdad EH? No es, o sea haces unas cosas que vamos solucionarías y con poco esfuerzo haces mucho que bueno, que ya si te esfuerzas mucho, pero bueno, simplemente por por eso, por picarte un poquito, pero vale, pues hacemos eso. Si os parece bien, simplemente que que hagáis un poco ese ejercicio.
+De pensar en en en esas casuísticas y en cómo lo admiraríais o qué comprobaríais o qué haríais en esos casos para que os imagináis un poco qué es lo que queréis que os diga, la I a, porque yo un poco lo que me estoy imaginando es que vaya un poco caso por caso que tenga todas esas casuísticas y que tenga también todos esos, oye, si pasa esto, pues miras aquí, miras allá haces asá y luego pues.
+¿Coges y haces un informe, YYY lo y lo pasas por ahí, sabes entonces?
+Miguel Ángel 36:56
+Sí.
+Bueno, pues el el, el, el más experto vigilando eso es David, yo yo sé algo, pero David es el que más está siempre haciendo eso.
+Luis 37:05
+O sea, que el el, el marrone, David.
+David 37:08
+Nada, no, no, no, no, no es marrón.
+Juan Carlos Mora Medina 37:09
+El marrón va para David.
+Luis 37:12
+¿Vale, vale?
+Miguel Ángel 37:13
+Hombre, no, no es marrón porque le puede desatascar al jefe de almacén también un rato grande.
+Juan Carlos Mora Medina 37:16
+Total.
+Luis 37:18
+No, no, esto esto de verdad, o sea, puede aportar un valor brutal, o sea, como como lo consigamos. Esto que funcione bien, que yo espero que sí, pero nunca. Yo nunca digo que estoy cien por cien seguro de ese proyecto, porque nunca lo sabes del todo.
+David 37:22
+Sí, sí.
+Miguel Ángel 37:29
+Pues nuestro nuestro rp lo tienen empresas como la nuestra, a lo mejor tiene en España.
+Luis 37:35
+¿Vale?
+Miguel Ángel 37:36
+Es decir, que si conseguimos esto luego lo puedes revender por ahí.
+Juan Carlos Mora Medina 37:37
+Qué bueno.
+Luis 37:39
+Pues mira muy bien, muy bien, muy bien, pero.
+Miguel Ángel 37:41
+Eso, eso ya te ayudo, yo que eso se me da mejor que programar que eso sí me acuerdo y dije.
+Luis 37:45
+Oye, pues pues, luego si sale bien y todo si queréis hacer un un partner. Si por ahí bueno pues oye adelante adelante que además ya me gusta trabajar con gente, o sea que fenomenal, pero, pero bueno, vamos, vamos por esto. Os parece bien, siempre sabrás casuísticas y saber un poco de dónde leeríais, qué o cómo solucionaríais cada una.
+Miguel Ángel 37:52
+Bueno.
+Luis 38:04
+Y así ya, pues un poco, podemos empezar a pensar en ese pipeline para que todas las noches procese y os llegue un poco ese mail con con todos los problemas.
+Miguel Ángel 38:09
+Yo, yo mi.
+Correcto, mi mi duda, mi duda es, o sea, no, no hay problema. No por porque porque haya muchos productos, lotes diarios y eso no es problema no de procesamiento, eso.
+Luis 38:20
+No, no, eso no te preocupes porque ahí lo que hacemos es que lo ponemos a funcionar en paralelo ponemos por cada 1, imagínate 500 agentes a la vez y ya en unas pocas pasadas se lo han, se lo han ventilado en media hora como mucho. O sea que no es que ellos, lo bueno es que no es como nosotros, que tenemos que ver es todo secuencial, ellos puedes construir los ejércitos que quieras, obviamente que un.
+Miguel Ángel 38:35
+Vale, vale, vale, vale, vale.
+Luis 38:45
+¿Limitado por el cómputo que que puedas darle pero pero no te preocupes, porque eso no, no nos comemos lo que haga falta, o sea que es un problema, vale?
+
+Miguel Ángel 38:48
+Vale, vale, vale.
+¿Okay, vale, sí, que no es que no se monta porque por ejemplo, 1 R p tradicional, tú sacas un informe y a veces que tarda porque es una base de datos transaccional que está montada, justo transaccionalmente y los informes ya sabes cómo salen de un cristal Report o cualquier historia de esas va poco más que lineal, como un ser humano, no?
+Luis 39:05
+Ya, claro.
+Claro, claro, sí, no, no. Pues esto, hombre, espero, o sea, igual aquí me estoy colando y resulta que sí, que en el RP tenemos que hacer lo que es. No sé qué historia, pero vamos. Yo espero que que si nos dan un un permiso de lectura y nos dejan ilimitado leer lo que queramos cuando queramos, pues que cada 1 de los agentes por su lado se vaya leyendo, se vaya haciendo todo lo que tenga que hacer YY vaya.
+Añadiendo todos a un informe general que cogerá 1 final y te lo redactará YY listo y listo.
+Miguel Ángel 39:39
+Vale, sí, mira. Hoy, por ejemplo, por darte un número te voy a decir los productos que han salido hoy. Por ejemplo, cuántos se analizaría hoy en el caso del que analiza el.
+Luis 39:43
+¿Vale?
+O sea, productos. ¿Te refieres a pedidos o?
+Miguel Ángel 39:49
+No te voy a hablar de de productos distintos pedidos, ahí habrá menos, podría decir, pues hoy han salido productos distintos que que son casos de productos que se pueden descuadrar. O sea, si tú tienes el almacén cuadrado cien por cien, ayer se pueden descuadrar los productos que salgan hoy no los que no han salido si están quietos no se no hay problema.
+Luis 39:51
+¿Vale, vale?
+¿Vale?
+Miguel Ángel 40:09
+Un momento que voy a mirar aquí, que lo baile.
+Segundo, lo digo para que te hagas una idea.
+Luis 40:24
+Nada, nada, no te preocupes.
+¿Oye, y al GPT qué pasa, que no estáis dando nada o qué?
+Miguel Ángel 40:34
+¿Pepetes dices?
+Luis 40:35
+Sí, sí, no, no. No es por vendéroslo, Eh es por o sea porque *****, es que os puede aportar un. Muchísimo, muchísimo.
+David 40:43
+A ver, yo, yo, yo, yo, yo.
+Juan Carlos Mora Medina 40:44
+Yo, yo sí que en el en el G P t a mí me gustaría que se incluyesen varias cosas que supongo que por ejemplo en las GPT sí que están y en el Elias, que es el que estamos trabajando nosotros, no por ejemplo el en YOUTH.
+Miguel Ángel 40:58
+No, pero que Elias Elias no existe olvídate de Elias.
+Juan Carlos Mora Medina 41:02
+Bueno, yo en GP test.
+Luis 41:03
+¿Utilizáis, Elías, todavía o o no?
+Miguel Ángel 41:05
+No.
+Juan Carlos Mora Medina 41:05
+No, no, muy poco, pero sí que era para alimentarlo un poco utilizar alguna I a privada, sobre todo por el tema de.
+Luis 41:10
+¿Vale?
+Pues no.
+Miguel Ángel 41:13
+90090034 productos distintos han salido hoy.
+Luis 41:17
+Juan Carlos pero no, perdón, 930 y vale, pues nada, nada, ningún, ningún problema.
+Miguel Ángel 41:20
+34.
+Eso no es que lotes, a lo mejor hay que lotes, a lo mejor hay 4000.
+Luis 41:28
+Vale, vale, nada, nada, no os preocupéis, eso. Eso lo y si no mira, y si es que al final en todos los proyectos que hacemos siempre, siempre se complican porque pasa.
+Miguel Ángel 41:35
+Juan Carlos, lo que lo que quiere Juan Carlos al final, si es algún gpt privado, dices tú lo que quieres es un gpt privado.
+Juan Carlos Mora Medina 41:40
+Exacto, sí, al final es utilizar poder, compartir información y que quede de manera privada, que no se que no salgan los datos realmente porque, y además yo utilizo mucho el el envío de archivos para que los lea y a partir de ahí preguntar o o estudiar lo que yo quiero hacer. Por ejemplo, yo lo utilizo mucho con power.
+David 41:41
+A ver el.
+Ah.
+Es que.
+Luis 41:50
+Que no sabemos de de dónde.
+Vale, vale, pero.
+Juan Carlos Mora Medina 42:04
+DRBI sí que necesito ejecutar una fórmula con lenguaje tags y yo le pongo, este es mi mi modelo de datos donde tengo estas columnas. ¿Le explico un poco cómo está construido? A partir de ahí quiero sacar la media de no sé qué, no sé cuántos, y qué y claro, yo le estoy compartiendo información.
+Es en mi tema el poder compartir archivos, poder enviar audios, poder obtener resúmenes de informes, que eso de power by que eso nos nos interesaba también a nivel automatizar YY agilizar los, lo que es el estudio de un informe ya ya hecho.
+Luis 42:26
+Sí, no, pero, pero mira Juan Carlos.
+¿Vale, vale?
+David 42:36
+A ver.
+Luis 42:36
+¿Pero pero, pero esto es?
+¿Pero estáis?
+¿Estáis pero?
+Juan Carlos Mora Medina 42:45
+Esas esas eran también inquietudes.
+Luis 42:47
+¿Pero estáis utilizando el chat GBT teams, por ejemplo, o premium? ¿Estáis pagando?
+Juan Carlos Mora Medina 42:50
+Todavía no, todavía no estamos utilizandolo.
+Miguel Ángel 42:52
+No usamos nada, yo creo.
+Luis 42:53
+¿Vale, pues esto?
+Juan Carlos Mora Medina 42:54
+Yo utilizo exag PT, pero claro, en cuanto el el el cualquier usuario tiene, pero en cuanto le meto un archivo a los 5 minutos ya estoy fuera, ya no me da más respuestas.
+Luis 43:00
+¿Vale?
+Vale, vale, vale, nada es que ***** esto si no cogemos y hacemos una videollamada y os enseñamos un, o sea, es que es o sea, no, enseguida os ponéis a funcionar yo por eso. Por eso os he insistido. Os he dicho, oye, que estáis perdiendo aquí un valor muy grande y que es muy fácil, de muy, muy, muy fácil de de poner a funcionar.
+David 43:14
+A ver.
+Miguel Ángel 43:22
+Incluso incluso que pues muchas GPT de esos modos Juan Carlos te sirve para decir para que en Administración sepan cómo hay que hacer esto, cómo se hace, no sé qué, los, los procesos o los protocolos.
+David 43:24
+A ver.
+Juan Carlos Mora Medina 43:29
+Claro.
+Luis 43:30
+¿YY pero por eso, por eso, o sea, oye, de verdad esto esto? ¿Pero pero no os preocupéis, no os preocupéis por lo de privado, público, no pasa nada, me refiero, o sea, tú, tú vas a tener una licencia que vais a pagar, vale? Y en esa licencia.
+Juan Carlos Mora Medina 43:32
+Ahí está.
+De manera privada interesa más que de manera pública, lógicamente.
+Sí.
+Luis 43:49
+¿Ellos dicen que tus datos no los utilizan para entrar modelos ni para nada, sabes? No es no va a pasar nada con con vuestros datos YY no vamos yo o sea ahí ya depende de cada 1, no, pero yo por ejemplo me que estoy aquí en en este mundo no me preocupa lo más mínimo, esto sabes y si por lo que sea se sale algún dato para entrar a un modelo, no pasa nada porque esos modelos se comen.
+Miguel Ángel 44:05
+Claro.
+Luis 44:09
+¿Trillones de de datos, entonces no se va a acordar de tus datos? ¿Sabes? O sea, no, no somos tan grandes, no sabes, no, no hay ningún problema, no somos tan importantes, no pasa absolutamente nada, porque si se fuese un dato no pasaría nada, pero es que no se va a ir ningún dato porque tú pagas para que no se lleven tus datos, sabes y pagas por una serie de temas para que por eso no que son los.
+Miguel Ángel 44:11
+Claro.
+Claro.
+No somos tan importantes.
+Juan Carlos Mora Medina 44:26
+Uh, uh.
+Luis 44:30
+Frene, que yo es algo que veo que veo a gente que que el tema de la privacidad le frene 3 cuatro pero qué dices, hombre, tú Ponte a trabajar, Hazte tus cosas YY no te preocupes si no pasa nada.
+Miguel Ángel 44:38
+El que el que le frene la privacidad se quedará, pues eso, como si dice, no pongo Internet para que no me entre el virus igual.
+Luis 44:42
+*****, se queda atrás? Claro, claro.
+Juan Carlos Mora Medina 44:45
+¿Pero es que yo, por ejemplo, es eso utilizo casi diariamente chafetete en este caso?
+Luis 44:50
+Muy bien, muy bien. Pues y más si tienes que intentarlo más, todo lo que puedas, todo lo que puedas.
+David 44:54
+Sí, pero pero, pero de todas maneras es es es. Es interesante que mira sí que sería interesante que hiciésemos algún tipo de planteamiento a tener una formación práctica en usos cotidianos, porque no los hacemos. Es decir, para plantearnos podemos hacer una prueba piloto para imagínate los 3 que estamos aquí de pues activar el copilot.
+¿Me entiendes y está?
+Luis 45:18
+¿Con Pilot no tenéis, no?
+David 45:20
+No, pero a ver, yo por yo yo, por ejemplo, quiero en los test que estamos aquí, tenemos 365, nos podíamos activar el Copilot, trabajar en las respuestas automáticas a correos. En resumen, de hilos largos en el empezar. Y eso, eso también lo podríamos hacer.
+Luis 45:21
+¿Vale, vale?
+¿Vale?
+Vale, yo lo único nosotros lo manejamos, copilo la verdad, o sea, no, no podríamos enseñaros de eso, pero sí que podríamos enseñaros de Char GPT. Si no, sí que podemos ver o buscaros o aydaros con con encontrar alguien que os ayude con Po pyron porque podríamos aprenderos enseñároslo, pero pero preferimos que que sea alguien que que sabe de verdad. Entonces nosotros podríamos con Char GPTYY, De hecho, con Char GPT es es que es es que.
+¿Por eso he, por eso he insistido, porque es que en muy poco, esfuerzo, muy poco vais a conseguir tener mucho, mucho valor y *****, si si os puede ayudar, pues por qué no? ¿Por qué no darle caña? Vale, entonces esto lo lo vamos para lo vamos a dar una vuelta YY ver cómo cómo lo podemos proponer, si os parece bien y si no, si queréis dar la vuelta a utilizar el copilot, pues también nos.
+David 46:25
+Sí.
+Luis 46:28
+Pensar en quién puede puede ser la persona.
+David 46:29
+A ver, te iba, te iba a decir, a ver si vosotros no tenéis nosotros aquí en a la de te tenemos, hay un partner grande que está con Microsoft y eso que los de tecon y podríamos hablar con ellos para que nos hicieran una formación a tal YY hacer licencia y luego con t machaje PT Por si por ejemplo, sí que podíamos funcionar a al.
+Juan Carlos Mora Medina 46:40
+Sí.
+Luis 46:42
+Vale, pues ya está.
+David 46:49
+¿A a enseñarnos a a montar? Pues eso, ya a lo mejor pronts un poquito más avanzadas o incluso GPTS para el Ana.
+Luis 46:57
+La cosa, sabes lo que pasa David, que es que perdóname que que estoy aquí a tope. La cosa es que chat GPTY copilot son un poco, son un poco lo mismo. ¿Sabes lo que digo con distintas interfaces? Entonces lo digo para que os vayáis a.
+David 47:07
+Sí.
+¿Pero tú, por ejemplo, tú, tú, por ejemplo, es podríamos hacer la misma integración con Office 36? 5,1 chat GPT para a ver, porque claro, yo claro, yo, yo, a ver, yo es que imagínate a ver, me voy al al caso menos deseable que sería pago licencia de copilot y pago licencia de chat GPT vale licencia de copilot. ¿Qué me da? ¿Me da el uso en las aplicaciones?
+Luis 47:19
+¿No, no es lo mismo, no?
+
+David 47:35
+Que utilizamos de forma nativa, vamos a decir que estamos, que funcionamos con el Office teams, vale y empezamos a a a tener el copyleft con eso Excel mismo. Yo por ejemplo seguramente puedo montar. Luego iba a decir, ellos pueden tirar a Power BI, aunque seguramente power BI, si tú le pasas las bases de datos y tal, también sería capaz de de integrartelo.
+Juan Carlos Mora Medina 47:47
+¿O volver?
+Luis 47:47
+Sí.
+David 48:00
+YY ya a lo mejor pues para sacar para yo no sé o o a lo mejor plantearlo, arrancar con copilot y obtener los la.
+Luis 48:10
+Yo, yo que que lo tengáis en cuenta son muy la tecnología que hay por debajo de copiload y el chat GPT es la misma, o sea, es lo mismo, entonces son simplemente distintas interfaces. Entonces, para que no tengáis fragmentado entre el chat GPT Copilot y que se empiece ahí a tener que aprender dos sistemas operativos de empresa de I a para distintos para lo mismo.
+Yo me iría, etcétera, etcétera. Si ya sí, justo o sea, centraros en copilot. ¿Si ya lo tenéis todo ahí y ya está y no utilices este GPT utilizar solo copyle sabes? Y así ya como que todo vais integrándolo y todo vais aprendiendo de copair, porque en el chat GPT es lo mismo, o sea, esto utiliza 1 L L M que es un modelo grande de lenguaje.
+David 48:32
+Tú dices que centrarías el tiro a copilot o a G p t.
+Sí.
+Luis 48:54
+¿Y chat, qué mete? ¿Es eso, o sea, tú le preguntas, Hola, te dice qué tal, hola, qué tal? Sabes, te responde atrás de la.
+David 49:00
+Las tripas, la en eso, como han hecho tantos movimientos, no es micros. ¿Es decir, Microsoft utiliza las mismas tripas de CGPT, vale? ¿Es decir, Yemini, yemina y ya sí que te vas a otras tripas, vale?
+Luis 49:07
+Son las mismas son.
+Exacto, o sea, Microsoft.
+Sí, pero, pero al final las tripas que hay ahora mismo en El Mundo globales de los mejores modelos son, te te ayudan con lo mismo, o sea, son como ya de con sus distintos matices y demás, pero que todos es lo mismo, son modelos grandes de lenguaje, que tú les mandas un input, te pasan un output y ya está. Entonces por eso os digo.
+No os vayáis a echar GT y a Copilot iros, o a 1 o al otro, y aprendéoslo bien YY de esto ya que estáis ya que tenéis vuestra realización con con Microsoft, pues pues mucho mejor, más fácil que.
+Juan Carlos Mora Medina 49:44
+Ajá.
+David 49:52
+Sí, a ver, yo yo lo digo porque, por ejemplo, con tema Excel ya lo tenemos integrado, es decir, te puedo ayudar las consultas.
+6.
+¿Vale?
+¿Vale, vale?
+¿Vale?
+Juan Carlos Mora Medina 50:20
+¿Vale?
+Luis 50:21
+Y si tenéis cualquier duda, pues me preguntáis, ya está, pues nada, yo estoy aquí. Bueno, creo que está mi número en mi firma. Me podéis llamar cuando queráis para cualquier duda y ya está listo y luego nada aparte, pues eso me me pasadme cuando podáis el tema este dar una buena pensada aprovecharlo para que sea un buen ejercicio ya empresarial.
+David 50:23
+Sí.
+Luis 50:41
+Más allá de Del tema tecnológico, porque los dos muchas veces bueno, muchas veces no, no, no tantas, pero a veces vamos a la empresa YY no le metemos tecnología, no le tenemos. I a al final le digo, no, no, aquí no hace falta, ya simplemente ordena esto, haz esto así, Asá y funciona solo, no hace falta más, en este caso sí que no hace falta ya, pero digo que que ordenar tener en tener en cuenta un poco como se procede.
+¿Eso qué esperáis que que que hay que tener en cuenta? ¿Cómo lo esperáis? ¿Cómo miraríais en la base de datos cómo lo solucionaríais? ¿Todo eso? Tenerlo mapeado y bajo la tierra es muy útil ya para vosotros como empresa, pero luego nosotros ya nos va a servir para que podamos montar la tecnología colectiva, que básicamente pues la idea es, sigue siendo esta que nos que todas las noches por hiciésemos todo.
+David 51:09
+Ya, ya.
+Luis 51:26
+Y que todas las mañanas tengáis un email preparado, quien sea y luego también estaría bien guardarlo en alguna carpeta que tengáis para que tengáis todo para que no se os pierda en en el mail esos informes YY ya está YY ver YY de una manera también pensar un poco.
+Como podemos hacer que sean lo más accionables posible para para que podáis enseguida poneros a a trabajar y y a solucionar los problemas. ¿Pero vamos, dejamos esto por ahora YY luego nosotros? Lo malo es que tenemos que un poco reajustar, cómo es el precio, todo, todo y demás, vale porque desde que hemos hablado desde que hablamos hemos estado bueno, estamos totalmente hasta arriba, la verdad.
+David 51:57
+¿Vale?
+Luis 52:10
+Se nos ha subido el caché y luego aparte, esto es un proyecto más grande de de lo de lo que hablamos inicialmente y teníamos un poco de ajustar, vale, o sea, no sería el precio inicial de un proyecto que que hablamos, tenemos que que verlo vale YY nada, eso, eso os comento, hacemos eso.
+Miguel Ángel 52:28
+Sí, me suena lo el precio inicial. ¿Yo creo que el h a G P t creo que era poco, eran €1000 o algo así no? Y esto eran el Mir de 3 a no sé cuánto.
+Luis 52:29
+Me parece bien.
+Sí, sí.
+Sí era era como 4000, casi 5000. No sé por qué. Ponía 3000 de base. No sé si era con IVA, no sé qué ponía ahí, pero bueno, yo creo que era casi 4000 por.
+Miguel Ángel 52:45
+Sí, hablamos sin IVA, hablamos, hablamos sin IVA siempre.
+Luis 52:48
+Vale, pues yo recuerdo algo como 4500, algo por proyecto, no sé qué, pero que da igual, o sea, eso lo lo haría de de gente porque es un grande YY abortar mucho valor y haber mucho procesamiento. YYY que y que bueno requiere, pues volver a volver a ajustar un poco la propuesta.
+Vale simplemente para para que sea, para que esté bien bien alineado, ya está.
+Miguel Ángel 53:11
+¿Vale?
+Vale, pues bueno, Mirad, míralo a ver más o menos cuánto es. ¿Tampoco tampoco se dispara mucho, no? Un poco, pero que tampoco será una locura.
+Luis 53:17
+Así que.
+No, no, no, no. No espero que sea una locura, pero sí que al final hay más complejidad porque hay mucha casuística y mucho rollo y mucho tema. Entonces yo lo que lo que os diría es que por supuesto no, no, no buscamos desplumaros ni mucho menos. Lo que buscamos es que para la complejidad que va a requerir YYY todo y el tiempo para montarlo, que sea un precio justo y ya está, o sea no, nosotros queremos trabajar con vosotros, queremos darle caña ya.
+Pero si va este este proyecto, seguro que queréis más porque vais a ver los beneficios que que tiene, o sea, no, no, no nos movemos, lo que nos mueve no es no es ganar más dinero, es solucionar problemas YY llegar más lejos, así que no, no.
+Miguel Ángel 54:00
+¿Vale?
+Juan Carlos Mora Medina 54:00
+Y al final es, como dice También Miguel, que este software, este programa, lo lo utilizan más empresas. Es decir, como ha dicho, 100 en España, o sea, que YY muchos son bueno muchos, unos cuantos son conocidos, y si en caso de que saliese bien, pues podría hablar también con ellos y recomendar, claro.
+Luis 54:08
+Ajá.
+Miguel Ángel 54:18
+Sí, pero bueno, eso, eso te va a decir Luis que eso luego, cuando lo hagamos, pues ya te lo que te ha dicho.
+Luis 54:19
+Pero bueno.
+Juan Carlos Mora Medina 54:22
+Hombre, el hocico. Cuando se vean los los beneficios.
+Luis 54:25
+Claro, claro, claro, sí, sí, y a nosotros a partir sabes lo que pasa, que nosotros tenemos tantas oportunidades, tantas cosas posibles.
+Que estamos al revés, estamos cortando y yendo sola por unas pocas, porque es que si no nos volvemos locos, nos nos diluimos como un azucarillo. Entonces nada. Nosotros, ahora mismo nuestra nuestro objetivo es que nos sintonicemos bien, que veamos que que tengamos muy claro cómo atacar que ataquemos y.
+Juan Carlos Mora Medina 54:38
+Ajá.
+David 54:38
+Sí.
+Miguel Ángel 54:47
+Vale, o sea, que lo lo primero que hacemos es ese. Ese documento, ese mapeado, esa casuística.
+Luis 54:51
+Ese ese mapa es muy necesario porque también nosotros vamos a ver la complejidad que que va a requerir finalmente el el producto y vamos a poner esa propuesta acorde. Simplemente va a ajustar y va a hacer algo que sea justo porque nosotros también. O sea, no quiero internamente. Pues que desesperemos por no haber aceptado por no haber subido un poco el precio YY hacer algo un trabajo.
+Miguel Ángel 55:01
+¿Vale?
+Luis 55:13
+Con el precio que creemos que es justo, sabes que eso al final siempre acaba, acaba con con malos efectos de de cada de cada dentro trabajar con algo que crees que no te están pagando lo que lo que deberías, pero bueno, que da igual que que no, que no es por desplomar de nada, simplemente por porque sea todo justo entonces, pasándonos ese documento y nosotros ya. A partir de ahí, pues probaremos una reunión.
+¿En el que os vamos a contar un poco cómo, cómo podemos hacerlo ahí si puedes también darnos un contacto, que supongo que ser David, no? Para preguntas que nos puedan ir surgiendo para llegar a la reunión ya todo pensado y os comentamos presupuesto. Os comentamos plan de acción y si os parece todo bien, vamos con ello.
+David 55:45
+Sí.
+Miguel Ángel 55:55
+¿Vale o K?
+Luis 55:56
+¿Vale?
+Juan Carlos Mora Medina 55:57
+Vale perfecto.
+David 55:57
+Vale perfecto, entonces entiendo, nos vas a mandar un correo tanto con la propuesta como con la información.
+Miguel Ángel 55:58
+¿Vale?
+No, no, no, no, no, nosotros le mandamos el documento.
+Luis 56:07
+Sí.
+David 56:07
+¿Es decir, el nosotros hacemos el documento con lo que haya, como hemos pensado, que es lo que hay que hacer, vale?
+Miguel Ángel 56:08
+¿Y una vez?
+Luis 56:15
+¿Sí o sea, cómo bueno cómo cómo?
+Miguel Ángel 56:16
+¿Sí, con la causística, con los fallos que surgen, cómo lo atajamos a nivel humano y todo eso?
+David 56:17
+Sí, es que vale.
+Luis 56:18
+Y.
+Claro, claro, o sea, al final lo que vamos a hacer es un poco replicar con este ente digital lo que haréis vosotros entonces, se trata de vosotros con vuestro expertise, sepáis cómo hay que atajarlo, cómo hay que hacer qué, qué haríais todo eso, simplemente ponerlo en el informe y a partir de ahí nosotros ya con el SQLY un agente que le daremos una serie de herramientas para que pueda ir por la base de datos.
+Miguel Ángel 56:25
+Claro.
+Luis 56:40
+Estudiándosela y mirando los distintos temas, pues pueda pueda generaros este bueno todos esos agentes en paralelo puedan generaros este informe final.
+Miguel Ángel 56:49
+Está claro, OK, vale.
+Luis 56:50
+Vale fenomenal, oye, pues nada, que que gusto hablar con vosotros y muchas ganas de de empezar. Si, si todo sale bien YY de que veáis ahí los los efectos buenos de de esta tecnología y que *****, macho, dadle ya al al compiro, al GBT, Decidiros, pero que ya veréis, que es que de verdad, que que aporta mucho valor y, sobre todo, que es que te va a quitar tantas tareas de ******, que hacemos todos los.
+David 56:51
+Vale, venga.
+Juan Carlos Mora Medina 56:52
+Perfecto.
+David 57:04
+Sí.
+Luis 57:15
+Días que es que solo te te quitan la energía, te quitan ganas de de vivir y que no aportan nada de valor y que te dedicas a lo importante, que es pensar y ver cómo puedes mejorar la compañía. Sabes que es lo que es, lo que realmente acabas te acaba aportando, pues ese, toda esa satisfacción YY ese crecimiento. Así que así que nada, yo yo estoy al toque a la orden, me podéis llamar, que tengo la la firma del teléfono en el el.
+Veis sino bueno, si no cualquier cosa y ya está.
+Miguel Ángel 57:44
+O K perfecto, pues muy bien, muchas gracias, hasta luego, hasta luego.
+David 57:45
+Vale, vale, venga.
+Juan Carlos Mora Medina 57:46
+Muy bien, buenas.
+Luis 57:47
+Bueno, pues nada, un abrazo, nos vemos, adiós.
+David 57:49
+Venga, hasta luego, adiós.
+Juan Carlos Mora Medina 57:49
+Venga, hasta luego.
+Pablo Sada ha detenido la transcripción
